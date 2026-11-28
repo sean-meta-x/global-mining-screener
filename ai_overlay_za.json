@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-11-27T22:04Z",
+ "generated_at": "2026-11-28T22:03Z",
  "model": "qwen3.7-plus",
  "market": "za",
  "items": [
   {
    "ticker": "MRF.JO",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "微型盘流动性差，电力成本侵蚀利润。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "高分但下跌，小盘铬矿流动性差"
   },
   {
    "ticker": "KIO.JO",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "铁矿石需求疲软，量化未充分反映宏观下行风险。"
+   "ai_adjust": 0,
+   "ai_note": "大型铁矿商，基本面稳健"
   },
   {
    "ticker": "THA.JO",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "铂族金属价格深度熊市，盈利预期需大幅下修。"
+   "ai_adjust": -3,
+   "ai_note": "PGM价格疲软，跌幅超预期"
   },
   {
    "ticker": "APH.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "锡价有支撑，但刚果金运营与地缘风险被模型忽略。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "刚果(金)管辖风险，锡价波动大"
   },
   {
    "ticker": "IMP.JO",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "PGM价格暴跌叠加南非高成本，利润承压严重。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "PGM龙头，逆势上涨表现稳健"
   },
   {
    "ticker": "SSW.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "美国资产减值风险高，管理层资本配置与治理屡受质疑。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "历史稀释记录多，治理结构存疑"
   },
   {
    "ticker": "JBL.JO",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "单月暴跌超三成，警惕激进扩张带来的股权稀释与现金流断裂。"
+   "ai_note": "月跌35%，小盘股推广嫌疑极大"
   },
   {
    "ticker": "ARI.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "PGM板块整体拖累，且南非矿业面临持续的电力与罢工风险。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "多元化矿企，表现平稳无异常"
   },
   {
    "ticker": "SLG.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "市值不足4亿兰特，流动性枯竭且煤炭面临长期ESG封杀。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "微型煤矿股，ESG压力大流动性差"
   },
   {
    "ticker": "EXX.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "煤炭业务受ESG长期压制，模型未计入能源转型带来的估值折价。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "煤炭转型中，ESG逆风持续"
   },
   {
    "ticker": "PAN.JO",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "金价高企提供强支撑，量化得分低估了黄金股的避险与盈利弹性。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "金矿生产商，表现正常无突出风险"
   },
   {
    "ticker": "TGA.JO",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "高分红难掩长期需求萎缩，ESG逆风导致估值持续受压。"
-  },
-  {
-   "ticker": "GFI.JO",
-   "ai_view": "bullish",
-   "ai_adjust": 4,
-   "ai_note": "全球资产组合稳健，金价牛市下量化得分显著低估其重估潜力。"
+   "ai_adjust": -3,
+   "ai_note": "煤炭剥离资产，ESG抛售压力重"
   },
   {
    "ticker": "HAR.JO",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "深井矿成本偏高，金价上涨部分被通胀抵消，表现或弱于同行。"
+   "ai_adjust": 0,
+   "ai_note": "中型金矿商，无突出风险信号"
+  },
+  {
+   "ticker": "GFI.JO",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "大型金矿商，逆势上涨表现良好"
   },
   {
    "ticker": "VAL.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "代码与市值数据异常，疑似未上市实体或数据错误，存在极高误导风险。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "新分拆PGM公司，运营待观察"
   },
   {
    "ticker": "NPH.JO",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "虽为低成本生产商，但PGM价格跌破部分矿山盈亏平衡点。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "口碑较好的PGM生产商，管理稳健"
   },
   {
    "ticker": "MTU.JO",
    "ai_view": "red_flag",
-   "ai_adjust": -9,
-   "ai_note": "市值仅数千万兰特，流动性完全丧失，存在退市或老千股风险。"
+   "ai_adjust": -7,
+   "ai_note": "市值仅4300万，月跌20%极度危险"
   },
   {
    "ticker": "ANG.JO",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "全球优质黄金资产，金价上行周期中量化模型未能给予足够溢价。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "大型金矿商，全球运营风险分散"
   },
   {
    "ticker": "DRD.JO",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "尾矿回收受限于南非电力与通胀，成本优势被削弱。"
+   "ai_adjust": -1,
+   "ai_note": "尾矿回收金矿，利润率偏薄"
   },
   {
-   "ticker": "EPS.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微型盘流动性极差，基本面边缘化，需防范估值陷阱。"
+   "ticker": "BHG.JO",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "全球矿业巨头，量化分低或因周期"
   }
  ]
 }
