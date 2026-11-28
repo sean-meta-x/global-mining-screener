@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-11-27T22:48Z",
+ "generated_at": "2026-11-28T22:48Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
   {
    "ticker": "MRZL.V",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "稀土勘探小盘股无新闻，疑似壳公司或推广标的"
+   "ai_adjust": -3,
+   "ai_note": "稀土微型股无新闻却获高分，警惕隐性增发或流动性枯竭。"
   },
   {
    "ticker": "MJS.V",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "标注为生产商但市值过小且无消息，存疑"
+   "ai_note": "黄金勘探商被误标为生产商，量化模型存在基础数据错误。"
   },
   {
    "ticker": "MMY.V",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "Monument为合法生产商但近期无催化，中性"
+   "ai_note": "蒙古金矿生产商近期无量阴跌，需关注Selinsing矿的品位波动。"
   },
   {
    "ticker": "THX.V",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "Seguela金矿产金正常，正收益合理"
+   "ai_note": "塞吉罗拉金矿基本面稳健，量化得分合理，无明显隐藏风险。"
   },
   {
    "ticker": "SBI.TO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "巴西运营有治理历史包袱，下行风险未充分反映"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "巴西金矿运营平稳，但近期回调缺乏基本面支撑，维持中性。"
   },
   {
    "ticker": "VIO.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小盘勘探股无新闻流，流动性风险高"
+   "ai_adjust": -4,
+   "ai_note": "微型金矿勘探股无利好却遭量化高估，防范未披露的钻探失败。"
   },
   {
    "ticker": "LIFT.V",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "锂板块整体承压，公司无新进展，跌幅偏大"
+   "ai_note": "锂矿勘探股受累于锂价暴跌，量化模型未能及时反映宏观利空。"
   },
   {
    "ticker": "OC.V",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "名称含Capital疑似资金池壳公司，无实质业务"
+   "ai_adjust": -6,
+   "ai_note": "多元化微型股市值极低且无新闻，高度疑似流动性陷阱。"
   },
   {
    "ticker": "V.V",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "铀矿勘探暴跌32%无消息，极小市值高风险"
+   "ai_note": "铀矿微型股单月暴跌超30%且无公告，极大概率存在隐性融资。"
   },
   {
    "ticker": "STGO.TO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "蒙古运营有地缘及治理风险，跌幅反映担忧"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "蒙古金矿项目推进中，近期跌幅属正常板块联动，无重大治理风险。"
   },
   {
    "ticker": "YMC.CN",
    "ai_view": "red_flag",
    "ai_adjust": -7,
-   "ai_note": "名称似占位符，暴跌29%无任何公告，高度可疑"
+   "ai_note": "育空微型勘探股无新闻却暴跌近30%，警惕未公开的钻探失败。"
   },
   {
    "ticker": "UTWO.V",
    "ai_view": "red_flag",
    "ai_adjust": -9,
-   "ai_note": "暴跌45%无消息，极小市值铀矿壳股，红旗"
+   "ai_note": "铀矿微型股单月腰斩且零公告，典型的未披露增发或项目流产信号。"
   },
   {
    "ticker": "STUD.V",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "公司名铀矿但分类为金矿，数据矛盾或转型未披露"
+   "ai_adjust": -8,
+   "ai_note": "标签错误实为铀矿，微型股暴跌25%无新闻，防范暗盘融资。"
   },
   {
    "ticker": "IPT.V",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "墨西哥银矿生产商运营正常，跌幅温和"
+   "ai_note": "墨西哥银矿生产商受银价波动影响，量化得分略高于实际基本面。"
   },
   {
    "ticker": "AFM.V",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "刚果Bisie锡矿合法中盘，小幅回调正常"
+   "ai_adjust": 0,
+   "ai_note": "刚果金锡矿龙头基本面扎实，近期回调仅为大宗商品周期调整。"
   },
   {
    "ticker": "IRV.CN",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "名称似占位符，小盘无消息，数据质量存疑"
+   "ai_adjust": -4,
+   "ai_note": "微型金矿股缺乏实质催化剂，量化高分纯属模型对低流动性溢价。"
   },
   {
    "ticker": "JUGR.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "育空勘探小盘无新进展，跌幅偏大但行业常见"
+   "ai_adjust": -4,
+   "ai_note": "育空微型金矿股无新闻伴随持续阴跌，需警惕管理层频繁增发。"
   },
   {
    "ticker": "NVO.TO",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "虽有正收益但Novo历史推广争议大，需警惕"
+   "ai_adjust": -3,
+   "ai_note": "虽有Beeping项目但公司历史有炒作嫌疑，量化未能识别治理风险。"
   },
   {
    "ticker": "FVI.TO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中盘银金生产商运营稳定，波动在合理范围"
+   "ai_note": "中大型银金矿企运营稳定，量化模型对其定价基本合理。"
   },
   {
    "ticker": "LAC.TO",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "Thacker Pass融资稀释风险大，GM合作存变数"
+   "ai_adjust": -6,
+   "ai_note": "锂价崩盘叠加通用汽车贷款不确定性，量化模型严重滞后于现实。"
   }
  ]
 }
