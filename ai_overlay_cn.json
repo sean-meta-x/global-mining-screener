@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-11-27T22:22Z",
+ "generated_at": "2026-11-28T22:21Z",
  "model": "qwen3.7-plus",
  "market": "cn",
  "items": [
   {
    "ticker": "000807.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "云南国企铝电一体化运营稳健，无突出风险"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "云南水电依赖度高，枯水期限电风险持续压制铝冶炼产能"
   },
   {
    "ticker": "000933.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "基本面尚可，治理偶有争议但无重大问题"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "云南铝产能受电力约束，煤铝双主业均承压"
   },
   {
    "ticker": "601001.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "山西国企运营平稳，无特殊风险信号"
+   "ai_adjust": -1,
+   "ai_note": "山西省国企背景，煤炭基本面尚可但板块整体走弱"
   },
   {
    "ticker": "601600.SS",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "大型国企但历史效率偏低负债较重，量化或高估"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "央企一体化铝企，政策支撑较强但铝价承压"
   },
   {
    "ticker": "002532.SZ",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "新疆低成本电力优势，运营正常"
+   "ai_adjust": -2,
+   "ai_note": "产能向新疆等地转移，电力成本优势尚待验证"
   },
   {
    "ticker": "600546.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "山西国企运营平稳，无特殊风险"
+   "ai_adjust": -1,
+   "ai_note": "山西中型煤企，估值合理但缺乏明确催化剂"
   },
   {
    "ticker": "002466.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "收购SQM背负巨额债务，财务压力较大"
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "收购SQM遗留高负债，锂价持续低迷偿债压力巨大"
   },
   {
    "ticker": "601101.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "京能旗下煤企运营正常，无突出问题"
+   "ai_adjust": -2,
+   "ai_note": "小型煤企，体量和议价能力有限，下行风险偏高"
   },
   {
    "ticker": "002128.SZ",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "国电投旗下运营稳健，无特殊风险"
+   "ai_adjust": -1,
+   "ai_note": "国家电投旗下露天煤矿，国企背景提供一定安全边际"
   },
   {
    "ticker": "600971.SS",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "中小型煤企规模有限，流动性一般"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "小市值煤企跌幅偏大，流动性和抗风险能力较弱"
   },
   {
    "ticker": "601898.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型央企运营稳健，估值合理"
+   "ai_adjust": -1,
+   "ai_note": "央企煤炭龙头，业务多元且分红稳定，防御性较好"
   },
   {
    "ticker": "600595.SS",
    "ai_view": "red_flag",
    "ai_adjust": -5,
-   "ai_note": "财务状况堪忧，历史曾有退市风险警示"
+   "ai_note": "单月跌18.5%远超同行，历史财务困境和治理隐忧"
   },
   {
    "ticker": "600219.SS",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "月跌幅仅0.5%显示抗跌性强，基本面扎实"
+   "ai_adjust": 0,
+   "ai_note": "民营铝龙头仅跌0.5%，经营韧性和成本控制突出"
   },
   {
    "ticker": "601225.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型国企产量稳定分红良好"
+   "ai_view": "bullish",
+   "ai_adjust": 1,
+   "ai_note": "陕煤高分红、低回撤，板块下行中体现防御价值"
   },
   {
    "ticker": "002192.SZ",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "锂盐业务受周期波动影响大，小市值风险偏高"
+   "ai_adjust": -3,
+   "ai_note": "锂盐价格持续探底，中小锂企盈利恶化风险加大"
   },
   {
    "ticker": "600508.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中煤旗下运营正常，无突出问题"
+   "ai_adjust": -1,
+   "ai_note": "中煤旗下中型煤企，基本面平稳但弹性有限"
   },
   {
    "ticker": "600490.SS",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "公司治理存疑，曾受监管关注"
+   "ai_adjust": -4,
+   "ai_note": "铜企跌幅偏大，海外矿产治理和合规风险需警惕"
   },
   {
    "ticker": "002379.SZ",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "负债率极高，债务风险不容忽视"
+   "ai_adjust": -2,
+   "ai_note": "全球最大民营铝企，高杠杆扩张下债务结构需关注"
   },
   {
    "ticker": "601899.SS",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "矿业龙头治理良好，近期回调或过度"
+   "ai_adjust": -1,
+   "ai_note": "金铜多元矿企，金价高位支撑但短期回调压力存在"
   },
   {
    "ticker": "601958.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "钼业国企运营平稳，无特殊风险"
+   "ai_note": "钼业细分龙头，仅跌3.3%显示利基市场定价能力"
   }
  ]
 }
