@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-11-27T21:59Z",
+ "generated_at": "2026-11-28T21:58Z",
  "model": "qwen3.7-plus",
  "market": "uk",
  "items": [
   {
    "ticker": "THX.L",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "小型金矿生产商，科特迪瓦政治风险需关注，流动性偏低"
+   "ai_adjust": 0,
+   "ai_note": "量化高分但无近期新闻，需关注塞拉利昂运营稳定性及金价敏感度。"
   },
   {
    "ticker": "SRB.L",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "巴西矿区曾遭抢劫，市值偏小，近期跌幅较大需警惕"
+   "ai_note": "市值偏小且一月跌幅近14%，巴西矿区物流与社区风险常被量化模型低估。"
   },
   {
    "ticker": "SLP.L",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "南非PGM行业低迷，铂族金属价格疲软严重拖累业绩"
+   "ai_adjust": -4,
+   "ai_note": "南非PGM价格持续疲软且电力成本高企，量化分未充分反映利润率挤压。"
   },
   {
    "ticker": "POW.L",
    "ai_view": "red_flag",
    "ai_adjust": -7,
-   "ai_note": "微型镍矿勘探公司，无实质进展消息，稀释风险极高"
+   "ai_note": "微型市值勘探公司，高度依赖融资，存在显著稀释与项目执行风险。"
   },
   {
    "ticker": "YCA.L",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "实物铀持仓结构清晰，无采矿运营风险，纯商品价格敞口"
-  },
-  {
-   "ticker": "ZIOC.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "刚果铁矿项目停滞多年，微型市值，项目重启希望渺茫"
+   "ai_note": "实物铀持仓结构清晰，但溢价率与铀价波动挂钩，无额外隐藏风险。"
   },
   {
    "ticker": "THS.L",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "南非PGM生产商，行业寒冬下利润空间严重承压"
+   "ai_note": "南非PGM业务面临电价与罢工风险，近期股价大幅回调反映市场担忧。"
+  },
+  {
+   "ticker": "ZIOC.L",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "刚果(布)铁矿长期停滞，融资困难且地缘风险极高，量化分严重失真。"
   },
   {
    "ticker": "CMCL.L",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "津巴布韦政策风险高，货币管制与汇兑限制是核心隐患"
+   "ai_adjust": -2,
+   "ai_note": "津巴布韦Blanket矿运营稳定但政策风险犹存，一月跌幅暗示情绪转弱。"
   },
   {
    "ticker": "CAML.L",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "北马其顿环保抗议曾影响运营，铜价下跌叠加近期跌幅"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "保加利亚铜矿现金流稳健，但单一资产依赖度高，需关注当地环保合规。"
   },
   {
    "ticker": "RSG.L",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "中型金矿商运营相对稳健，西非布局分散但整体可控"
+   "ai_adjust": 0,
+   "ai_note": "中型金矿商估值合理，塞内加尔与科特迪瓦资产组合分散了部分风险。"
   },
   {
    "ticker": "ATYM.L",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "西班牙 jurisdiction 优良，运营正常无重大治理风险"
+   "ai_adjust": 0,
+   "ai_note": "西班牙铜矿运营成熟，但一月跌幅较大，需确认是否因铜价回调或运营问题。"
   },
   {
    "ticker": "GGP.L",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "Havieron项目与纽蒙特合作开发，进度尚可但需关注品位"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "Havieron项目进展缓慢且Newmont合作条款存疑，高市值下缺乏明确催化剂。"
   },
   {
    "ticker": "MET1.L",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "微型铀矿勘探公司，市值极低，融资稀释风险很大"
+   "ai_adjust": -6,
+   "ai_note": "微型铀勘探公司，流动性差且项目早期，融资稀释风险极高。"
   },
   {
    "ticker": "EDV.L",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "布基纳法索安全风险高，部分矿区曾遭袭击被迫停产"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "西非大型金矿商运营稳健，但科特迪瓦与布基纳法索安全风险需持续监控。"
   },
   {
    "ticker": "JLP.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "微型PGM加工商，历史上有过度宣传记录，暴跌需警惕"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "南非PGM业务受电价与劳工问题重创，一月跌幅超30%反映基本面恶化。"
   },
   {
    "ticker": "ALTN.L",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小型金矿商信息透明度低，需关注治理结构与流动性"
+   "ai_adjust": -2,
+   "ai_note": "哈萨克斯坦金矿运营尚可，但一月跌幅较大，需关注产量指引是否下调。"
   },
   {
    "ticker": "KEFI.L",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "埃塞俄比亚政治不稳定，勘探阶段风险较高且资金紧张"
+   "ai_note": "埃塞俄比亚与土耳其双勘探项目，资金需求大且地缘风险高，稀释概率大。"
   },
   {
    "ticker": "AURA.L",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "毛里塔尼亚铀矿项目开发周期长，短期缺乏实质催化"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "非洲铀勘探项目早期，融资依赖度高，量化分未能反映流动性与执行风险。"
   },
   {
    "ticker": "VALT.L",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "大型PGM生产商，行业逆风但市值大且抗风险能力较强"
+   "ai_adjust": 0,
+   "ai_note": "Anglo American分拆的PGM巨头，估值受PGM价格压制，但资产质量扎实。"
   },
   {
    "ticker": "HOC.L",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "阿根廷出口管制与外汇限制拖累，秘鲁社区冲突频发"
+   "ai_adjust": -2,
+   "ai_note": "秘鲁金矿运营稳定但社区关系敏感，近期股价疲软或反映产量不及预期。"
   }
  ]
 }
