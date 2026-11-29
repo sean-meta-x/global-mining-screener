@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-11-28T21:58Z",
+ "generated_at": "2026-11-29T21:59Z",
  "model": "qwen3.7-plus",
  "market": "uk",
  "items": [
   {
    "ticker": "THX.L",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "量化高分但无近期新闻，需关注塞拉利昂运营稳定性及金价敏感度。"
+   "ai_adjust": -3,
+   "ai_note": "量化评分偏高，需警惕单一矿山运营及金价回调风险。"
   },
   {
    "ticker": "SRB.L",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "市值偏小且一月跌幅近14%，巴西矿区物流与社区风险常被量化模型低估。"
+   "ai_adjust": -4,
+   "ai_note": "小市值金矿股，流动性差且近期跌幅异常，警惕隐性稀释。"
   },
   {
    "ticker": "SLP.L",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "南非PGM价格持续疲软且电力成本高企，量化分未充分反映利润率挤压。"
+   "ai_adjust": -5,
+   "ai_note": "铂族金属需求疲软导致基本面恶化，量化模型存在滞后性。"
   },
   {
    "ticker": "POW.L",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "微型市值勘探公司，高度依赖融资，存在显著稀释与项目执行风险。"
+   "ai_adjust": -6,
+   "ai_note": "微型镍矿勘探股，无实质进展且面临极高的股权稀释风险。"
   },
   {
    "ticker": "YCA.L",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "实物铀持仓结构清晰，但溢价率与铀价波动挂钩，无额外隐藏风险。"
+   "ai_note": "铀价波动直接影响净值，作为实物持有者基本面相对透明。"
   },
   {
    "ticker": "THS.L",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "南非PGM业务面临电价与罢工风险，近期股价大幅回调反映市场担忧。"
+   "ai_adjust": -4,
+   "ai_note": "受铂族金属价格下跌拖累，量化评分未能反映行业周期下行。"
   },
   {
    "ticker": "ZIOC.L",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "刚果(布)铁矿长期停滞，融资困难且地缘风险极高，量化分严重失真。"
+   "ai_note": "长期停滞的铁矿石开发商，资金链断裂及融资失败风险极高。"
   },
   {
    "ticker": "CMCL.L",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "津巴布韦Blanket矿运营稳定但政策风险犹存，一月跌幅暗示情绪转弱。"
+   "ai_adjust": -3,
+   "ai_note": "津巴布韦属地缘政治与汇率风险高，市场长期给予估值折价。"
   },
   {
    "ticker": "CAML.L",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "保加利亚铜矿现金流稳健，但单一资产依赖度高，需关注当地环保合规。"
+   "ai_adjust": -2,
+   "ai_note": "铜价下跌影响短期利润，但公司资产负债表健康且分红稳定。"
   },
   {
    "ticker": "RSG.L",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中型金矿商估值合理，塞内加尔与科特迪瓦资产组合分散了部分风险。"
+   "ai_adjust": -1,
+   "ai_note": "马里Syama矿山运营平稳，近期下跌主要受金价高位震荡影响。"
   },
   {
    "ticker": "ATYM.L",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "西班牙铜矿运营成熟，但一月跌幅较大，需确认是否因铜价回调或运营问题。"
+   "ai_adjust": -1,
+   "ai_note": "西班牙铜矿运营良好，近期回调属板块共振，基本面依然扎实。"
   },
   {
    "ticker": "GGP.L",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "Havieron项目进展缓慢且Newmont合作条款存疑，高市值下缺乏明确催化剂。"
+   "ai_adjust": -4,
+   "ai_note": "核心资产Havieron被Newmont重新评估，存在项目搁置或剥离风险。"
   },
   {
    "ticker": "MET1.L",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "微型铀勘探公司，流动性差且项目早期，融资稀释风险极高。"
+   "ai_adjust": -7,
+   "ai_note": "微型铀矿勘探股，缺乏资金且流动性极差，极易发生恶性稀释。"
   },
   {
    "ticker": "EDV.L",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "西非大型金矿商运营稳健，但科特迪瓦与布基纳法索安全风险需持续监控。"
+   "ai_note": "西非黄金巨头，成本管控优秀，近期下跌仅为板块正常回调。"
   },
   {
    "ticker": "JLP.L",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "南非PGM业务受电价与劳工问题重创，一月跌幅超30%反映基本面恶化。"
+   "ai_note": "铂族金属价格暴跌重创业绩，且公司资本开支庞大导致现金流承压。"
   },
   {
    "ticker": "ALTN.L",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "哈萨克斯坦金矿运营尚可，但一月跌幅较大，需关注产量指引是否下调。"
+   "ai_adjust": -3,
+   "ai_note": "哈萨克斯坦小型金矿企，面临较高的属地政策风险与流动性折价。"
   },
   {
    "ticker": "KEFI.L",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "埃塞俄比亚与土耳其双勘探项目，资金需求大且地缘风险高，稀释概率大。"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "埃塞俄比亚项目面临严峻的许可与资金瓶颈，勘探股风险极高。"
   },
   {
    "ticker": "AURA.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "非洲铀勘探项目早期，融资依赖度高，量化分未能反映流动性与执行风险。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "早期铀矿勘探股，项目推进缓慢且存在持续的股权稀释压力。"
   },
   {
    "ticker": "VALT.L",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "Anglo American分拆的PGM巨头，估值受PGM价格压制，但资产质量扎实。"
+   "ai_adjust": -2,
+   "ai_note": "铂族金属巨头抗跌性较强，但行业需求疲软限制了短期上行空间。"
   },
   {
    "ticker": "HOC.L",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "秘鲁金矿运营稳定但社区关系敏感，近期股价疲软或反映产量不及预期。"
+   "ai_adjust": -3,
+   "ai_note": "秘鲁社区抗议与环保许可问题频发，严重干扰矿山正常生产。"
   }
  ]
 }
