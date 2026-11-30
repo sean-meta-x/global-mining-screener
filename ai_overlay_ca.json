@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-11-29T22:47Z",
+ "generated_at": "2026-11-30T22:47Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
   {
-   "ticker": "MRZL.V",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型稀土勘探商无新闻催化，高评分或存稀释风险"
-  },
-  {
    "ticker": "MMY.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "Monument历史有治理和稀释问题，量化模型难以捕捉"
+   "ai_adjust": -5,
+   "ai_note": "运营问题频发，管理层信誉存疑，历史上有稀释记录"
   },
   {
    "ticker": "THX.V",
    "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "塞内加尔金矿稳定产金，正收益验证基本面"
+   "ai_adjust": 3,
+   "ai_note": "塞古拉金矿投产顺利，基本面扎实，动量正面"
   },
   {
    "ticker": "MJS.V",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "小市值金矿生产商大幅下跌，缺乏新闻支撑"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "市值极小却标注为生产商，跌幅异常，疑似壳公司"
   },
   {
    "ticker": "SBI.TO",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "巴西金矿运营存挑战，跌幅温和暂观望"
+   "ai_note": "巴西小型生产商，运营稳定但增长有限"
+  },
+  {
+   "ticker": "V.V",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "铀矿勘探商暴跌43%，市值仅1400万，疑似空壳"
   },
   {
    "ticker": "VIO.V",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "微型金矿勘探商无消息，下跌或反映钻探不及预期"
+   "ai_view": "neutral",
+   "ai_adjust": -3,
+   "ai_note": "小型金矿勘探商，无明确催化剂"
   },
   {
    "ticker": "LIFT.V",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "锂矿勘探板块疲软，跌幅较大需警惕融资稀释"
+   "ai_adjust": -5,
+   "ai_note": "锂矿勘探处于行业寒冬，跌幅显著"
   },
   {
    "ticker": "OC.V",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "微型多元勘探商零成交无消息，流动性风险极高"
-  },
-  {
-   "ticker": "V.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "微型铀矿勘探商暴跌32%无任何消息，高度可疑"
+   "ai_note": "多元化勘探定位模糊，市值极小风险高"
   },
   {
    "ticker": "STGO.TO",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "蒙古金矿生产商有地缘风险但运营尚可"
-  },
-  {
-   "ticker": "YMC.CN",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "微型勘探商暴跌29%无新闻，疑似融资或失败"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "蒙古国政治风险上升，跌幅反映市场担忧"
   },
   {
    "ticker": "UTWO.V",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "微型铀矿暴跌45%无任何公告，极高风险信号"
+   "ai_note": "铀矿勘探暴跌45%，市值仅千万，高风险标的"
+  },
+  {
+   "ticker": "YMC.CN",
+   "ai_view": "neutral",
+   "ai_adjust": -3,
+   "ai_note": "育空小型金矿勘探，无特殊催化剂"
   },
   {
    "ticker": "STUD.V",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "微型勘探商跌25%无消息，行业分类存疑需警惕"
+   "ai_adjust": -8,
+   "ai_note": "名称与业务描述矛盾，暴跌35%，数据存疑"
   },
   {
    "ticker": "IPT.V",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "墨西哥银矿生产商运营稳定，跌幅温和"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "墨西哥矿业政策风险上升，社区关系存隐患"
   },
   {
    "ticker": "MANU.V",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "微型铀矿勘探商跌23%无公告，名称与行业不符"
-  },
-  {
-   "ticker": "IRV.CN",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "小型金矿勘探商下跌13%无新闻催化"
+   "ai_adjust": -8,
+   "ai_note": "名称与业务描述矛盾，暴跌25%，疑似问题公司"
   },
   {
    "ticker": "AFM.V",
    "ai_view": "neutral",
+   "ai_adjust": -3,
+   "ai_note": "刚果金政治风险高，但Bisie锡矿基本面尚可"
+  },
+  {
+   "ticker": "IRV.CN",
+   "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "刚果金锡矿生产商市值大但地缘风险需折价"
+   "ai_note": "小型金矿勘探，走势平稳无亮点"
+  },
+  {
+   "ticker": "LAB.V",
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "勘探股暴跌25%无消息，可能存在未披露问题"
+  },
+  {
+   "ticker": "JUGR.V",
+   "ai_view": "neutral",
+   "ai_adjust": -3,
+   "ai_note": "小型金矿勘探商，无重大催化剂"
   },
   {
    "ticker": "NVO.TO",
    "ai_view": "red_flag",
    "ai_adjust": -7,
-   "ai_note": "Novo历史有重大钻探造假丑闻，反弹或是炒作"
-  },
-  {
-   "ticker": "JUGR.V",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "小型金矿勘探商跌16%无新闻，或遇钻探挫折"
+   "ai_note": "Egina项目烧钱无数无成果，反弹疑似炒作"
   },
   {
    "ticker": "FVI.TO",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "大型银金矿生产商基本面稳健，小幅回调正常"
+   "ai_adjust": 0,
+   "ai_note": "中型银金生产商，运营稳健，估值合理"
   }
  ]
 }
