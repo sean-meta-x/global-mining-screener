@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-11-29T22:07Z",
+ "generated_at": "2026-11-30T22:10Z",
  "model": "qwen3.7-plus",
  "market": "id",
  "items": [
   {
    "ticker": "TINS.JK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "国企锡企，量化高分与一月跌16.7%严重背离，治理与出口政策风险被低估"
+   "ai_adjust": -3,
+   "ai_note": "国企背景但受非法采矿及出口政策扰动，治理与合规风险被量化模型低估。"
   },
   {
    "ticker": "IFSH.JK",
-   "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "小盘镍企一月暴跌24%且零新闻，流动性与潜在治理问题堪忧"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "小市值镍矿企，流动性差且存在较高的股权稀释与大股东套现风险。"
   },
   {
    "ticker": "KKGI.JK",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "动量强劲但煤炭结构性逆风，涨幅或难持续"
+   "ai_adjust": 0,
+   "ai_note": "中型煤炭生产商，基本面稳健但缺乏短期催化剂，估值合理。"
   },
   {
    "ticker": "MBAP.JK",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "中小盘煤炭，短期动量尚可但缺乏新闻催化"
+   "ai_adjust": 0,
+   "ai_note": "治理规范的中型煤企，但市值较小且受煤炭周期影响，表现平稳。"
   },
   {
    "ticker": "AADI.JK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "Adaro煤炭分拆新上市，经营记录短，量化模型难以准确定价"
+   "ai_adjust": -3,
+   "ai_note": "作为Adaro新分拆上市的煤炭资产，需警惕禁售期解禁后的抛压风险。"
   },
   {
    "ticker": "MCOL.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "大盘煤炭股表现平稳，无突出风险亦无催化"
+   "ai_note": "煤炭物流与生产并重，背靠优质股东，治理良好，无重大隐藏风险。"
   },
   {
    "ticker": "BSSR.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "煤炭大盘股，走势温和，无显著异常信号"
+   "ai_note": "家族企业但治理专业，现金流良好，无显著量化外风险。"
   },
   {
    "ticker": "PTBA.JK",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "国有煤矿，股息率高但治理效率存疑，估值已反映"
+   "ai_adjust": 0,
+   "ai_note": "国有煤炭龙头，分红慷慨但面临长期的能源转型与ESG合规压力。"
   },
   {
    "ticker": "HRUM.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中型煤炭，走势平稳无异常，暂无额外风险"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "激进向镍矿转型导致资本开支剧增，未来存在较大的股权稀释风险。"
   },
   {
    "ticker": "SMGA.JK",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "小盘镍企市值仅5000亿盾，一月跌12%且零新闻，流动性风险高"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "极小市值镍矿股，存在明显的概念炒作痕迹与大股东减持风险。"
   },
   {
    "ticker": "ADRO.JK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "煤炭业务已分拆至AADI，转型绿色能源中，量化评分或高估旧业务"
-  },
-  {
-   "ticker": "NCKL.JK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "镍供给过剩压力持续，大盘镍企估值承压，零新闻缺乏支撑"
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "治理结构在印尼煤企中最优，分拆AADI后资产负债表将大幅改善。"
   },
   {
    "ticker": "DKFT.JK",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "一月暴涨21%却无任何新闻，疑似游资炒作，追高风险极大"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "小市值镍矿企，基本面薄弱，易受市场情绪与大股东炒作影响。"
   },
   {
    "ticker": "DWGL.JK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "小盘煤炭一月跌13%，无新闻支撑，基本面或存隐忧"
+   "ai_adjust": -3,
+   "ai_note": "小型煤炭生产商，流动性匮乏且公司治理透明度不足，存在折价风险。"
+  },
+  {
+   "ticker": "NCKL.JK",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "镍矿主力生产商，但HPAL项目资本开支巨大，需警惕后续融资稀释。"
   },
   {
    "ticker": "ITMG.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "高股息煤炭蓝筹，母公司Banpu背景稳定，估值合理"
+   "ai_view": "bullish",
+   "ai_adjust": 4,
+   "ai_note": "泰国Banpu控股，治理规范且分红极高，量化模型未充分体现其股息价值。"
   },
   {
    "ticker": "GEMS.JK",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "大盘煤炭走势偏弱，无新闻催化，略低于预期"
+   "ai_adjust": 0,
+   "ai_note": "国际私募控股，治理规范，现金流稳健，无显著负面隐藏风险。"
   },
   {
    "ticker": "NICL.JK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "锡生产商，中小盘走势温和，行业波动需关注"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "小市值锡镍矿企，业务规模小且存在大股东高位套现的潜在风险。"
+  },
+  {
+   "ticker": "ANTM.JK",
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "国有镍矿巨头，但受政府干预较多，项目审批慢且治理效率低下。"
   },
   {
    "ticker": "INDY.JK",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "一月暴跌近19%且零新闻，转型叙事未能支撑股价，风险显著"
-  },
-  {
-   "ticker": "ANTM.JK",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "国有矿业巨头，政策干预风险高，镍价承压下弹性不足"
+   "ai_adjust": -4,
+   "ai_note": "煤炭主业承压，激进投资电动车与绿能导致资本开支庞大，稀释风险高。"
   },
   {
    "ticker": "TOBA.JK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "煤炭向新能源转型中，一月跌6.6%，转型期不确定性大"
+   "ai_note": "从煤炭向新能源转型，资本开支巨大且新业务盈利存疑，存在稀释风险。"
   }
  ]
 }
