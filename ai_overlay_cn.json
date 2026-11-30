@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-11-29T22:22Z",
+ "generated_at": "2026-11-30T22:25Z",
  "model": "qwen3.7-plus",
  "market": "cn",
  "items": [
   {
    "ticker": "000807.SZ",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "云南水电季节性限电风险压制铝冶炼产能，一月跌近15%"
+   "ai_adjust": -3,
+   "ai_note": "月跌17%无利好对冲，前高管腐败案影响治理评分"
   },
   {
    "ticker": "000933.SZ",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "煤铝双主业承压，一月跌幅超15%反映基本面走弱"
+   "ai_note": "月跌17%与同行同步但无新闻催化，需警惕机构减持"
   },
   {
    "ticker": "601001.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "山西国企煤炭，估值合理，无突出风险信号"
+   "ai_adjust": -1,
+   "ai_note": "晋能控股煤企，基本面稳健但板块整体承压"
   },
   {
    "ticker": "601600.SS",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "中铝历史上资本配置效率低、ROE长期偏弱，量化分偏高"
+   "ai_note": "中铝历史ROE偏低、资本配置效率差，估值长期受压"
   },
   {
    "ticker": "002532.SZ",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "铝价回调叠加一月跌13%，短期动能恶化"
+   "ai_adjust": -3,
+   "ai_note": "月跌近14%无消息面解释，前高管被查治理存疑"
   },
   {
    "ticker": "600546.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "山西中型煤企，分红稳定，无异常信号"
-  },
-  {
-   "ticker": "002466.SZ",
-   "ai_view": "red_flag",
-   "ai_adjust": -4,
-   "ai_note": "SQM收购遗留高负债，锂价持续低迷下偿债压力突出"
+   "ai_adjust": -1,
+   "ai_note": "山西地方煤企，体量偏小流动性一般"
   },
   {
    "ticker": "601101.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "北京小型煤企，流动性一般但无重大风险"
+   "ai_adjust": -1,
+   "ai_note": "昊华能源中小市值煤企，无突出催化亦无重大风险"
+  },
+  {
+   "ticker": "002466.SZ",
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "SQM收购遗留高负债，锂价低迷下偿债压力突出"
+  },
+  {
+   "ticker": "600971.SS",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "恒源煤电体量较小，板块联动下跌无独立利空"
   },
   {
    "ticker": "002128.SZ",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型露天煤矿，成本优势明显，估值合理"
-  },
-  {
-   "ticker": "600971.SS",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "小盘煤企一月跌13.8%，流动性与基本面均承压"
+   "ai_adjust": -1,
+   "ai_note": "霍林河露天煤业运营稳定，跌幅温和"
   },
   {
    "ticker": "601898.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型央企煤炭，高股息防御属性强"
-  },
-  {
-   "ticker": "600595.SS",
-   "ai_view": "red_flag",
-   "ai_adjust": -3,
-   "ai_note": "一月暴跌18.5%为全榜最差，可能存在未披露经营压力"
+   "ai_adjust": -1,
+   "ai_note": "中煤能源央企龙头，高股息防御属性尚可"
   },
   {
    "ticker": "600219.SS",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "铝业中抗跌最强仅跌0.5%，产业链一体化优势显现"
+   "ai_adjust": 0,
+   "ai_note": "南山铝业一体化优势明显，月跌仅2.3%相对抗跌"
+  },
+  {
+   "ticker": "600595.SS",
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "中孚实业月跌18%居首，财务紧张叠加治理隐忧"
   },
   {
    "ticker": "601225.SS",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "陕煤大盘龙头，高分红低波动，机构底仓品种"
+   "ai_adjust": 0,
+   "ai_note": "陕煤股份大市值高分红，板块回调中表现韧性"
   },
   {
    "ticker": "002192.SZ",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "锂业景气下行周期，中小厂商利润承压明显"
+   "ai_note": "融捷股份锂矿标的，锂价下行周期盈利承压"
   },
   {
    "ticker": "600508.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "上海小型煤企，运营平稳无异常"
+   "ai_adjust": -1,
+   "ai_note": "上海大屯能源中小市值煤企，无突出亮点"
   },
   {
    "ticker": "600490.SS",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "鹏欣矿业一月跌14.4%，海外矿产治理风险需警惕"
-  },
-  {
-   "ticker": "002379.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "中国宏桥曾有做空报告及财务争议，治理折价持续"
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "鹏欣资源前实控人涉操纵市场被查，治理风险极高"
   },
   {
    "ticker": "601899.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "紫金矿业金铜多元布局稳健，回调后估值合理"
+   "ai_note": "紫金矿业全球化矿业龙头，执行力强但估值已充分"
   },
   {
-   "ticker": "601958.SS",
+   "ticker": "002379.SZ",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "钼业龙头，一月仅跌3.3%，小金属供需格局稳定"
+   "ai_note": "中国宏桥全球最大民营铝企，成本优势突出"
+  },
+  {
+   "ticker": "000983.SZ",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "西山煤电焦煤标的，跌幅温和但缺乏催化"
   }
  ]
 }
