@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-11-30T22:47Z",
+ "generated_at": "2026-12-01T22:52Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
   {
-   "ticker": "MMY.V",
+   "ticker": "VIO.V",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "运营问题频发，管理层信誉存疑，历史上有稀释记录"
+   "ai_adjust": -3,
+   "ai_note": "微型勘探公司高分但下跌，量化信号或为技术假象"
+  },
+  {
+   "ticker": "MMY.V",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "生产商温和回调，无重大新闻，基本面尚可"
   },
   {
    "ticker": "THX.V",
    "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "塞古拉金矿投产顺利，基本面扎实，动量正面"
+   "ai_adjust": 2,
+   "ai_note": "生产商量价齐升动量强劲，为列表中最优标的"
   },
   {
    "ticker": "MJS.V",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "市值极小却标注为生产商，跌幅异常，疑似壳公司"
+   "ai_adjust": -5,
+   "ai_note": "生产商量化高分却大跌18%，存在未反映的利空"
   },
   {
    "ticker": "SBI.TO",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "巴西小型生产商，运营稳定但增长有限"
-  },
-  {
-   "ticker": "V.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "铀矿勘探商暴跌43%，市值仅1400万，疑似空壳"
-  },
-  {
-   "ticker": "VIO.V",
-   "ai_view": "neutral",
+   "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "小型金矿勘探商，无明确催化剂"
+   "ai_note": "生产商大幅回调近17%，量化模型未能捕捉风险"
   },
   {
    "ticker": "LIFT.V",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "锂矿勘探处于行业寒冬，跌幅显著"
+   "ai_adjust": -4,
+   "ai_note": "锂矿勘探股暴跌近30%，行业逆风叠加流动性差"
+  },
+  {
+   "ticker": "V.V",
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "微型铀矿股暴跌41%市值仅1500万，高度警惕"
   },
   {
    "ticker": "OC.V",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "多元化勘探定位模糊，市值极小风险高"
+   "ai_adjust": -3,
+   "ai_note": "资本公司疑似壳公司，微型市值需防稀释风险"
   },
   {
    "ticker": "STGO.TO",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "蒙古国政治风险上升，跌幅反映市场担忧"
-  },
-  {
-   "ticker": "UTWO.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "铀矿勘探暴跌45%，市值仅千万，高风险标的"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "中型金矿生产商回调温和，基本面相对稳健"
   },
   {
    "ticker": "YMC.CN",
-   "ai_view": "neutral",
+   "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "育空小型金矿勘探，无特殊催化剂"
+   "ai_note": "微型金矿勘探股下跌16%，流动性与稀释风险高"
   },
   {
    "ticker": "STUD.V",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "名称与业务描述矛盾，暴跌35%，数据存疑"
+   "ai_adjust": -5,
+   "ai_note": "公司名称含铀却标为金矿，分类错误且暴跌36%"
+  },
+  {
+   "ticker": "IBAT.V",
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "微型多元勘探股暴跌31%，市值过小风险极高"
+  },
+  {
+   "ticker": "UTWO.V",
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "微型铀矿股暴跌29%市值仅1200万，警惕归零"
   },
   {
    "ticker": "IPT.V",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "墨西哥矿业政策风险上升，社区关系存隐患"
+   "ai_adjust": -2,
+   "ai_note": "白银生产商温和回调，关注墨西哥运营及政策风险"
+  },
+  {
+   "ticker": "IRV.CN",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "微型金矿勘探股下跌15%，需关注资金消耗速度"
   },
   {
    "ticker": "MANU.V",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "名称与业务描述矛盾，暴跌25%，疑似问题公司"
-  },
-  {
-   "ticker": "AFM.V",
-   "ai_view": "neutral",
-   "ai_adjust": -3,
-   "ai_note": "刚果金政治风险高，但Bisie锡矿基本面尚可"
-  },
-  {
-   "ticker": "IRV.CN",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "小型金矿勘探，走势平稳无亮点"
+   "ai_adjust": -5,
+   "ai_note": "公司名称含铀却标为金矿，分类异常且暴跌27%"
   },
   {
    "ticker": "LAB.V",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "勘探股暴跌25%无消息，可能存在未披露问题"
+   "ai_adjust": -3,
+   "ai_note": "微型金矿勘探股跌20%，虽有潜力但烧钱风险高"
+  },
+  {
+   "ticker": "AFM.V",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "锡矿中型生产商市值15亿，回调温和质地较优"
   },
   {
    "ticker": "JUGR.V",
-   "ai_view": "neutral",
+   "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "小型金矿勘探商，无重大催化剂"
+   "ai_note": "微型金矿勘探股下跌15%，无新闻支撑高分存疑"
   },
   {
    "ticker": "NVO.TO",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "Egina项目烧钱无数无成果，反弹疑似炒作"
-  },
-  {
-   "ticker": "FVI.TO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中型银金生产商，运营稳健，估值合理"
+   "ai_adjust": -4,
+   "ai_note": "Novo有 promoter 历史劣迹，高分零回报需警惕"
   }
  ]
 }
