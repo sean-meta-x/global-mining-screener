@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-11-30T22:01Z",
+ "generated_at": "2026-12-01T22:04Z",
  "model": "qwen3.7-plus",
  "market": "uk",
  "items": [
   {
    "ticker": "THX.L",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "Seguela金矿达产顺利，量化评分合理反映基本面"
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "塞古拉金矿稳产高产，无重大隐性风险，维持看多。"
   },
   {
    "ticker": "SRB.L",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小市值巴西金矿商，历史产量指引频繁不达预期"
-  },
-  {
-   "ticker": "SLP.L",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "铂族金属价格持续疲软，量化未充分反映钯铑下行"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "帕利托金矿现金流尚可，但小盘股流动性差且后续项目存在不确定性。"
   },
   {
    "ticker": "POW.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "千万市值镍矿勘探商，稀释风险极高，评分虚高"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "微型镍矿勘探股，流动性极差且无实质产出，量化高分系短期资金炒作。"
   },
   {
    "ticker": "YCA.L",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "实物铀持仓结构透明，走势跟随铀价，无隐藏风险"
+   "ai_note": "纯实物铀持仓，无采矿与运营风险，走势完全绑定铀价，中性看待。"
+  },
+  {
+   "ticker": "ZIOC.L",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "刚果(布)铁矿开发项目长期停滞，资金链紧张，存在极高融资与地缘风险。"
   },
   {
    "ticker": "THS.L",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "南非PGM生产商，钯铑价格暴跌严重侵蚀利润"
-  },
-  {
-   "ticker": "ZIOC.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -9,
-   "ai_note": "刚果铁矿长期停滞开发商，反复稀释，治理堪忧"
+   "ai_note": "铂族金属价格低迷叠加南非电力与运营风险，基本面承压，需警惕下行。"
   },
   {
    "ticker": "CMCL.L",
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "津巴布韦宏观与政策风险极高，外汇管制严重影响利润汇出，建议规避。"
+  },
+  {
+   "ticker": "SLP.L",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "津巴布韦Blanket金矿，政策与汇兑风险被低估"
+   "ai_adjust": -4,
+   "ai_note": "同样受制于铂族金属价格下跌及南非运营环境恶化，短期缺乏反转催化。"
   },
   {
    "ticker": "CAML.L",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "北马其顿铜锌矿运营稳健，但金属价格承压"
+   "ai_adjust": -2,
+   "ai_note": "巴尔干地区运营稳健且分红慷慨，但铜锌价格走弱拖累短期盈利预期。"
   },
   {
    "ticker": "RSG.L",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中型金矿商多资产组合分散，量化评分基本合理"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "马里地缘政治风险显著上升，可能影响西非矿区运营与物流，需降低权重。"
+  },
+  {
+   "ticker": "GGP.L",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "核心资产Havieron依赖纽蒙特开发，大股东战略调整带来项目推进不确定性。"
+  },
+  {
+   "ticker": "MET1.L",
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "微型铀矿勘探股，项目处于极早期，流动性枯竭风险大于基本面改善。"
   },
   {
    "ticker": "ATYM.L",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "西班牙Riotinto铜矿运营良好，无重大隐藏风险"
-  },
-  {
-   "ticker": "GGP.L",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "Havieron项目推进中，大市值流动性充足"
-  },
-  {
-   "ticker": "MET1.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "千万市值铀矿勘探商，早期项目稀释风险极大"
+   "ai_adjust": -1,
+   "ai_note": "西班牙里奥廷托铜矿运营成熟，现金流良好，但受铜价回调影响短期承压。"
   },
   {
    "ticker": "EDV.L",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "西非大型金矿商运营成熟，量化评分基本匹配"
+   "ai_view": "caution",
+   "ai_adjust": -6,
+   "ai_note": "布基纳法索矿区面临严重安全与地缘威胁，西非整体风险溢价需重新评估。"
   },
   {
    "ticker": "JLP.L",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "小市值PGM商，历史执行不力且治理争议频出"
+   "ai_adjust": -8,
+   "ai_note": "公司治理存疑且历史上有频繁稀释与复杂关联交易记录，基本面难以信任。"
   },
   {
    "ticker": "ALTN.L",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "哈萨克斯坦金矿，政策变动与社区风险需警惕"
+   "ai_adjust": -4,
+   "ai_note": "哈萨克斯坦金矿运营尚可，但小盘股流动性差且当地公司治理透明度一般。"
   },
   {
    "ticker": "PAF.L",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "南非金矿商资产组合稳健，量化评分合理"
+   "ai_adjust": -2,
+   "ai_note": "南非金矿成本控制优秀，但难以完全规避当地电力短缺与劳资纠纷风险。"
   },
   {
    "ticker": "KEFI.L",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "埃塞俄比亚及沙特勘探商，小市值且地缘风险高"
-  },
-  {
-   "ticker": "AURA.L",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "毛里塔尼亚铀矿勘探商，市值极小有稀释风险"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "埃塞俄比亚矿区面临严峻的地缘冲突与外汇管制风险，项目推进极度困难。"
   },
   {
    "ticker": "VALT.L",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型PGM生产商，量化评分基本反映行业地位"
+   "ai_view": "red_flag",
+   "ai_adjust": -10,
+   "ai_note": "核心资产位于俄罗斯，面临极高的国际制裁与流动性冻结风险，建议直接剔除。"
+  },
+  {
+   "ticker": "HOC.L",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "秘鲁社区阻工与阿根廷宏观动荡双重夹击，拉美矿区运营风险显著增加。"
   }
  ]
 }
