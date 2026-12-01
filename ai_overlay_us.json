@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-11-29T21:49Z",
+ "generated_at": "2026-12-01T21:54Z",
  "model": "qwen3.7-plus",
  "market": "us",
  "items": [
   {
    "ticker": "JAGU",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微盘铀矿股暴跌无消息，疑似稀释或钻探失败"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "微型铀矿勘探商，无催化剂，高稀释风险"
   },
   {
    "ticker": "IONR",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "锂开发商Rhyolite Ridge许可审批存在不确定性"
-  },
-  {
-   "ticker": "REA",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "稀土勘探股月跌超50%无公告，高度疑似融资稀释"
+   "ai_adjust": -5,
+   "ai_note": "Rhyolite Ridge许可证延迟，成本超支为已知风险"
   },
   {
    "ticker": "CMCL",
-   "ai_view": "caution",
+   "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "金矿生产商历史治理存疑，估值需打折"
-  },
-  {
-   "ticker": "FNUC",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微盘铀股暴跌近60%无新闻，极可能已稀释或项目失败"
+   "ai_note": "津巴布韦运营，管辖权风险需关注"
   },
   {
    "ticker": "FSM",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中型银矿商走势平稳，无特殊风险信号"
+   "ai_adjust": -2,
+   "ai_note": "秘鲁和布基纳法索有社区和安全风险"
   },
   {
-   "ticker": "GRML",
+   "ticker": "FNUC",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "格陵兰PGM勘探股大跌，当地采矿许可极难获取"
+   "ai_adjust": -7,
+   "ai_note": "微型铀矿股，疑似炒作，无实质进展"
   },
   {
    "ticker": "ELVR",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "锂生产商月跌逾两成，需关注运营与资金状况"
+   "ai_note": "新组建公司，生产商标签存疑"
   },
   {
-   "ticker": "NKOSF",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "微盘金矿勘探股无消息大跌，流动性与稀释风险高"
+   "ticker": "GRML",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "格陵兰采矿面临严格ESG和许可风险"
   },
   {
    "ticker": "BVN",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "秘鲁大型矿商面临社区冲突与政策不确定性"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "秘鲁运营面临社区和政治风险"
   },
   {
-   "ticker": "ALOY",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "稀土开发商月跌近45%，融资与执行风险较高"
+   "ticker": "REA",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "一月暴跌44%无消息，疑似稀释或失败"
   },
   {
    "ticker": "LAC",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "Thacker Pass项目面临法律诉讼与环保许可挑战"
+   "ai_note": "Thacker Pass遭原住民反对，融资稀释"
+  },
+  {
+   "ticker": "ALOY",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "一月跌27%无消息，稀土开发商风险高"
   },
   {
    "ticker": "IMPUY",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "PGM价格低迷但股价相对稳定，行业逆风"
-  },
-  {
-   "ticker": "AABB",
-   "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "小盘金矿股有促销炒作历史，治理风险突出"
+   "ai_note": "PGM结构性衰退，南非运营风险"
   },
   {
    "ticker": "NMG",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "石墨开发商融资困难，项目推进存不确定性"
+   "ai_note": "石墨市场疲软，项目融资存在挑战"
   },
   {
-   "ticker": "NB",
+   "ticker": "AABB",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "已知炒作股票，公司治理堪忧"
+  },
+  {
+   "ticker": "SQM",
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "智利国有化风险，Codelco合作稀释价值"
+  },
+  {
+   "ticker": "ITRG",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "稀土开发商长期未投产，资金消耗与执行风险大"
-  },
-  {
-   "ticker": "SLI",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "锂开发商月跌28%，合作伙伴变动需关注"
+   "ai_note": "一月跌27%，行业标签可能有误"
   },
   {
    "ticker": "OGC",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "唯一正收益金矿商，运营稳健但无突出催化剂"
+   "ai_note": "菲律宾运营有社区风险，但近期表现正面"
   },
   {
-   "ticker": "SQM",
+   "ticker": "SLI",
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "Lanxess退出合作，阿肯色项目重大挫折"
+  },
+  {
+   "ticker": "NB",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "智利锂矿巨头面临国有化政策风险"
+   "ai_note": "内布拉斯加项目融资困难，进度延迟"
   },
   {
-   "ticker": "GAU",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中型金矿商跌幅温和，无重大异常信号"
+   "ticker": "CLRSF",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "微型铜矿勘探商，一月暴跌44%疑似稀释"
   }
  ]
 }
