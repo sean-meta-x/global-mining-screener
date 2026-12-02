@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-01T22:19Z",
+ "generated_at": "2026-12-02T22:20Z",
  "model": "qwen3.7-plus",
  "market": "hk",
  "items": [
   {
    "ticker": "1712.HK",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "金矿生产商基本面稳健，但中国新疆运营存治理隐忧"
+   "ai_adjust": 1,
+   "ai_note": "西澳金矿稳定产出，估值合理但缺乏新催化剂"
   },
   {
    "ticker": "0621.HK",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "南非金矿勘探商，持续亏损且历史多次摊薄配股"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "长期壳股特征，反复收购落空，稀释与治理风险极高"
   },
   {
    "ticker": "1229.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "市值不足八千万，流动性极差，煤炭资产边缘化"
+   "ai_adjust": -6,
+   "ai_note": "市值不足八千万，流动性极差，历史治理问题严重"
+  },
+  {
+   "ticker": "2489.HK",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "乌兹别克金矿新上市，产能爬坡中，需观察执行力"
   },
   {
    "ticker": "1303.HK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "小市值煤炭公司，治理透明度不足，量化评分偏高"
+   "ai_note": "小市值煤炭股，历史上有财务披露争议，流动性不足"
   },
   {
    "ticker": "0433.HK",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "历史上曾陷财务困境，钼矿运营稳定性存疑"
+   "ai_note": "曾长期停牌，重组历史复杂，治理透明度存疑"
   },
   {
    "ticker": "9696.HK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "收购SQM背负巨额债务，锂价下行周期压力巨大"
+   "ai_adjust": -3,
+   "ai_note": "收购SQM背负巨额债务，锂价低迷下偿债压力大"
   },
   {
    "ticker": "1208.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "Las Bambas社区阻断风险反复，运营中断隐患犹存"
-  },
-  {
-   "ticker": "2489.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "次新黄金股上市时间短，运营记录尚需验证"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "Las Bambas社区封路频繁，社会许可风险持续压制产量"
   },
   {
    "ticker": "2600.HK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "央企铝业龙头，估值与行业周期基本匹配"
-  },
-  {
-   "ticker": "1378.HK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "全球最大民营铝企，成本优势明显，评分合理"
+   "ai_adjust": -1,
+   "ai_note": "国企铝企产能过剩承压，盈利弹性有限"
   },
   {
    "ticker": "1258.HK",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "赞比亚铜矿面临汇率波动与政策不确定性"
+   "ai_note": "赞比亚等非洲矿区面临政策与汇率双重风险"
+  },
+  {
+   "ticker": "1378.HK",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "历史会计争议未完全消散，高负债叠加铝价下行"
   },
   {
    "ticker": "3636.HK",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "小型铜生产商，规模有限且信息透明度不足"
+   "ai_note": "新上市铜企，运营记录短，刚果矿区政治风险需关注"
   },
   {
    "ticker": "1898.HK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型央企煤炭生产商，分红稳定，评分合理"
+   "ai_adjust": 1,
+   "ai_note": "央企煤炭龙头，分红稳定，近期走势相对抗跌"
   },
   {
    "ticker": "1029.HK",
    "ai_view": "red_flag",
    "ai_adjust": -5,
-   "ai_note": "俄罗斯铁矿资产受地缘制裁风险，治理记录差"
+   "ai_note": "经历严重债务危机，铁矿石价格低迷下持续亏损"
   },
   {
    "ticker": "2302.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "铀矿概念长期看好，但短期产量与盈利有限"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "纳米比亚铀矿运营成本高，铀价复苏仍需时间验证"
   },
   {
    "ticker": "2362.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "镍矿主力生产商，印尼供给过剩压制镍价"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "镍价大幅回落拖累盈利，海外矿区运营不确定性高"
   },
   {
-   "ticker": "3833.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "新疆镍矿生产商，规模偏小，行业逆风明显"
+   "ticker": "2610.HK",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "关联交易占比较高，铝行业周期下行利润承压"
+  },
+  {
+   "ticker": "0975.HK",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "债务重组后元气未复，蒙古煤炭出口依赖口岸通关"
   },
   {
    "ticker": "2099.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "一月跌近12%，量化模型或低估运营与估值风险"
-  },
-  {
-   "ticker": "0975.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "蒙古煤炭出口依赖中蒙边境通关，物流风险持续"
+   "ai_adjust": -2,
+   "ai_note": "加拿大Jinchagou矿品位下滑，成本上升侵蚀利润"
   },
   {
    "ticker": "8203.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "市值不足五千万的壳股特征，多次配股摊薄严重"
+   "ai_adjust": -6,
+   "ai_note": "创业板仙股，历史涉欺诈指控，市值极小流动性枯竭"
   }
  ]
 }
