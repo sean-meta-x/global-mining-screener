@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-01T22:28Z",
+ "generated_at": "2026-12-02T22:29Z",
  "model": "qwen3.7-plus",
  "market": "cn",
  "items": [
   {
    "ticker": "000807.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "云南水电铝成本优势明显，无特殊风险"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "一月大跌近16%，铝价受地产拖累，量化未充分反映宏观需求疲软。"
   },
   {
    "ticker": "000933.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "煤电铝一体化布局，基本面稳健"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "跌幅超15%，煤铝双主业受宏观周期压制，需警惕盈利下修风险。"
   },
   {
    "ticker": "601001.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "山西国资煤企，经营平稳无亮点"
+   "ai_adjust": -1,
+   "ai_note": "焦煤价格承压，但长协煤占比较高，业绩韧性尚可，维持中性。"
   },
   {
    "ticker": "601600.SS",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "中铝历史包袱重，效率低于同行民企"
+   "ai_adjust": -4,
+   "ai_note": "历史包袱较重且氧化铝利润受挤压，国企治理溢价有限，建议谨慎。"
   },
   {
    "ticker": "002532.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "新疆低电价优势，私企管理尚可"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "新疆电解铝受能耗双控及电价波动影响，一月跌幅偏大，需关注成本。"
   },
   {
    "ticker": "600546.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "山西中型煤企，无特殊治理风险"
+   "ai_note": "动力煤价格回落但长协托底，估值合理，无重大治理瑕疵，中性看待。"
   },
   {
    "ticker": "601101.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "北京国资煤矿，运营平稳"
+   "ai_adjust": -1,
+   "ai_note": "焦煤业务受钢铁需求疲软影响，但资产负债表尚可，暂无明显暴雷风险。"
   },
   {
    "ticker": "002466.SZ",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "天齐锂业债务压力大，锂价下行冲击显著"
+   "ai_adjust": -5,
+   "ai_note": "锂价持续低迷且海外矿端扩产不及预期，高杠杆并购后遗症仍在发酵。"
   },
   {
    "ticker": "600971.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "安徽中型煤企，无重大异常"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "一月跌幅近14%，煤化工业务盈利承压，需警惕高负债下的流动性风险。"
   },
   {
    "ticker": "002128.SZ",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "国家电投旗下露天煤矿，运营稳定"
+   "ai_adjust": -2,
+   "ai_note": "蒙东煤炭产能稳定，分红率较高，但缺乏成长弹性，量化得分存在高估。"
   },
   {
    "ticker": "601898.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "大型央企煤企，分红稳定"
-  },
-  {
-   "ticker": "600595.SS",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "中孚实业负债率高，财务压力较大"
+   "ai_note": "央企煤炭龙头，长协比例高且分红稳定，下行空间有限，维持中性评级。"
   },
   {
    "ticker": "600219.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "南山铝业民企治理较好，产业链完整"
+   "ai_note": "铝加工产业链完整，抗周期能力较强，一月抗跌，基本面暂无明显恶化。"
+  },
+  {
+   "ticker": "600595.SS",
+   "ai_view": "red_flag",
+   "ai_adjust": -10,
+   "ai_note": "一月暴跌近18%，历史财务造假前科且资产负债率极高，存在退市风险。"
   },
   {
    "ticker": "601225.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "陕煤为优质动力煤龙头，近期表现抗跌"
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "唯一正收益标的，高分红且业绩确定性强，资金避险情绪推动，可逢低配置。"
   },
   {
    "ticker": "600508.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中煤能源子公司，经营平稳"
-  },
-  {
-   "ticker": "002192.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "融捷股份锂矿体量小，无特殊风险"
+   "ai_adjust": -1,
+   "ai_note": "中煤能源子公司，业务结构单一，受区域煤炭政策影响大，表现平庸。"
   },
   {
    "ticker": "600490.SS",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "鹏欣资源海外并购存疑，治理风险偏高"
+   "ai_adjust": -4,
+   "ai_note": "铜钴业务受海外刚果金地缘及物流扰动，前期并购商誉减值风险犹存。"
+  },
+  {
+   "ticker": "002192.SZ",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "甲基卡锂矿扩产进度屡次不及预期，锂价下行周期中业绩弹性大幅缩水。"
   },
   {
    "ticker": "002379.SZ",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "中国宏桥曾遭做空，治理透明度存疑"
+   "ai_adjust": -3,
+   "ai_note": "铝箔加工费持续走低，且与大股东关联交易复杂，需警惕公司治理风险。"
   },
   {
    "ticker": "601899.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 2,
-   "ai_note": "紫金矿业管理层优秀，量化评分偏低"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "铜金产量增长不及预期，且海外矿山社区及环保合规成本上升，压制估值。"
   },
   {
    "ticker": "000983.SZ",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "西山煤电为山西焦煤集团核心，运营正常"
+   "ai_adjust": -2,
+   "ai_note": "焦煤价格回调拖累业绩，且集团资产注入预期屡次落空，缺乏短期催化剂。"
   }
  ]
 }
