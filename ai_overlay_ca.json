@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-01T22:52Z",
+ "generated_at": "2026-12-02T22:50Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
   {
    "ticker": "VIO.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型勘探公司高分但下跌，量化信号或为技术假象"
-  },
-  {
-   "ticker": "MMY.V",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "生产商温和回调，无重大新闻，基本面尚可"
-  },
-  {
-   "ticker": "THX.V",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "生产商量价齐升动量强劲，为列表中最优标的"
-  },
-  {
-   "ticker": "MJS.V",
-   "ai_view": "red_flag",
    "ai_adjust": -5,
-   "ai_note": "生产商量化高分却大跌18%，存在未反映的利空"
-  },
-  {
-   "ticker": "SBI.TO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "生产商大幅回调近17%，量化模型未能捕捉风险"
+   "ai_note": "微盘无新闻且大跌，量化或误判流动性枯竭与庄家撤退。"
   },
   {
    "ticker": "LIFT.V",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "锂矿勘探股暴跌近30%，行业逆风叠加流动性差"
+   "ai_note": "锂矿勘探处于熊市，高量化得分掩盖了行业逆风与融资稀释风险。"
+  },
+  {
+   "ticker": "MMY.V",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "蒙古金矿生产商，流动性差但基本面尚可，量化得分基本合理。"
+  },
+  {
+   "ticker": "MJS.V",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "中国金矿生产商，面临潜在的治理与许可风险，零新闻掩盖了隐患。"
+  },
+  {
+   "ticker": "THX.V",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "科特迪瓦金矿主力生产商，近期涨幅符合基本面，量化得分有效。"
+  },
+  {
+   "ticker": "SBI.TO",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "巴西金矿生产商，面临当地社区许可与环保合规风险，需下调预期。"
   },
   {
    "ticker": "V.V",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "微型铀矿股暴跌41%市值仅1500万，高度警惕"
+   "ai_adjust": -8,
+   "ai_note": "微型铀矿股单月暴跌超40%且无新闻，极大概率是融资失败或拉高出货。"
   },
   {
    "ticker": "OC.V",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "资本公司疑似壳公司，微型市值需防稀释风险"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "微型多元化勘探壳公司，股价停滞且无新闻，典型的流动性陷阱。"
   },
   {
    "ticker": "STGO.TO",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "中型金矿生产商回调温和，基本面相对稳健"
+   "ai_note": "蒙古金矿生产商，基本面扎实但存在一定地缘管辖风险，微调即可。"
   },
   {
    "ticker": "YMC.CN",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型金矿勘探股下跌16%，流动性与稀释风险高"
+   "ai_adjust": -4,
+   "ai_note": "微型金矿勘探股持续下跌且无消息，量化高分可能源于过期的动量因子。"
   },
   {
    "ticker": "STUD.V",
-   "ai_view": "red_flag",
+   "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "公司名称含铀却标为金矿，分类错误且暴跌36%"
+   "ai_note": "微型股单月大跌近30%且无新闻，警惕未披露的钻探失败或私募稀释。"
   },
   {
    "ticker": "IBAT.V",
-   "ai_view": "red_flag",
+   "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "微型多元勘探股暴跌31%，市值过小风险极高"
+   "ai_note": "微型电池金属股大幅回调，量化模型未能识别电池金属板块的整体退潮。"
   },
   {
    "ticker": "UTWO.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "微型铀矿股暴跌29%市值仅1200万，警惕归零"
-  },
-  {
-   "ticker": "IPT.V",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "白银生产商温和回调，关注墨西哥运营及政策风险"
+   "ai_adjust": -4,
+   "ai_note": "微型铀矿股持续阴跌，缺乏实质性催化剂，量化高分系虚假繁荣。"
   },
   {
    "ticker": "IRV.CN",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型金矿勘探股下跌15%，需关注资金消耗速度"
+   "ai_adjust": -5,
+   "ai_note": "微型金矿股单月跌幅达25%，无新闻支撑，存在未公开的融资稀释风险。"
   },
   {
-   "ticker": "MANU.V",
+   "ticker": "IPT.V",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "墨西哥银矿生产商，股价横盘反映市场观望，需关注当地政策变动。"
+  },
+  {
+   "ticker": "CEXY.CN",
    "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "公司名称含铀却标为金矿，分类异常且暴跌27%"
+   "ai_adjust": -8,
+   "ai_note": "微型铜矿股暴跌超35%且无公告，极可能是钻探失利或面临退市风险。"
   },
   {
    "ticker": "LAB.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型金矿勘探股跌20%，虽有潜力但烧钱风险高"
+   "ai_adjust": -5,
+   "ai_note": "微型金矿股大幅回撤，量化模型忽略了早期勘探项目极高的失败概率。"
   },
   {
    "ticker": "AFM.V",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "锡矿中型生产商市值15亿，回调温和质地较优"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "刚果金锡矿主力生产商，虽产量稳定但面临极高的地缘与政策风险。"
   },
   {
    "ticker": "JUGR.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型金矿勘探股下跌15%，无新闻支撑高分存疑"
+   "ai_adjust": -4,
+   "ai_note": "微型金矿股下跌且无新闻，量化高分可能误读了低流动性带来的波动。"
   },
   {
    "ticker": "NVO.TO",
-   "ai_view": "red_flag",
+   "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "Novo有 promoter 历史劣迹，高分零回报需警惕"
+   "ai_note": "微型金矿股阴跌不止，缺乏核心资产催化剂，需警惕管理层套现或稀释。"
   }
  ]
 }
