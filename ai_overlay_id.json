@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:13Z",
+ "generated_at": "2026-12-02T22:14Z",
  "model": "qwen3.7-plus",
  "market": "id",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "TINS.JK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "印尼锡矿出口政策多变且非法采矿整顿影响产量，需警惕。"
+   "ai_note": "国企背景但常受非法采矿及出口政策扰动，治理风险需警惕。"
   },
   {
    "ticker": "IFSH.JK",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "小市值镍企面临环保合规与冶炼厂配额风险，流动性差。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "镍业务体量小且流动性一般，缺乏明确催化剂，维持中性观察。"
   },
   {
    "ticker": "KKGI.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "煤炭基本面稳健，动量良好，暂无明显量化外风险。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "短期涨幅过大且市值偏小，需警惕游资炒作与流动性折价风险。"
   },
   {
    "ticker": "MBAP.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "产量稳定且估值合理，短期动量佳，维持中性观察。"
+   "ai_note": "业绩稳健但缺乏重大扩产催化剂，估值已合理反映当前煤价。"
   },
   {
    "ticker": "AADI.JK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "刚从Adaro分拆上市，存在锁定期解禁抛压及流动性风险。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "资产剥离后主业更纯粹，但需关注新架构下的治理与分红政策。"
   },
   {
    "ticker": "MCOL.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "煤炭产能释放正常，无重大治理瑕疵，量化评分合理。"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "背后财团关联交易频繁，公司治理与高溢价收购历史需重点防范。"
   },
   {
    "ticker": "BSSR.JK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "经营稳健的中型煤企，分红稳定，暂无需额外调整。"
+   "ai_adjust": 1,
+   "ai_note": "家族企业治理相对规范且分红慷慨，但煤炭转型长期承压。"
   },
   {
    "ticker": "HRUM.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "煤炭向镍及新能源转型中，资本开支增加但战略清晰。"
+   "ai_note": "镍业务转型推进中，但短期镍价低迷拖累整体盈利预期。"
   },
   {
    "ticker": "PTBA.JK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "国企煤炭龙头，高股息提供安全垫，转型风险已被定价。"
+   "ai_adjust": -1,
+   "ai_note": "国企高股息受政策保障，但需承担国内煤炭保供义务压制利润。"
   },
   {
    "ticker": "SMGA.JK",
-   "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "极小市值镍企，存在严重的股权稀释及项目延期风险。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "市值极小且镍价处于下行周期，流动性与基本面双重承压。"
   },
   {
    "ticker": "ADRO.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "剥离煤炭资产后聚焦铝及新能源，业务重构期估值承压。"
+   "ai_note": "转型金属矿产控股平台，战略清晰但新资产盈利仍需时间验证。"
   },
   {
    "ticker": "DKFT.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "镍矿储量丰富，但受印尼镍矿配额审批进度影响较大。"
+   "ai_note": "镍矿储量尚可，但冶炼产能释放进度及环保合规性需持续跟踪。"
   },
   {
    "ticker": "DWGL.JK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "小市值煤炭股，历史上有过度宣传嫌疑，治理结构存疑。"
+   "ai_adjust": -2,
+   "ai_note": "体量较小且业务单一，抗周期风险能力弱，缺乏机构资金关注。"
   },
   {
    "ticker": "ITMG.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "万宝集团背景，成本控制优秀，高股息属性未被量化低估。"
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "治理规范且分红极其慷慨，资产负债表健康，具备较强防御属性。"
   },
   {
    "ticker": "NCKL.JK",
-   "ai_view": "caution",
+   "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "镍价持续低迷导致利润承压，且冶炼厂面临合规审查。"
+   "ai_note": "产能扩张激进导致资本开支庞大，短期自由现金流承压。"
   },
   {
    "ticker": "GEMS.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "煤炭产量达标，现金流充裕，量化模型已充分反映其价值。"
-  },
-  {
-   "ticker": "ANTM.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "国企镍矿龙头，受镍价拖累，但黄金业务提供额外对冲。"
-  },
-  {
-   "ticker": "INDY.JK",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "激进转型新能源导致现金流恶化，高负债与稀释风险极高。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "股权结构复杂且历史上有过重组争议，治理透明度有待提升。"
   },
   {
    "ticker": "NICL.JK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "锡矿出口许可证屡遭暂停，政策不确定性严重压制估值。"
+   "ai_adjust": -2,
+   "ai_note": "锡矿业务受印尼出口政策影响大，且小市值易受资金操纵。"
+  },
+  {
+   "ticker": "ANTM.JK",
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "国企治理痼疾难除，海外项目屡现延期，政治干预风险极高。"
+  },
+  {
+   "ticker": "INDY.JK",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "激进转型电动车领域导致债务高企，煤炭主业现金流被严重消耗。"
   },
   {
    "ticker": "TOBA.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "煤炭基本盘稳固，正布局可再生能源，暂无重大治理风险。"
+   "ai_note": "能源转型逻辑顺畅，但传统煤炭资产仍占主导，需关注绿电投资回报。"
   }
  ]
 }
