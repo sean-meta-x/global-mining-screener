@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-02T21:54Z",
+ "generated_at": "2026-12-03T21:52Z",
  "model": "qwen3.7-plus",
  "market": "us",
  "items": [
   {
    "ticker": "JAGU",
    "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "微型铀矿勘探商无新闻却高分，疑似炒作后回调，稀释风险极大"
+   "ai_adjust": -8,
+   "ai_note": "微型铀矿勘探股，无新闻，高稀释与炒作风险极大"
   },
   {
    "ticker": "IONR",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "Rhyolite Ridge项目许可和融资存疑，锂价低迷加剧压力"
+   "ai_adjust": -4,
+   "ai_note": "Rhyolite Ridge项目许可与融资反复延迟，量化模型未反映执行风险"
   },
   {
    "ticker": "CMCL",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "津巴布韦政治风险持续但Blanket矿山运营稳定分红可靠"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "津巴布韦Blanket矿面临主权风险与资金汇回限制"
   },
   {
    "ticker": "FSM",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型银矿商运营稳健小幅回调属正常波动无重大隐患"
+   "ai_note": "中型银矿商运营稳定，估值合理，无明显隐藏风险"
   },
   {
    "ticker": "FNUC",
    "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "微型铀矿股无实质进展高分与暴跌背离警惕稀释风险"
+   "ai_adjust": -7,
+   "ai_note": "微型铀矿壳公司特征明显，疑似炒作标的，流动性极差"
   },
   {
    "ticker": "ELVR",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "公司知名度低无新闻支撑估值需警惕流动性和信息不透明"
+   "ai_note": "澳洲锂矿商，锂价低迷叠加产能过剩，盈利前景承压"
   },
   {
    "ticker": "BVN",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "秘鲁运营受社区冲突和劳工问题困扰产量持续承压"
-  },
-  {
-   "ticker": "GRML",
-   "ai_view": "red_flag",
    "ai_adjust": -4,
-   "ai_note": "格陵兰勘探股无新闻却暴涨25%疑似炒作拉高出货"
-  },
-  {
-   "ticker": "LAC",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "Thacker Pass项目争议大GM交易复杂股权稀释严重"
+   "ai_note": "秘鲁最大矿企但社区冲突频发，一月跌幅15%暗示运营隐患"
   },
   {
    "ticker": "REA",
    "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "稀土勘探股一月暴跌近40%，无新闻支撑，疑似资金出逃"
+  },
+  {
+   "ticker": "LAC",
+   "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "稀土勘探股暴跌42%无任何新闻典型炒作崩盘特征"
+   "ai_note": "Thacker Pass项目面临诉讼与融资不确定性，通用汽车撤资后前景存疑"
   },
   {
    "ticker": "ALOY",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "稀土开发商大幅回调项目进展不明后续融资存疑"
+   "ai_note": "稀土开发商跌幅22%，项目推进与资金链风险需警惕"
   },
   {
    "ticker": "AABB",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "号称黄金生产商但产量极低治理混乱典型炒作壳公司"
-  },
-  {
-   "ticker": "IMPUY",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "津巴布韦PGM巨头运营真实但管辖风险和汇兑限制持续"
+   "ai_adjust": -8,
+   "ai_note": "前身亚洲宽带转型金矿，微型市值治理存疑，典型炒作股"
   },
   {
    "ticker": "OGC",
-   "ai_view": "bullish",
+   "ai_view": "neutral",
    "ai_adjust": 1,
-   "ai_note": "多地区黄金运营稳健近期表现优于同行略具吸引力"
+   "ai_note": "多司法管辖区金矿商，一月涨13.6%有基本面支撑，但菲律宾风险仍在"
   },
   {
    "ticker": "SQM",
    "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "智利锂矿国有化政策阴影笼罩，治理与分红风险长期压制估值"
+  },
+  {
+   "ticker": "NMG",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "加拿大石墨开发商，中国石墨出口管制是潜在催化剂，但融资风险犹存"
+  },
+  {
+   "ticker": "SLI",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "DLE技术路线合作伙伴变更，阿肯色项目进度落后于预期"
+  },
+  {
+   "ticker": "IMPUY",
+   "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "治理争议和CORFO法律纠纷持续叠加锂价下跌施压"
+   "ai_note": "南非PGM矿企受电动车替代催化converter需求长期下行压制"
+  },
+  {
+   "ticker": "NB",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "Elk Creek项目多年融资未果，执行力存疑，稀释风险高"
+  },
+  {
+   "ticker": "GRML",
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "微型PGM勘探股暴涨22%无新闻支撑，格陵兰政治风险叠加炒作嫌疑"
   },
   {
    "ticker": "ITRG",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "跌幅达26%项目整合和运营风险尚未被市场消化"
+   "ai_note": "一月跌超20%，美国金矿商但运营指标可能恶化，需关注成本压力"
   },
   {
-   "ticker": "NMG",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "石墨市场疲软Matawinie项目融资仍存较大不确定性"
-  },
-  {
-   "ticker": "SLI",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "DLE技术路线有前景但锂市低迷商业化仍需时间验证"
-  },
-  {
-   "ticker": "NB",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "Elk Creek项目多年延期融资反复管理层执行力存疑"
-  },
-  {
-   "ticker": "GAU",
-   "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "加纳Asanko矿山运营稳定金价支撑下近期表现尚可"
+   "ticker": "CLRSF",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "微型铜矿勘探股暴跌44%，市值仅1500万，流动性枯竭与稀释风险极高"
   }
  ]
 }
