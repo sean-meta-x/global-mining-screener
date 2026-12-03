@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-02T22:29Z",
+ "generated_at": "2026-12-03T22:25Z",
  "model": "qwen3.7-plus",
  "market": "cn",
  "items": [
   {
    "ticker": "000807.SZ",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "一月大跌近16%，铝价受地产拖累，量化未充分反映宏观需求疲软。"
+   "ai_adjust": -2,
+   "ai_note": "铝价承压叠加大幅回撤，量化未反映行业周期下行风险"
   },
   {
    "ticker": "000933.SZ",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "跌幅超15%，煤铝双主业受宏观周期压制，需警惕盈利下修风险。"
+   "ai_adjust": -2,
+   "ai_note": "一月跌幅与云铝同步，煤电铝一体化利润受挤压"
   },
   {
    "ticker": "601001.SS",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "焦煤价格承压，但长协煤占比较高，业绩韧性尚可，维持中性。"
+   "ai_note": "晋能控股煤企，回撤温和但缺乏明确催化"
   },
   {
    "ticker": "601600.SS",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "历史包袱较重且氧化铝利润受挤压，国企治理溢价有限，建议谨慎。"
+   "ai_adjust": -3,
+   "ai_note": "中铝历史治理与债务包袱较重，量化模型难以定价"
   },
   {
    "ticker": "002532.SZ",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "新疆电解铝受能耗双控及电价波动影响，一月跌幅偏大，需关注成本。"
+   "ai_adjust": -2,
+   "ai_note": "天山铝业回撤近15%，铝板块系统性风险暴露"
   },
   {
    "ticker": "600546.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "动力煤价格回落但长协托底，估值合理，无重大治理瑕疵，中性看待。"
+   "ai_adjust": -1,
+   "ai_note": "山煤国际回撤可控，但煤炭板块整体承压"
   },
   {
    "ticker": "601101.SS",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "焦煤业务受钢铁需求疲软影响，但资产负债表尚可，暂无明显暴雷风险。"
+   "ai_note": "昊华能源回撤温和，无明显治理或稀释风险信号"
   },
   {
    "ticker": "002466.SZ",
-   "ai_view": "caution",
+   "ai_view": "red_flag",
    "ai_adjust": -5,
-   "ai_note": "锂价持续低迷且海外矿端扩产不及预期，高杠杆并购后遗症仍在发酵。"
+   "ai_note": "天齐锂业收购SQM遗留高负债，锂价低迷下偿债压力巨大"
   },
   {
    "ticker": "600971.SS",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "一月跌幅近14%，煤化工业务盈利承压，需警惕高负债下的流动性风险。"
+   "ai_adjust": -2,
+   "ai_note": "恒源煤电跌幅偏大，中小煤企流动性与盈利弹性弱"
   },
   {
    "ticker": "002128.SZ",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "蒙东煤炭产能稳定，分红率较高，但缺乏成长弹性，量化得分存在高估。"
+   "ai_adjust": -1,
+   "ai_note": "霍林河煤炭回撤温和，露天开采成本优势尚可"
   },
   {
    "ticker": "601898.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "央企煤炭龙头，长协比例高且分红稳定，下行空间有限，维持中性评级。"
-  },
-  {
-   "ticker": "600219.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "铝加工产业链完整，抗周期能力较强，一月抗跌，基本面暂无明显恶化。"
+   "ai_adjust": -1,
+   "ai_note": "中煤能源作为央企煤企回撤有限，防御属性尚可"
   },
   {
    "ticker": "600595.SS",
    "ai_view": "red_flag",
-   "ai_adjust": -10,
-   "ai_note": "一月暴跌近18%，历史财务造假前科且资产负债率极高，存在退市风险。"
+   "ai_adjust": -4,
+   "ai_note": "中孚实业一月跌近19%为板块最差，基本面或存隐忧"
+  },
+  {
+   "ticker": "600219.SS",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "南山铝业回撤仅4.8%，产业链一体化提供缓冲"
   },
   {
    "ticker": "601225.SS",
    "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "唯一正收益标的，高分红且业绩确定性强，资金避险情绪推动，可逢低配置。"
+   "ai_adjust": 2,
+   "ai_note": "陕煤是列表中唯一正收益标的，高股息防御价值突出"
   },
   {
    "ticker": "600508.SS",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "中煤能源子公司，业务结构单一，受区域煤炭政策影响大，表现平庸。"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "上海能源市值偏小且跌幅近10%，流动性风险需关注"
   },
   {
    "ticker": "600490.SS",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "铜钴业务受海外刚果金地缘及物流扰动，前期并购商誉减值风险犹存。"
+   "ai_adjust": -3,
+   "ai_note": "鹏欣资源历史上治理争议较多，海外矿产项目存不确定性"
   },
   {
    "ticker": "002192.SZ",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "甲基卡锂矿扩产进度屡次不及预期，锂价下行周期中业绩弹性大幅缩水。"
+   "ai_adjust": -2,
+   "ai_note": "融捷股份锂矿业务受锂价下行拖累，估值承压"
   },
   {
    "ticker": "002379.SZ",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "铝箔加工费持续走低，且与大股东关联交易复杂，需警惕公司治理风险。"
+   "ai_adjust": -2,
+   "ai_note": "中国宏桥回撤超12%，铝价走弱叠加电力成本上升"
+  },
+  {
+   "ticker": "601699.SS",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "潞安环能回撤适中，喷吹煤细分赛道有一定韧性"
   },
   {
    "ticker": "601899.SS",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "铜金产量增长不及预期，且海外矿山社区及环保合规成本上升，压制估值。"
-  },
-  {
-   "ticker": "000983.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "焦煤价格回调拖累业绩，且集团资产注入预期屡次落空，缺乏短期催化剂。"
+   "ai_note": "紫金矿业作为金铜龙头却大跌15.6%，或存海外项目风险"
   }
  ]
 }
