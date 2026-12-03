@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:14Z",
+ "generated_at": "2026-12-03T22:11Z",
  "model": "qwen3.7-plus",
  "market": "id",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "TINS.JK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "国企背景但常受非法采矿及出口政策扰动，治理风险需警惕。"
+   "ai_note": "国有锡企受出口管制及治理效率拖累，动量与评分背离需警惕"
   },
   {
    "ticker": "IFSH.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "镍业务体量小且流动性一般，缺乏明确催化剂，维持中性观察。"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "小市值镍企流动性差，存在庄家操纵与拉高出货风险"
   },
   {
    "ticker": "KKGI.JK",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "短期涨幅过大且市值偏小，需警惕游资炒作与流动性折价风险。"
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "月涨逾20%却无任何新闻催化，高度疑似炒作拉升需回避"
   },
   {
    "ticker": "MBAP.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "业绩稳健但缺乏重大扩产催化剂，估值已合理反映当前煤价。"
+   "ai_note": "中型煤企基本面平稳，无显著治理或稀释风险信号"
   },
   {
    "ticker": "AADI.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "资产剥离后主业更纯粹，但需关注新架构下的治理与分红政策。"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "从Adaro新分拆上市，业务架构与估值尚待市场验证"
   },
   {
    "ticker": "MCOL.JK",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "背后财团关联交易频繁，公司治理与高溢价收购历史需重点防范。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "煤炭生产商运营稳定，量化评分合理反映基本面"
   },
   {
    "ticker": "BSSR.JK",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "家族企业治理相对规范且分红慷慨，但煤炭转型长期承压。"
+   "ai_adjust": 0,
+   "ai_note": "成熟煤炭生产商，治理与流动性无明显异常"
   },
   {
    "ticker": "HRUM.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "镍业务转型推进中，但短期镍价低迷拖累整体盈利预期。"
+   "ai_note": "中型煤企动量温和，未见量化模型遗漏的重大风险"
   },
   {
    "ticker": "PTBA.JK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "国企高股息受政策保障，但需承担国内煤炭保供义务压制利润。"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "国有煤企受DMO义务压制利润率，治理效率长期承压"
   },
   {
    "ticker": "SMGA.JK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "市值极小且镍价处于下行周期，流动性与基本面双重承压。"
+   "ai_note": "小市值镍企流动性极低，镍价低迷下项目推进存不确定性"
   },
   {
    "ticker": "ADRO.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "转型金属矿产控股平台，战略清晰但新资产盈利仍需时间验证。"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "更名Alamtri后月涨11%，资产注入预期或已过度计入股价"
   },
   {
    "ticker": "DKFT.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "镍矿储量尚可，但冶炼产能释放进度及环保合规性需持续跟踪。"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "小市值镍企交易量稀薄，项目开发与资金链风险需关注"
   },
   {
    "ticker": "DWGL.JK",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "体量较小且业务单一，抗周期风险能力弱，缺乏机构资金关注。"
+   "ai_note": "小型煤炭生产商信息透明度低，流动性与治理风险并存"
   },
   {
    "ticker": "ITMG.JK",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "治理规范且分红极其慷慨，资产负债表健康，具备较强防御属性。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "Banpu旗下治理规范，分红稳定，量化评分基本合理"
   },
   {
    "ticker": "NCKL.JK",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "产能扩张激进导致资本开支庞大，短期自由现金流承压。"
+   "ai_adjust": -1,
+   "ai_note": "镍major producer但镍价持续低迷，RKEF产能利用率存疑"
   },
   {
    "ticker": "GEMS.JK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "股权结构复杂且历史上有过重组争议，治理透明度有待提升。"
+   "ai_adjust": -2,
+   "ai_note": "历史上存在关联交易争议，治理折价尚未充分反映"
+  },
+  {
+   "ticker": "ANTM.JK",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "国有镍矿龙头受政策干预频繁，SOE治理效率偏低"
+  },
+  {
+   "ticker": "INDY.JK",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "正向新能源转型但煤炭仍为主业，过渡期盈利波动加大"
   },
   {
    "ticker": "NICL.JK",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "锡矿业务受印尼出口政策影响大，且小市值易受资金操纵。"
-  },
-  {
-   "ticker": "ANTM.JK",
-   "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "国企治理痼疾难除，海外项目屡现延期，政治干预风险极高。"
-  },
-  {
-   "ticker": "INDY.JK",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "激进转型电动车领域导致债务高企，煤炭主业现金流被严重消耗。"
+   "ai_note": "小市值锡企流动性不足，价格易受资金短期操纵"
   },
   {
    "ticker": "TOBA.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "能源转型逻辑顺畅，但传统煤炭资产仍占主导，需关注绿电投资回报。"
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "月涨近17%无任何基本面新闻支撑，高度疑似游资炒作"
   }
  ]
 }
