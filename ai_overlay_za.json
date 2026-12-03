@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-02T22:08Z",
+ "generated_at": "2026-12-03T22:06Z",
  "model": "qwen3.7-plus",
  "market": "za",
  "items": [
   {
    "ticker": "MRF.JO",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "市值小且流动性差，依赖大股东格伦科，缺乏独立催化剂。"
+   "ai_adjust": 0,
+   "ai_note": "铬矿生产商稳定，无重大异常，量化评分合理。"
   },
   {
    "ticker": "KIO.JO",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "受南非Transnet物流瓶颈制约，铁矿发运量存在下行风险。"
+   "ai_adjust": 0,
+   "ai_note": "铁矿石龙头，基本面稳健，无额外风险信号。"
   },
   {
    "ticker": "APH.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "刚果(金)矿山品位高，但需警惕地缘政治与锡价波动风险。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "刚果(金)管辖风险，一月跌幅近10%且无新闻解释。"
   },
   {
    "ticker": "THA.JO",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "铂族金属价格持续低迷，量化模型可能低估了盈利下修风险。"
+   "ai_adjust": -2,
+   "ai_note": "铂族金属承压，股价下跌无新闻支撑，需警惕。"
   },
   {
    "ticker": "IMP.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "未对冲的铂族金属敞口使其在钯金和铑价暴跌中承受重压。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "铂族金属大户，近期反弹，但行业逆风犹存。"
   },
   {
    "ticker": "SLG.JO",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "市值极小且流动性枯竭，单月暴跌近三成，存在极高违约风险。"
+   "ai_note": "微型煤炭股暴跌31.5%，无新闻披露，流动性堪忧。"
   },
   {
    "ticker": "SSW.JO",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "铂族金属拖累叠加南非深层矿井成本超支，基本面持续恶化。"
+   "ai_adjust": -3,
+   "ai_note": "历史稀释频繁，运营问题多发，PGM下行风险大。"
   },
   {
    "ticker": "JBL.JO",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "市值微小且历史上有激进会计与过度推销嫌疑，需警惕流动性陷阱。"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "小盘股暴跌27.5%，有过度推广前科，警惕陷阱。"
   },
   {
    "ticker": "ARI.JO",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "业务相对多元，但铂族金属权重仍大，需关注汽车催化剂需求萎缩。"
+   "ai_note": "多元化矿企，PGM敞口拖累，整体表现平稳。"
   },
   {
    "ticker": "PAN.JO",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "黄金业务表现稳健，但金价高位已充分定价，缺乏进一步上行空间。"
+   "ai_adjust": -1,
+   "ai_note": "金价强势下仍跑输，成本压力或运营问题隐现。"
   },
   {
    "ticker": "EXX.JO",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "煤炭业务现金流尚可，但长期面临ESG融资约束和能源转型压力。"
+   "ai_note": "煤炭龙头，ESG长期逆风，短期基本面尚可。"
   },
   {
    "ticker": "HAR.JO",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "黄金产量稳定，但股价已反映金价上涨预期，估值处于合理区间。"
-  },
-  {
-   "ticker": "GFI.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "近期涨幅较大，金价利好已部分兑现，需警惕高位回调风险。"
+   "ai_adjust": -1,
+   "ai_note": "高成本金矿商，金价上涨中表现落后，中性偏谨慎。"
   },
   {
    "ticker": "TGA.JO",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "动力煤面临结构性衰退，且公司背负较高债务，长期前景黯淡。"
+   "ai_adjust": -2,
+   "ai_note": "动力煤面临ESG撤资压力，长期需求存疑。"
   },
   {
-   "ticker": "NPH.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "作为未对冲的纯铂族金属生产商，在PGM价格周期底部受损严重。"
+   "ticker": "GFI.JO",
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "优质金矿商，月涨8.9%动能强劲，可适度加分。"
   },
   {
    "ticker": "VAL.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "铂族金属板块整体承压，需警惕行业需求结构性下滑带来的估值杀。"
-  },
-  {
-   "ticker": "MTU.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -9,
-   "ai_note": "市值仅三千万且单月暴跌超35%，基本面极度恶化，存在归零风险。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "Sibanye分拆新上市，PGM行业逆风，观察为主。"
   },
   {
    "ticker": "ANG.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "全球头部黄金矿企，资产质量优，但金价高位限制了短期超额收益。"
+   "ai_note": "金矿巨头表现平淡，历史运营问题需持续关注。"
+  },
+  {
+   "ticker": "NPH.JO",
+   "ai_view": "neutral",
+   "ai_adjust": 1,
+   "ai_note": "铂族金属优质运营商，近期反弹，基本面较好。"
   },
   {
    "ticker": "DRD.JO",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "尾矿回收业务成本低，但受限于产能扩张瓶颈，成长空间有限。"
+   "ai_adjust": -1,
+   "ai_note": "尾矿回收金商，品位下降成本承压，表现一般。"
   },
   {
-   "ticker": "BHG.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "全球矿业巨头基本面稳健，量化得分偏低或因铁矿石价格疲软所致。"
+   "ticker": "MTU.JO",
+   "ai_view": "red_flag",
+   "ai_adjust": -10,
+   "ai_note": "微型股暴跌40%无任何新闻，极可能存在重大隐患。"
+  },
+  {
+   "ticker": "ORN.JO",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "铜矿开发阶段，未投产，融资稀释与执行风险高。"
   }
  ]
 }
