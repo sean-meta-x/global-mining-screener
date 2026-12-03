@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:50Z",
+ "generated_at": "2026-12-03T22:50Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "VIO.V",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "微盘无新闻且大跌，量化或误判流动性枯竭与庄家撤退。"
+   "ai_note": "量化高分但月跌16.7%，微型勘探商无新闻，疑似稀释或钻探失败"
   },
   {
    "ticker": "LIFT.V",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "锂矿勘探处于熊市，高量化得分掩盖了行业逆风与融资稀释风险。"
+   "ai_adjust": -6,
+   "ai_note": "高分却暴跌26.7%，锂矿勘探处于弱势板块，警惕融资稀释"
   },
   {
    "ticker": "MMY.V",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "蒙古金矿生产商，流动性差但基本面尚可，量化得分基本合理。"
+   "ai_note": "生产商表现平稳，量化与收益基本匹配，无明显异常"
   },
   {
    "ticker": "MJS.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "中国金矿生产商，面临潜在的治理与许可风险，零新闻掩盖了隐患。"
+   "ai_adjust": -5,
+   "ai_note": "高分但月跌27.8%，小市值生产商或面临运营困难"
   },
   {
    "ticker": "THX.V",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "科特迪瓦金矿主力生产商，近期涨幅符合基本面，量化得分有效。"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "中大型金矿生产商月涨9.8%，量价配合良好，基本面稳健"
   },
   {
    "ticker": "SBI.TO",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "巴西金矿生产商，面临当地社区许可与环保合规风险，需下调预期。"
+   "ai_adjust": -3,
+   "ai_note": "巴西金矿生产商有运营历史问题，月跌14.2%，关注产量风险"
   },
   {
    "ticker": "V.V",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "微型铀矿股单月暴跌超40%且无新闻，极大概率是融资失败或拉高出货。"
+   "ai_note": "微型铀矿月跌37.9%，与高分严重背离，极可能已稀释或失败"
   },
   {
    "ticker": "OC.V",
    "ai_view": "red_flag",
    "ai_adjust": -7,
-   "ai_note": "微型多元化勘探壳公司，股价停滞且无新闻，典型的流动性陷阱。"
+   "ai_note": "微型多元化勘探商名称模糊，疑似壳公司或推广标的"
   },
   {
    "ticker": "STGO.TO",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "蒙古金矿生产商，基本面扎实但存在一定地缘管辖风险，微调即可。"
-  },
-  {
-   "ticker": "YMC.CN",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "微型金矿勘探股持续下跌且无消息，量化高分可能源于过期的动量因子。"
+   "ai_adjust": -3,
+   "ai_note": "蒙古金矿生产商有地缘风险，月跌13.5%，运营不确定性高"
   },
   {
    "ticker": "STUD.V",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型股单月大跌近30%且无新闻，警惕未披露的钻探失败或私募稀释。"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "名称标注铀矿却分类为金矿勘探，数据矛盾，微型市值高度可疑"
   },
   {
    "ticker": "IBAT.V",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "微型电池金属股大幅回调，量化模型未能识别电池金属板块的整体退潮。"
+   "ai_note": "微型多元化勘探商月跌26.7%，高分与走势严重脱节"
   },
   {
    "ticker": "UTWO.V",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "微型铀矿股持续阴跌，缺乏实质性催化剂，量化高分系虚假繁荣。"
-  },
-  {
-   "ticker": "IRV.CN",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型金矿股单月跌幅达25%，无新闻支撑，存在未公开的融资稀释风险。"
+   "ai_note": "微型铀矿勘探商月跌14.9%，无新闻支撑，流动性风险大"
   },
   {
    "ticker": "IPT.V",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "墨西哥银矿生产商，股价横盘反映市场观望，需关注当地政策变动。"
+   "ai_adjust": 0,
+   "ai_note": "墨西哥银矿小生产商月跌仅2.2%，表现相对稳定"
   },
   {
-   "ticker": "CEXY.CN",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微型铜矿股暴跌超35%且无公告，极可能是钻探失利或面临退市风险。"
+   "ticker": "IRV.CN",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "实体信息模糊，微型金矿勘探商，需警惕推广或壳公司风险"
+  },
+  {
+   "ticker": "AFM.V",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "大型锡矿生产商表现平稳，但刚果金地缘风险需折价"
   },
   {
    "ticker": "LAB.V",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "微型金矿股大幅回撤，量化模型忽略了早期勘探项目极高的失败概率。"
+   "ai_note": "微型金矿勘探商月跌20%，高分低走，可能已出利空"
   },
   {
-   "ticker": "AFM.V",
+   "ticker": "YMC.CN",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "刚果金锡矿主力生产商，虽产量稳定但面临极高的地缘与政策风险。"
+   "ai_note": "名称缩写不规范，小型勘探商月跌12.5%，信息透明度低"
   },
   {
    "ticker": "JUGR.V",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "微型金矿股下跌且无新闻，量化高分可能误读了低流动性带来的波动。"
+   "ai_adjust": -5,
+   "ai_note": "微型金矿勘探商月跌23.7%，高分低走疑似利好出尽或稀释"
+  },
+  {
+   "ticker": "FVI.TO",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "大型银金生产商月跌8.7%属正常波动，基本面尚可"
   },
   {
    "ticker": "NVO.TO",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "微型金矿股阴跌不止，缺乏核心资产催化剂，需警惕管理层套现或稀释。"
+   "ai_adjust": -2,
+   "ai_note": "虽有正收益但Novo历史有治理争议，小市值勘探商需警惕"
   }
  ]
 }
