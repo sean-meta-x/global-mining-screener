@@ -73,13 +73,15 @@ def open_issue(body: str, day: str, run=subprocess.run, kind: str = "katex", sta
         if title in titles:
             return "exists"
         repeat = yday in titles
-        run(["gh", "issue", "create", "--title", title, "--body", body + (
+        made = run(["gh", "issue", "create", "--title", title, "--body", body + (
             f"\n\nSame issue yesterday ({yday}): escalated (fix29 D3)." if repeat else "")],
             capture_output=True, text=True, check=True)
         if not repeat:
             return "opened"
+        url = (made.stdout or "").strip().splitlines()[-1] if (made.stdout or "").strip() else ""
         try:                                   # review: a missing label must never cost the issue itself
-            run(["gh", "issue", "edit", title, "--add-label", ESCALATED], capture_output=True, text=True, check=True)
+            # fix33 F drill: `gh issue edit` takes the issue number / URL, not its title
+            run(["gh", "issue", "edit", url, "--add-label", ESCALATED], capture_output=True, text=True, check=True)
             return "opened, escalated"
         except Exception as e:
             return f"opened, escalation label failed: {type(e).__name__}"

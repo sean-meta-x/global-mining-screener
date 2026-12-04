@@ -16,7 +16,8 @@ class _Gh:
 
     def __call__(self, cmd, **kw):
         self.calls.append(cmd)
-        out = json.dumps([{"title": t} for t in self.titles]) if cmd[:3] == ["gh", "issue", "list"] else ""
+        out = (json.dumps([{"title": t} for t in self.titles]) if cmd[:3] == ["gh", "issue", "list"]
+               else "https://github.com/o/r/issues/123\n" if cmd[:3] == ["gh", "issue", "create"] else "")
         return subprocess.CompletedProcess(cmd, 0, out, "")
 
 
@@ -204,6 +205,7 @@ def test_a_repeat_on_the_next_day_is_escalated():
     assert "--label" not in create and "escalated (fix29 D3)" in create[create.index("--body") + 1]
     edit = next(c for c in gh.calls if c[:3] == ["gh", "issue", "edit"])
     assert edit[-2:] == ["--add-label", k.ESCALATED]
+    assert edit[3] == "https://github.com/o/r/issues/123"          # fix33 F drill: the URL, not the title
 
     def no_label(cmd, **kw):                                                 # label missing: the issue stays
         if cmd[:3] == ["gh", "issue", "edit"]:
