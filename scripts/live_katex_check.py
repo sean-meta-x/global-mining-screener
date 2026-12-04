@@ -95,20 +95,45 @@ def count_katex(frame, where: str) -> int:
     return n
 
 
+SLEEPING = "gone to sleep"                 # Community Cloud's page for an idle app
+WAKE_BUTTON = "Yes, get this app back up!"   # the public button any visitor sees (not Manage app, no login)
+WAKE_WAIT_S = 300
+
+
+def page_state(text: str) -> str:
+    """'ready' / 'over' (over capacity) / 'sleeping' / '' (still loading)."""
+    if READY in text:
+        return "ready"
+    if "over its resource limits" in text:
+        return "over"
+    if SLEEPING in text:
+        return "sleeping"
+    return ""
+
+
 def app_frame(page):
-    """The Streamlit app runs in an iframe on Community Cloud; wait until one frame shows READY."""
-    for _ in range(40):
+    """The Streamlit app runs in an iframe on Community Cloud; wait until one frame shows READY. An idle app
+    sleeps: press the public wake button once and wait up to WAKE_WAIT_S for it to come back."""
+    woke, deadline = False, time.time() + 120
+    while time.time() < deadline:
         time.sleep(3)
         for f in page.frames:
             try:
-                body = f.locator("body").inner_text(timeout=3000)
+                state = page_state(f.locator("body").inner_text(timeout=3000))
             except Exception:
                 continue
-            if "over its resource limits" in body:
-                return None, "over capacity"
-            if READY in body:
+            if state == "ready":
                 return f, ""
-    return None, "did not load"
+            if state == "over":
+                return None, "over capacity"
+            if state == "sleeping" and not woke:
+                try:
+                    f.get_by_role("button", name=WAKE_BUTTON).click(timeout=10000)
+                    print("  app was asleep: pressed the wake button", flush=True)
+                    woke, deadline = True, time.time() + WAKE_WAIT_S
+                except Exception:
+                    pass
+    return None, ("did not wake up" if woke else "did not load")
 
 
 def check_once(browser, url: str) -> tuple[dict | None, str]:

@@ -40,3 +40,10 @@ def test_one_issue_per_station_and_day():
     assert k.report_result(None, "timeout", 2, 3, True, run=_Gh(), day="2026-12-05", station="HK") == "load: opened"
     assert k.report_result(None, "timeout", 1, 3, True, run=_Gh(), day="2026-12-05", station="HK") == "warned"
     assert k.report_result({"home": 0, "Analytics": 0}, "", 0, 3, True, run=_Gh(), station="ZA") == "ok"
+
+
+def test_page_state_recognises_a_sleeping_app():
+    assert k.page_state("Zzzz This app has gone to sleep due to inactivity.") == "sleeping"
+    assert k.page_state("… 当前筛选 …") == "ready"
+    assert k.page_state("This app is over its resource limits") == "over"
+    assert k.page_state("Please wait...") == ""
