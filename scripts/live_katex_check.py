@@ -65,13 +65,14 @@ def open_issue(body: str, day: str, run=subprocess.run, kind: str = "katex", sta
     title = issue_title(day, kind, station)
     yday = issue_title((dt.date.fromisoformat(day) - dt.timedelta(days=1)).isoformat(), kind, station)
     try:
-        r = run(["gh", "issue", "list", "--state", "all", "--search", f'"{title}" in:title', "--json", "title",
-                 "--limit", "20"], capture_output=True, text=True, check=True)
-        if any(i.get("title") == title for i in json.loads(r.stdout or "[]")):
+        # fix33 F drill: GitHub's issue *search* lags a minute or more behind a new issue (a fresh duplicate or a
+        # missed escalation); list the newest issues instead and match the titles here
+        r = run(["gh", "issue", "list", "--state", "all", "--json", "title", "--limit", "300"],
+                capture_output=True, text=True, check=True)
+        titles = {i.get("title") for i in json.loads(r.stdout or "[]")}
+        if title in titles:
             return "exists"
-        r = run(["gh", "issue", "list", "--state", "all", "--search", f'"{yday}" in:title', "--json", "title",
-                 "--limit", "20"], capture_output=True, text=True, check=True)
-        repeat = any(i.get("title") == yday for i in json.loads(r.stdout or "[]"))
+        repeat = yday in titles
         run(["gh", "issue", "create", "--title", title, "--body", body + (
             f"\n\nSame issue yesterday ({yday}): escalated (fix29 D3)." if repeat else "")],
             capture_output=True, text=True, check=True)
