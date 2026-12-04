@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-03T22:50Z",
+ "generated_at": "2026-12-04T22:47Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
   {
+   "ticker": "V.V",
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "微型铀矿无新闻且暴跌，疑似量化陷阱或面临稀释。"
+  },
+  {
    "ticker": "VIO.V",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "量化高分但月跌16.7%，微型勘探商无新闻，疑似稀释或钻探失败"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "微型金矿勘探无实质进展，股价大跌，警惕流动性枯竭。"
   },
   {
    "ticker": "LIFT.V",
    "ai_view": "caution",
-   "ai_adjust": -6,
-   "ai_note": "高分却暴跌26.7%，锂矿勘探处于弱势板块，警惕融资稀释"
+   "ai_adjust": -5,
+   "ai_note": "锂矿勘探处于熊市，无新闻且大幅回撤，基本面存疑。"
   },
   {
    "ticker": "MMY.V",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "生产商表现平稳，量化与收益基本匹配，无明显异常"
-  },
-  {
-   "ticker": "MJS.V",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "高分但月跌27.8%，小市值生产商或面临运营困难"
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "黄金生产商表现稳健，价格逆势上涨，基本面支撑较强。"
   },
   {
    "ticker": "THX.V",
    "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "中大型金矿生产商月涨9.8%，量价配合良好，基本面稳健"
+   "ai_adjust": 4,
+   "ai_note": "中型黄金生产商市值大且逆势上涨，具备较强抗风险能力。"
+  },
+  {
+   "ticker": "MJS.V",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "小型黄金生产商股价大跌，可能存在运营或成本端隐患。"
   },
   {
    "ticker": "SBI.TO",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "巴西金矿生产商有运营历史问题，月跌14.2%，关注产量风险"
-  },
-  {
-   "ticker": "V.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微型铀矿月跌37.9%，与高分严重背离，极可能已稀释或失败"
+   "ai_note": "黄金生产商近期回调，需关注Palito矿区的运营稳定性。"
   },
   {
    "ticker": "OC.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "微型多元化勘探商名称模糊，疑似壳公司或推广标的"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "微型多元化勘探市值极低，缺乏新闻催化，流动性风险高。"
   },
   {
    "ticker": "STGO.TO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "蒙古金矿生产商有地缘风险，月跌13.5%，运营不确定性高"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "黄金生产商温和回调，整体基本面尚可，维持中性观察。"
   },
   {
    "ticker": "STUD.V",
    "ai_view": "red_flag",
    "ai_adjust": -7,
-   "ai_note": "名称标注铀矿却分类为金矿勘探，数据矛盾，微型市值高度可疑"
+   "ai_note": "微型勘探商无新闻且暴跌，量化高分多为低流动性陷阱。"
   },
   {
    "ticker": "IBAT.V",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型多元化勘探商月跌26.7%，高分与走势严重脱节"
-  },
-  {
-   "ticker": "UTWO.V",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "微型铀矿勘探商月跌14.9%，无新闻支撑，流动性风险大"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "电池金属微型勘探无新闻且大跌，警惕资金盘与稀释风险。"
   },
   {
    "ticker": "IPT.V",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "墨西哥银矿小生产商月跌仅2.2%，表现相对稳定"
+   "ai_adjust": -1,
+   "ai_note": "小型白银生产商股价平稳，缺乏明显催化剂，维持中性。"
+  },
+  {
+   "ticker": "CEXY.CN",
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "微型铜矿勘探无新闻且暴跌，基本面极弱，量化分失真。"
   },
   {
    "ticker": "IRV.CN",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "实体信息模糊，微型金矿勘探商，需警惕推广或壳公司风险"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "微型金矿勘探市值极低且大跌，缺乏实质项目支撑。"
   },
   {
    "ticker": "AFM.V",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "大型锡矿生产商表现平稳，但刚果金地缘风险需折价"
-  },
-  {
-   "ticker": "LAB.V",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型金矿勘探商月跌20%，高分低走，可能已出利空"
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "大型锡矿生产商市值充裕且逆势上涨，基本面与流动性俱佳。"
   },
   {
    "ticker": "YMC.CN",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "名称缩写不规范，小型勘探商月跌12.5%，信息透明度低"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "微型金矿勘探无新闻且大跌，警惕量化模型的低流动性陷阱。"
+  },
+  {
+   "ticker": "LAB.V",
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "微型金矿勘探市值极低且暴跌，缺乏新闻与基本面支撑。"
+  },
+  {
+   "ticker": "MANU.V",
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "微型勘探商无新闻且大跌，量化高分掩盖了极高的稀释风险。"
   },
   {
    "ticker": "JUGR.V",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型金矿勘探商月跌23.7%，高分低走疑似利好出尽或稀释"
-  },
-  {
-   "ticker": "FVI.TO",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "大型银金生产商月跌8.7%属正常波动，基本面尚可"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "微型金矿勘探无实质进展且股价大跌，流动性与基本面堪忧。"
   },
   {
    "ticker": "NVO.TO",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "虽有正收益但Novo历史有治理争议，小市值勘探商需警惕"
+   "ai_adjust": -5,
+   "ai_note": "虽股价持平但公司历史上有严重稀释与炒作劣迹，需警惕。"
   }
  ]
 }
