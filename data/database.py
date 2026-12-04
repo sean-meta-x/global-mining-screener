@@ -12,21 +12,27 @@ from sqlalchemy import (
 from sqlalchemy.orm import DeclarativeBase, Session
 
 import config
+import runtime_state                       # fix30 C
 
 log = logging.getLogger(__name__)
 
+if globals().get("_ENGINE") is not None:        # fix30 review: a reload must not leak the old pool
+    try:
+        _ENGINE.dispose()
+    except Exception:
+        pass
 _ENGINE = None
 
 
 def _engine():
     global _ENGINE
     if _ENGINE is None:
-        _ENGINE = create_engine(f"sqlite:///{config.DB_PATH}", echo=False)
+        _ENGINE = create_engine(f"sqlite:///{runtime_state.db_path()}", echo=False)
     return _ENGINE
 
 
 def reset_engine():
-    """Drop pooled connections — the DB file was replaced or config.DB_PATH moved."""
+    """Drop pooled connections — the DB file was replaced or the DB path moved."""
     global _ENGINE
     if _ENGINE is not None:
         _ENGINE.dispose()
@@ -382,7 +388,7 @@ def init_db():
             byproduct_credits REAL, cash_op_cost REAL, total_cash_cost REAL,
             synced_at TEXT, PRIMARY KEY (property_id, period, commodity))"""))
 
-    log.info(f"DB ready at {config.DB_PATH}")
+    log.info(f"DB ready at {runtime_state.db_path()}")
 
 
 # ── Write ──────────────────────────────────────────────────────────────────────

@@ -1,0 +1,36 @@
+name: Tests
+
+# fix30 C: the test suite on every pull request (it needs the 7 station DBs from the db-latest release).
+on:
+  pull_request:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt pytest
+      - name: Download the station DBs from the db-latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download db-latest -p 'screener_*.db' --clobber
+      - name: Run the tests
+        env:
+          DISABLE_SCHEDULER: "true"
+        run: python -m pytest -q -p no:cacheprovider -rs

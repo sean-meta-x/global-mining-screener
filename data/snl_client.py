@@ -549,8 +549,8 @@ def get_batch_mine_life_local() -> dict[str, float]:
     import sqlite3
     from pathlib import Path as _Path
     try:
-        from config import DB_PATH
-        conn = sqlite3.connect(str(DB_PATH))
+        from runtime_state import db_path            # fix30 C
+        conn = sqlite3.connect(str(db_path()))
         rows = conn.execute("""
             WITH max_year AS (
                 SELECT property_id,
@@ -601,8 +601,8 @@ def get_batch_global_rank_local() -> dict[str, dict]:
     """
     import sqlite3
     try:
-        from config import DB_PATH
-        conn = sqlite3.connect(str(DB_PATH))
+        from runtime_state import db_path            # fix30 C
+        conn = sqlite3.connect(str(db_path()))
         rows = conn.execute(
             "SELECT snl_key, commodity, global_rank "
             "FROM snl_company_ranking "

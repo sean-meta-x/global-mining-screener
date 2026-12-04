@@ -147,11 +147,20 @@ from scheduler.jobs import (
     run_daily_refresh, start_scheduler, STALE_GRADE, STALE_SCORE_CAP,
 )
 import config
+import runtime_state                       # fix30 C: the DB path lives here; never reloaded
+import site_version
+# fix30 C: DB_PATH moved to runtime_state, so config is reloaded like the other modules
+config = importlib.reload(config)
+site_version = importlib.reload(site_version)
 import site_links
 # Same as site_theme: a push reruns the new app.py in a process that still holds the old module
 # (2026-11-17: site_links.BRIEF was new, the old module lacked it -> AttributeError on AU).
 site_links = importlib.reload(site_links)
 from auth import check_auth, current_user, logout
+# fix30 C: once per deployed version, reload every own module dependencies first (so `from A import x` sees the
+# new x) and clear st.cache_data / st.cache_resource (no object of an old class survives in a cache)
+site_version.on_new_version(st, os.path.dirname(os.path.abspath(__file__)),
+                            skip={"runtime_state", "site_version"}, log=logging.getLogger(__name__).warning)
 
 logging.basicConfig(level=logging.INFO,
                     format="%(asctime)s %(levelname)s %(message)s")
@@ -204,12 +213,13 @@ st.set_page_config(
 # sync() throttles itself. Local runs keep building their own DB (scheduler).
 if os.getenv("DISABLE_SCHEDULER", "").lower() == "true":
     _fresh = release_db.sync(config.RELEASE_DB_PATH, release_db.token(st.secrets))
-    if config.RELEASE_DB_PATH.exists() and config.DB_PATH != config.RELEASE_DB_PATH:
-        config.DB_PATH, _fresh = config.RELEASE_DB_PATH, True
+    if config.RELEASE_DB_PATH.exists() and runtime_state.db_path() != config.RELEASE_DB_PATH:
+        runtime_state.use(config.RELEASE_DB_PATH)
+        _fresh = True
     if _fresh:
         reset_engine()
         st.cache_data.clear()
-    if not config.DB_PATH.exists():
+    if not runtime_state.db_path().exists():
         st.error("No data yet — this app reads its database from the db-latest "
                  "release and needs STATION_PAT in its secrets. Reload in a minute.")
         st.stop()
@@ -537,7 +547,7 @@ def _snl_sqlite_enrichment() -> pd.DataFrame:
     import sqlite3 as _sl3
     import json as _js2
 
-    _db  = str(config.DB_PATH)
+    _db  = str(runtime_state.db_path())
     _map = os.path.join(os.path.dirname(__file__), "_asx_snl_ticker_mapping.json")
     if not os.path.exists(_db):
         return pd.DataFrame()
@@ -1447,6 +1457,7 @@ with st.sidebar:
     _lr_ts = last_refresh()
     _lr_display = str(_lr_ts)[:16] if _lr_ts and _lr_ts != "Never" else "Never"
     st.caption(f"Last refresh: **{_lr_display}**")
+    st.caption(site_version.caption(os.path.dirname(os.path.abspath(__file__))))   # fix30 C: 版本 <sha7>
     if _IS_CLOUD:
         st.caption("Refresh runs daily via GitHub Actions (~08:15 Sydney).")
     elif st.button("🔄 Refresh Data Now", use_container_width=True,
@@ -1608,7 +1619,7 @@ _ic_gate_note()
 def _snl_last_sync() -> str | None:
     import sqlite3 as _sq
     try:
-        with _sq.connect(f"file:{config.DB_PATH}?mode=ro", uri=True) as _c:
+        with _sq.connect(f"file:{runtime_state.db_path()}?mode=ro", uri=True) as _c:
             row = _c.execute("SELECT MAX(last_sync_at) FROM snl_sync_log WHERE row_count > 0").fetchone()
         return (row[0] or None) and str(row[0])[:10]
     except Exception:
@@ -1736,7 +1747,7 @@ with tab_today:
                     st.caption(_md(ai_freshness.caption(_AI_REVIEW.get("generated_at"))))
                     if _ai_stale:                  # global katex v2 §3: the AI step keeps `|| true`; say it
                         st.warning(_md(f"AI Review {ai_freshness.STALE_TEXT}：" + ai_freshness.caption(_AI_REVIEW.get("generated_at"))))
-                    _ai_changed = ai_freshness.grade_changes(str(config.DB_PATH), [i.get("ticker") for i in _ai_items],
+                    _ai_changed = ai_freshness.grade_changes(str(runtime_state.db_path()), [i.get("ticker") for i in _ai_items],
                                                              _AI_REVIEW.get("generated_at"))
                     st.caption(f"Model: {_ai_model} · adjustment bounded ±10 on the quant score · "
                                "quant score is never overwritten, only annotated.")
@@ -4773,7 +4784,7 @@ with tab_detail:
                     pass
 
                 if _snl_detail_key:
-                    _snl_db = str(config.DB_PATH)
+                    _snl_db = str(runtime_state.db_path())
                     if os.path.exists(_snl_db):
                         with st.expander("📊 SNL Project Portfolio (local cache)", expanded=True):
                             import sqlite3 as _sd3

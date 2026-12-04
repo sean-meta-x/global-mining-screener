@@ -14,6 +14,7 @@ import ta
 from bs4 import BeautifulSoup
 
 import config
+import runtime_state                       # fix30 C
 from config import FETCH_DELAY
 from data.yahoo_client import get_info, get_price_history
 
@@ -948,7 +949,7 @@ def apply_snl_for_scoring(df: pd.DataFrame) -> pd.DataFrame:
     Raises no exceptions — logs warnings and returns df unchanged on any error.
     """
     import sqlite3 as _sl3, json as _js2
-    _db  = str(config.DB_PATH)
+    _db  = str(runtime_state.db_path())
     _map = os.path.join(os.path.dirname(__file__), "..", "_asx_snl_ticker_mapping.json")
     if not os.path.exists(_db):
         log.debug("apply_snl_for_scoring: DB not found, skipping")
