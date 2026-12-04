@@ -50,3 +50,10 @@ def test_cli_warns_on_a_stale_file(tmp_path, capsys, monkeypatch):
     out = capsys.readouterr().out.splitlines()
     assert out[0].startswith("::warning title=AI notes stale::ai_overlay_x.json") and out[1].startswith("ok ai_outlook.json")
     assert out[2].startswith("::warning") and "missing" in out[2]
+
+
+def test_cli_survives_a_file_that_is_not_an_object(tmp_path, capsys):
+    f = tmp_path / "ai_overlay_x.json"
+    f.write_text("null", encoding="utf-8")
+    assert af.main([str(f)]) == 0
+    assert capsys.readouterr().out.startswith("::warning")

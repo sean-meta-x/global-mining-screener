@@ -121,12 +121,16 @@ def check_once(browser, url: str) -> tuple[dict | None, str]:
         if f is None:
             return None, why
         counts = {"home": count_katex(f, "home")}
-        tabs = f.get_by_role("tab")
+        tabs = f.locator("[role=tablist]").first.get_by_role("tab")     # the page's own tabs, not nested ones
         names = [t.strip() for t in tabs.all_inner_texts()]
         for i, name in enumerate(names[1:], start=1):
-            tabs.nth(i).click()
+            try:
+                tabs.nth(i).click(timeout=10000)
+            except Exception as e:                  # one tab that will not open is not "the page did not load"
+                print(f"  {name}: could not open ({type(e).__name__})", flush=True)
+                continue
             time.sleep(12)
-            counts[name] = count_katex(f, name)
+            counts[name if name not in counts else f"{name} #{i}"] = count_katex(f, name)
         return counts, ""
     finally:
         ctx.close()

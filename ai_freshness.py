@@ -90,7 +90,8 @@ def main(paths: list[str]) -> int:
     for p in paths:
         try:
             with open(p, encoding="utf-8") as f:
-                at = json.load(f).get("generated_at")
+                data = json.load(f)
+            at = data.get("generated_at") if isinstance(data, dict) else None
         except (OSError, ValueError):
             at = None
         age, stale = staleness(at)
