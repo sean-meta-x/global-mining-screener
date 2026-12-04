@@ -363,7 +363,8 @@ def report_result(counts: dict | None, why: str, fails: int, attempts: int, in_a
         return "warned"
     bad = {k: n for k, n in counts.items() if n}
     if not bad:
-        print(f"  OK [{station}]: .katex = 0 on home and {len(counts) - 1} tabs", flush=True)
+        print(f"  OK [{station}]: .katex = 0 " + ("on the page" if list(counts) == ["page"] else
+                                                   f"on home and {len(counts) - 1} tabs"), flush=True)
         return ai_out or "ok"
     msg = (f"[{station}] text rendered as a formula (two $ in one markdown string): "
            + ", ".join(f"{k} {n}" for k, n in bad.items()))
