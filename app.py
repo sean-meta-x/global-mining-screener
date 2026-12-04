@@ -1742,13 +1742,10 @@ with tab_today:
                     for _it in sorted(_ai_items, key=lambda x: x.get("ai_adjust", 0)):
                         _em = _AI_VIEW_EMOJI.get(_it.get("ai_view"), "⚪")
                         _adj = _it.get("ai_adjust", 0)
-                        st.markdown(
-                            f"{_em} **{_it['ticker']}**  "
-                            f"<span style='color:{'#C8102E' if _adj < 0 else '#1A7F37' if _adj > 0 else '#5F6B7A'};"
-                            f"font-weight:700'>{_adj:+d}</span>  "
-                            f"<span style='color:#5F6B7A;font-size:13px'>{_md(_it.get('ai_note') or '')}"
-                            f"{_md(ai_freshness.changed_note(_ai_changed.get(_it.get('ticker'))))}</span>",
-                            unsafe_allow_html=True)
+                        st.markdown(ai_freshness.review_line_html(      # fix27: plain text, verbatim
+                            _em, _it.get("ticker"), _adj, _it.get("ai_note"),
+                            ai_freshness.changed_note(_ai_changed.get(_it.get("ticker")))), unsafe_allow_html=True)
+                    st.caption(ai_freshness.AI_DISCLAIMER)
             if _AI_OUTLOOK:
                 with st.expander(f"🤖 AI Commodity Outlook — {_AI_OUTLOOK.get('generated_at','')}",
                                  expanded=False):
@@ -1757,12 +1754,9 @@ with tab_today:
                     if ai_freshness.staleness(_AI_OUTLOOK.get("generated_at"))[1]:
                         st.warning(_md(f"AI Commodity Outlook {ai_freshness.STALE_TEXT}：" + ai_freshness.caption(_AI_OUTLOOK.get("generated_at"))))
                     for _cm, _o in sorted(_AI_OUTLOOK.get("outlook", {}).items()):
-                        _m = _o.get("multiplier", 1.0)
-                        _c = "#1A7F37" if _m > 1.02 else "#C8102E" if _m < 0.98 else "#5F6B7A"
-                        st.markdown(
-                            f"**{_cm}** <span style='color:{_c};font-weight:700'>{_m:.2f}</span> "
-                            f"<span style='color:#5F6B7A;font-size:13px'>{_md(_o.get('note') or '')}</span>",
-                            unsafe_allow_html=True)
+                        st.markdown(ai_freshness.outlook_line_html(_cm, _o.get("multiplier", 1.0), _o.get("note")),
+                                    unsafe_allow_html=True)               # fix27: plain text, verbatim
+                    st.caption(ai_freshness.AI_DISCLAIMER)
 
         # ── Top Opportunities callout ──────────────────────────────────────────────
         # Strong Buy before Buy, each by the ranking score (AI-adjusted) — the score the card shows
@@ -1834,7 +1828,7 @@ with tab_today:
                         f"<div class='opp-foot'>Mkt Cap {_mcap_fmt}"
                         f"{f'&nbsp;&nbsp;·&nbsp;&nbsp;${_op_price:.3f}' if _op_price else ''}</div>"
                         + (f"<div class='opp-foot'>🤖 {_AI_VIEW_EMOJI.get(_op_ai_view, chr(0x26AA))} "
-                           f"{_op_ai_note}</div>" if _op_ai_note else "")
+                           f"{ai_freshness.plain(_op_ai_note)}</div>" if _op_ai_note else "")
                         + f"</div>",
                         unsafe_allow_html=True,
                     )

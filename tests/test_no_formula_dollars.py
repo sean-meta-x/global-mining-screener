@@ -60,7 +60,12 @@ def test_model_text_with_many_dollars(market, tmp_path):
     (tmp_path / "ai_outlook.json").write_text(json.dumps(outlook), encoding="utf-8")
     page = _page_strings(market, str(tmp_path))
     assert page["exc"] == []
-    ai = [s for s in page["md"] if "1.20" in s and "0.95" in s and not s.lstrip().startswith("<")]
-    assert len(ai) >= len(review["items"]) + len(outlook["outlook"]), "the synthetic notes did not reach the page"
-    bad = [s[:160] for s in ai if len(UNESCAPED.findall(s)) >= 2]
-    assert bad == []
+    # fix27: every AI line is a raw HTML block with the note HTML-escaped — markdown (and so "$" math, *, _,
+    # :red[], ...) never touches it; the note must be there verbatim
+    import html
+    lines = [s for s in page["md"] if s.startswith("<div class='ai-line'>")]
+    assert len(lines) >= len(review["items"]) + len(outlook["outlook"]), "the synthetic notes did not reach the page"
+    want = html.escape(DOLLAR_NOTE, quote=False)
+    assert all(want in s and "\n" not in s for s in lines)
+    stray = [s[:160] for s in page["md"] if "1.20" in s and "0.95" in s and not s.lstrip().startswith("<")]
+    assert stray == []                                            # no AI text left in a markdown line

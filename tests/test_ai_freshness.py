@@ -57,3 +57,41 @@ def test_cli_survives_a_file_that_is_not_an_object(tmp_path, capsys):
     f.write_text("null", encoding="utf-8")
     assert af.main([str(f)]) == 0
     assert capsys.readouterr().out.startswith("::warning")
+
+
+# ── fix27 B2: model text renders verbatim ─────────────────────────────────────────────────────────────
+EVERY_SPECIAL = ("Cost $1.20 vs $0.95; *bold* _it_ ~~strike~~ [link](http://x) `code` # head - item + 1. "
+                 ":red[warn] :smile: <b>tag</b> & | \ {x} !note")
+
+
+def _text_of(html_block):
+    from html.parser import HTMLParser
+    out = []
+
+    class P(HTMLParser):
+        def handle_data(self, d):
+            out.append(d)
+    P(convert_charrefs=True).feed(html_block)
+    return "".join(out).replace("\xa0", " ")
+
+
+def test_ai_lines_are_one_html_block_with_the_text_verbatim():
+    line = af.review_line_html("🔴", "ABC.AX", -8, EVERY_SPECIAL + "\n\n second paragraph", af.changed_note(None))
+    assert line.startswith("<div") and line.endswith("</div>") and "\n" not in line   # one raw HTML block
+    assert af.one_line(EVERY_SPECIAL + " second paragraph") in af.one_line(_text_of(line))
+    out = af.outlook_line_html("Gold", 1.1, EVERY_SPECIAL)
+    assert out.startswith("<div") and af.one_line(EVERY_SPECIAL) in af.one_line(_text_of(out))
+    assert "<b>tag</b>" not in line and "&lt;b&gt;tag&lt;/b&gt;" in line                # escaped, not markup
+
+
+# ── fix27 B1: rendered vs source ──────────────────────────────────────────────────────────────────────
+def test_render_mismatches_item_by_item(tmp_path):
+    panel = "🔴 ABC.AX  -8  " + EVERY_SPECIAL + "\n⚪ XYZ.AX  0  ok note"
+    assert af.render_mismatches(panel, [EVERY_SPECIAL, "ok note"]) == []
+    assert af.render_mismatches(panel.replace("*bold*", "bold"), [EVERY_SPECIAL]) == [af.one_line(EVERY_SPECIAL)]
+    f = tmp_path / "r.json"
+    f.write_text(json.dumps({"items": [{"ai_note": "a"}, {"ai_note": ""}]}), encoding="utf-8")
+    g = tmp_path / "o.json"
+    g.write_text(json.dumps({"outlook": {"Gold": {"note": "b"}}}), encoding="utf-8")
+    assert af.source_notes(f, g) == {"review": ["a"], "outlook": ["b"]}
+    assert af.source_notes(tmp_path / "none.json") == {"review": [], "outlook": []}
