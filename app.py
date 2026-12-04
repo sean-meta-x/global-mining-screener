@@ -20,6 +20,7 @@ import ai_freshness
 # A push reruns the new app.py in the running process, which still holds the old
 # site_theme (2026-11-17: apply() gained an argument and every awake app crashed).
 site_theme = importlib.reload(site_theme)
+ai_freshness = importlib.reload(ai_freshness)   # 2026-12-04: same failure with fix27's new render helpers
 
 # Global chart style — light "research report" template, mobile-friendly:
 # compact margins, horizontal legend on top, smaller base fonts.
