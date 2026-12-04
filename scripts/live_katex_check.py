@@ -173,7 +173,9 @@ def ai_panel_check(frame, notes: dict) -> dict:
     return out
 
 
-AI_SUMMARY = re.compile(r"^\s*🤖 AI ")
+# not anchored: a Streamlit expander summary's text starts with its icon name ("keyboard_arrow_right"); the
+# 🤖 emoji keeps "Chain of AI…"/"Fair…" out (fix27, found on the live page)
+AI_SUMMARY = re.compile(r"🤖 AI ")
 
 
 def check_once(browser, url: str, notes: dict | None = None) -> tuple[dict | None, str]:
