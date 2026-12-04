@@ -150,6 +150,9 @@ def test_version_must_match_origin_main():
     assert k.version_problem("", "abc1234").startswith("no '版本' on the page")
     assert k.version_problem("未知", "abc1234").startswith("page runs 未知")
     assert k.version_problem("abc1234", "") == ""
+    assert k.version_problem("abc1234", "abc1234", "abc1234") == ""                       # fix33 B
+    assert "process loaded 0000000" in k.version_problem("abc1234", "abc1234", "0000000")
+    assert "process loaded (none shown)" in k.version_problem("abc1234", "abc1234", "")
     gh = _Gh()
     res = {"counts": {"home": 0}, "tabs_checked": 1, "tabs_total": 1, "ai_mismatch": [], "app_errors": [],
            "version": "0000000"}
@@ -219,3 +222,11 @@ def test_an_app_error_on_any_view_is_reported():
     assert any("the app shows an error / traceback" in " ".join(map(str, c)) for c in gh.calls)
     assert k.app_error(_Frame("AttributeError: This app has encountered an error. …")) is True
     assert k.app_error(_Frame("当前筛选 171")) is False
+
+
+def test_issue_lookup_does_not_use_the_search_index():
+    """fix33 F drill: a just-created issue was not found by `gh issue list --search` (index lag), so the escalation
+    was missed; the lookup lists the newest issues and matches titles locally."""
+    gh = _Gh([k.issue_title("2026-12-04", "load", "DRILL")])
+    assert k.open_issue("b", "2026-12-05", run=gh, kind="load", station="DRILL") == "opened, escalated"
+    assert not any("--search" in c for c in gh.calls)

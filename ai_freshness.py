@@ -168,7 +168,18 @@ def source_meta(review_path=None, outlook_path=None) -> dict:
         if isinstance(d, dict):
             n += len(d.get(key) or [])
             dates.append(caption_when(d.get("generated_at")))
-    return {"n_lines": n, "dates": sorted(dates)}
+    out = {"n_lines": n, "dates": sorted(dates)}
+    if review_path:                                     # fix33 C: the reference JSON itself may be old
+        try:
+            with open(review_path, encoding="utf-8") as f:
+                gen = json.load(f).get("generated_at")
+            age, stale = staleness(gen)
+            if stale:
+                out["stale"] = f"AI 点评过期：参照 JSON 生成于 {caption_when(gen)}，" + (
+                    f"已 {age} 个交易日未更新" if age is not None else "生成日期未知")
+        except (OSError, ValueError, AttributeError):
+            pass
+    return out
 
 
 def ai_line_problems(lines: list[str], page_dates: list[str], notes: dict) -> list[str]:
@@ -181,6 +192,8 @@ def ai_line_problems(lines: list[str], page_dates: list[str], notes: dict) -> li
     if "dates" in notes and shown != sorted(set(notes["dates"])):
         out.append(f"date: page {shown} vs JSON {sorted(set(notes['dates']))}")
     out += render_mismatches("\n".join(lines), notes.get("review", []) + notes.get("outlook", []))
+    if notes.get("stale"):                               # fix33 C: verbatim but old is still a finding
+        out.append(notes["stale"])
     return out
 
 

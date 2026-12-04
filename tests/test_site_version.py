@@ -13,7 +13,9 @@ def test_sha7_from_ref_packed_refs_and_detached(tmp_path):
     (g / "refs" / "heads").mkdir(parents=True)
     (g / "HEAD").write_text("ref: refs/heads/main\n", encoding="utf-8")
     (g / "refs" / "heads" / "main").write_text("0123456789abcdef\n", encoding="utf-8")
-    assert sv.sha7(tmp_path) == "0123456" and sv.caption(tmp_path) == "版本 0123456"
+    assert sv.sha7(tmp_path) == "0123456"
+    assert sv.caption(tmp_path, env={}) == "版本 0123456 · 已加载 未知"                 # fix33 B
+    assert sv.caption(tmp_path, env={sv._STATE_KEY: "0123456"}) == "版本 0123456 · 已加载 0123456"
     (g / "refs" / "heads" / "main").unlink()
     (g / "packed-refs").write_text("# pack\nfedcba9876543210 refs/heads/main\n", encoding="utf-8")
     assert sv.sha7(tmp_path) == "fedcba9"

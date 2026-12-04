@@ -37,6 +37,7 @@ KINDS = {"katex": "text rendered as a formula", "load": "live page did not load"
          "version": "page version differs from origin/main (not deployed / stale process / failed start)",
          "timeout": "未检查（超时） / not checked before the workflow timeout"}
 VERSION_RE = r"版本 ([0-9a-f]{7}|未知)"
+LOADED_RE = r"已加载 ([0-9a-f]{7}|未知)"           # fix33 B
 VERSION_WAIT_S, VERSION_POLL_S = 600, 60          # review: Cloud may still be redeploying
 PROGRESS = "live_check_progress.json"
 ESCALATED = "连续两天 / escalated"          # fix29 D3: the same issue (station + kind) on two days in a row
@@ -64,13 +65,14 @@ def open_issue(body: str, day: str, run=subprocess.run, kind: str = "katex", sta
     title = issue_title(day, kind, station)
     yday = issue_title((dt.date.fromisoformat(day) - dt.timedelta(days=1)).isoformat(), kind, station)
     try:
-        r = run(["gh", "issue", "list", "--state", "all", "--search", f'"{title}" in:title', "--json", "title",
-                 "--limit", "20"], capture_output=True, text=True, check=True)
-        if any(i.get("title") == title for i in json.loads(r.stdout or "[]")):
+        # fix33 F drill: GitHub's issue *search* lags a minute or more behind a new issue (a fresh duplicate or a
+        # missed escalation); list the newest issues instead and match the titles here
+        r = run(["gh", "issue", "list", "--state", "all", "--json", "title", "--limit", "300"],
+                capture_output=True, text=True, check=True)
+        titles = {i.get("title") for i in json.loads(r.stdout or "[]")}
+        if title in titles:
             return "exists"
-        r = run(["gh", "issue", "list", "--state", "all", "--search", f'"{yday}" in:title', "--json", "title",
-                 "--limit", "20"], capture_output=True, text=True, check=True)
-        repeat = any(i.get("title") == yday for i in json.loads(r.stdout or "[]"))
+        repeat = yday in titles
         run(["gh", "issue", "create", "--title", title, "--body", body + (
             f"\n\nSame issue yesterday ({yday}): escalated (fix29 D3)." if repeat else "")],
             capture_output=True, text=True, check=True)
@@ -220,7 +222,9 @@ def check_once(browser, url: str, notes: dict | None = None) -> tuple[dict | Non
         if f is None:
             return None, why
         import re as _re
-        version = (_re.search(VERSION_RE, f.locator("body").inner_text()) or [None, ""])[1]   # fix30 C
+        _body = f.locator("body").inner_text()
+        version = (_re.search(VERSION_RE, _body) or [None, ""])[1]                         # fix30 C
+        loaded = (_re.search(LOADED_RE, _body) or [None, ""])[1]                           # fix33 B
         ai = ai_panel_check(f, notes or {})
         if not ai["found"]:
             return None, ("no AI panel on page" if not ai["panels"] else f"AI panel opened but no '{af.READY_TEXT}'")
@@ -243,7 +247,7 @@ def check_once(browser, url: str, notes: dict | None = None) -> tuple[dict | Non
         print(f"  tabs checked {checked}/{len(names)}; AI notes not rendered verbatim: {len(ai['mismatch'])}",
               flush=True)
         return {"counts": counts, "tabs_checked": checked, "tabs_total": len(names), "ai_mismatch": ai["mismatch"],
-                "app_errors": errors, "version": version}, ""
+                "app_errors": errors, "version": version, "loaded": loaded}, ""
     finally:
         ctx.close()
 
@@ -305,14 +309,16 @@ def settle_version(seen: str, expected: str, reread_page, reread_main, wait_s: i
     return seen, expected
 
 
-def version_problem(page: str, expected: str) -> str:
-    """'' when the page runs origin/main; otherwise why not (no version shown, unknown, or another commit)."""
+def version_problem(page: str, expected: str, loaded: str | None = None) -> str:
+    """'' when the page runs origin/main on disk and (fix33 B) finished loading it; otherwise why not."""
     if not expected:
         return ""                                  # origin/main not read: said by the caller, not a page fault
     if not page:
         return f"no '版本' on the page (origin/main {expected})"
     if page != expected:
         return f"page runs {page}, origin/main is {expected} (not deployed / stale process / failed start)"
+    if loaded is not None and loaded != expected:
+        return f"code on disk is {page} but the process loaded {loaded or '(none shown)'} (partial / no reload)"
     return ""
 
 
@@ -325,7 +331,7 @@ def report_result(counts: dict | None, why: str, fails: int, attempts: int, in_a
     ai_out = ""
     if counts is not None and "counts" in counts:
         res, counts = counts, counts["counts"]
-        vp = version_problem(res.get("version", ""), expected_version)
+        vp = version_problem(res.get("version", ""), expected_version, res.get("loaded"))
         if vp:                                                        # fix30 C
             msg = f"[{station}] version: {vp}"
             warn(msg)
