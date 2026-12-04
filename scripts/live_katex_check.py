@@ -59,35 +59,75 @@ def issue_title(day: str, kind: str = "katex", station: str = STATION) -> str:
     return f"Live check [{station}]: {KINDS[kind]} ({day})"
 
 
+ISSUE_LIMIT = 200                       # fix34d: issues listed per lookup (explicit; no search index)
+ISSUE_URL = re.compile(r"^https://github\.com/[^/\s]+/[^/\s]+/issues/\d+$")   # fix34e 3
+UNSURE = "升级判断未核"                  # fix34d/e: the escalation could not be decided -> the run is red
+
+
+def _create(run, title: str, body: str, label: str | None) -> str:
+    """gh issue create (with --label when given) -> the new issue's URL, or '' when gh printed none."""
+    made = run(["gh", "issue", "create", "--title", title, "--body", body] + (["--label", label] if label else []),
+               capture_output=True, text=True, check=True)
+    out = (made.stdout or "").strip().splitlines()
+    return out[-1].strip() if out else ""
+
+
 def open_issue(body: str, day: str, run=subprocess.run, kind: str = "katex", station: str = STATION) -> str:
     """Open one GitHub issue per station + kind + day (gh CLI, GH_TOKEN from the workflow).
-    -> 'opened' / 'exists' / 'failed: …'."""
+    -> 'opened' / 'opened, escalated' / 'exists' / '…升级判断未核…' / 'failed: …'. Any answer but 'opened' /
+    'opened, escalated' / 'exists' makes the run red (exit_code).
+    fix33 F / fix34d: the newest ISSUE_LIMIT issues are listed (no search index, which lags) and matched here; a
+    full list without a match cannot rule yesterday's issue out -> 升级判断未核.
+    fix34e: an escalation is created with --label in one step (the label is made at job start, ensure_label); if
+    that fails the issue is still opened without the label -> 升级判断未核; the new issue's URL is checked."""
     title = issue_title(day, kind, station)
     yday = issue_title((dt.date.fromisoformat(day) - dt.timedelta(days=1)).isoformat(), kind, station)
     try:
-        # fix33 F drill: GitHub's issue *search* lags a minute or more behind a new issue (a fresh duplicate or a
-        # missed escalation); list the newest issues instead and match the titles here
-        r = run(["gh", "issue", "list", "--state", "all", "--json", "title", "--limit", "300"],
+        r = run(["gh", "issue", "list", "--state", "all", "--limit", str(ISSUE_LIMIT), "--json", "title"],
                 capture_output=True, text=True, check=True)
-        titles = {i.get("title") for i in json.loads(r.stdout or "[]")}
+        items = json.loads(r.stdout or "[]")
+        titles = {i.get("title") for i in items}
         if title in titles:
             return "exists"
         repeat = yday in titles
-        made = run(["gh", "issue", "create", "--title", title, "--body", body + (
-            f"\n\nSame issue yesterday ({yday}): escalated (fix29 D3)." if repeat else "")],
-            capture_output=True, text=True, check=True)
-        if not repeat:
-            return "opened"
-        url = (made.stdout or "").strip().splitlines()[-1] if (made.stdout or "").strip() else ""
-        try:                                   # review: a missing label must never cost the issue itself
-            # fix33 F drill: `gh issue edit` takes the issue number / URL, not its title
-            run(["gh", "issue", "edit", url, "--add-label", ESCALATED], capture_output=True, text=True, check=True)
-            return "opened, escalated"
-        except Exception as e:
-            return f"opened, escalation label failed: {type(e).__name__}"
+        full = (not repeat) and len(items) >= ISSUE_LIMIT
+        text = body + (f"\n\nSame issue yesterday ({yday}): escalated (fix29 D3)." if repeat else "")
+        notes = []
+        if repeat:
+            try:
+                url = _create(run, title, text, ESCALATED)
+            except Exception as e:                     # the issue must still be opened
+                url = _create(run, title, text, None)
+                notes.append(f"{UNSURE}: label step failed ({type(e).__name__})")
+        else:
+            url = _create(run, title, text, None)
+        if not ISSUE_URL.match(url):
+            notes.append(f"{UNSURE}: gh issue create gave no issue URL ({url[:60]!r})")
+        if full:
+            notes.append(f"{UNSURE}: {ISSUE_LIMIT} issues listed, none matched — yesterday's may lie beyond the list")
+        if notes:
+            return "opened, " + "; ".join(notes)
+        return "opened, escalated" if repeat else "opened"
     except Exception as e:                      # alert only: never fail the job; say why (token, permission)
         why = getattr(e, "stderr", "") or str(e)
         return f"failed: {type(e).__name__}: {str(why).strip()[:200]}"
+
+
+def ensure_label(run=subprocess.run) -> str:
+    """fix34e 2: make sure the escalation label exists before any issue is created (job start)."""
+    try:
+        run(["gh", "label", "create", ESCALATED, "--force", "--color", "B60205",
+             "--description", "fix29 D3: the same live-check issue two days in a row"],
+            capture_output=True, text=True, check=True)
+        return "ok"
+    except Exception as e:
+        return f"failed: {type(e).__name__}"
+
+
+def exit_code(results: dict) -> int:
+    """fix34b/d/e: the step is red when any site / page has a finding, was not checked, or an escalation is
+    未核 — only 'ok' is green."""
+    return 0 if all(v == "ok" for v in results.values()) else 1
 
 
 def hkt_today() -> str:
@@ -151,8 +191,9 @@ WAKE_WAIT_S = 300
 
 
 def page_state(text: str, ready: str = READY) -> str:
-    """'ready' / 'over' (over capacity) / 'sleeping' / '' (still loading)."""
-    if ready in text:
+    """'ready' / 'over' (over capacity) / 'sleeping' / '' (still loading). fix34b: an empty `ready` never matches
+    ("" is a substring of every text)."""
+    if ready and ready in text:
         return "ready"
     if "over its resource limits" in text:
         return "over"
@@ -284,15 +325,15 @@ def main_sha7(root=None, run=subprocess.run) -> str:
         return ""
 
 
-def page_version(browser, url: str) -> str:
-    """Only the 版本 on the page (a light reload, for the re-polls)."""
+def page_version(browser, url: str, pattern: str = VERSION_RE) -> str:
+    """Only the 版本 (or, with LOADED_RE, the 已加载 version) on the page (a light reload, for the re-polls)."""
     import re as _re
     ctx = browser.new_context(viewport={"width": 1440, "height": 1000})
     try:
         page = ctx.new_page()
         page.goto(url, timeout=90000, wait_until="domcontentloaded")
         f, _why = app_frame(page)
-        return (_re.search(VERSION_RE, f.locator("body").inner_text()) or [None, ""])[1] if f else ""
+        return (_re.search(pattern, f.locator("body").inner_text()) or [None, ""])[1] if f else ""
     except Exception:
         return ""
     finally:
@@ -311,21 +352,23 @@ def settle_version(seen: str, expected: str, reread_page, reread_main, wait_s: i
     return seen, expected
 
 
-def version_problem(page: str, expected: str, loaded: str | None = None) -> str:
-    """'' when the page runs origin/main on disk and (fix33 B) finished loading it; otherwise why not."""
+def version_problem(page: str, expected: str, loaded: str) -> str:
+    """'' only when the page runs origin/main on disk AND (fix33 B) finished loading it. fix34c: origin/main not
+    read is 未核 (never a pass); the loaded version is required and '未知' / missing fails."""
     if not expected:
-        return ""                                  # origin/main not read: said by the caller, not a page fault
+        return "版本未核: origin/main not read"
     if not page:
         return f"no '版本' on the page (origin/main {expected})"
     if page != expected:
         return f"page runs {page}, origin/main is {expected} (not deployed / stale process / failed start)"
-    if loaded is not None and loaded != expected:
+    if loaded != expected:
         return f"code on disk is {page} but the process loaded {loaded or '(none shown)'} (partial / no reload)"
     return ""
 
 
 def report_result(counts: dict | None, why: str, fails: int, attempts: int, in_actions: bool,
-                  run=subprocess.run, day: str | None = None, station: str = STATION, expected_version: str = "") -> str:
+                  run=subprocess.run, day: str | None = None, station: str = STATION,
+                  expected_version: str | None = None) -> str:
     """Warn, and in GitHub Actions open the day's issue for this station: formulas on the page, AI text not
     rendered verbatim, or the page / AI panel not checked on LOAD_FAILS_FOR_ISSUE consecutive attempts.
     -> 'ok' / 'katex: …' / 'ai: …' / 'load: …' / 'warned'. A site that was not checked is never reported as 0.
@@ -333,7 +376,8 @@ def report_result(counts: dict | None, why: str, fails: int, attempts: int, in_a
     ai_out = ""
     if counts is not None and "counts" in counts:
         res, counts = counts, counts["counts"]
-        vp = version_problem(res.get("version", ""), expected_version, res.get("loaded"))
+        vp = (version_problem(res.get("version", ""), expected_version, res.get("loaded", ""))
+              if expected_version is not None else "")            # None: no version check asked (other pages)
         if vp:                                                        # fix30 C
             msg = f"[{station}] version: {vp}"
             warn(msg)
@@ -396,13 +440,16 @@ def main() -> None:
     ap.add_argument("--finalize", action="store_true",
                     help="fix30 D: after the check step (if: always()), mark every site not yet checked 未检查（超时）")
     a = ap.parse_args()
+    in_actions = bool(os.environ.get("GITHUB_ACTIONS"))
+    if in_actions and not a.finalize:
+        print("escalation label:", ensure_label(), flush=True)          # fix34e 2
+    drill = drill_prefix()
     if a.page:
-        check_pages(parse_pages(a.page), a.attempts, bool(os.environ.get("GITHUB_ACTIONS")))
-        return
-    sites = [(STATION, a.url)] if a.url and not a.site else parse_sites(a.site)
+        sys.exit(exit_code(check_pages([(drill + n, u, m) for n, u, m in parse_pages(a.page)], a.attempts, in_actions)))
+    sites = [(drill + n, u) for n, u in ([(STATION, a.url)] if a.url and not a.site else parse_sites(a.site))]
     root = Path(__file__).resolve().parent.parent
     if a.finalize:
-        sys.exit(finalize([n for n, _ in sites], root / PROGRESS, bool(os.environ.get("GITHUB_ACTIONS"))))
+        sys.exit(finalize([n for n, _ in sites], root / PROGRESS, in_actions))
     (root / PROGRESS).write_text("{}", encoding="utf-8")
     expected = main_sha7(root)
     print(f"origin/main: {expected or '(not read)'}", flush=True)
@@ -412,7 +459,7 @@ def main() -> None:
         b = p.chromium.launch(headless=True)
         try:
             for name, spec in sites:
-                url, ai_json = ai_file(spec, name)
+                url, ai_json = ai_file(spec, name.removeprefix(drill))
                 paths = (root / ai_json if ai_json else None, root / "ai_outlook.json")
                 notes = {**af.source_notes(*paths), **af.source_meta(*paths)}         # fix30 B
                 print(f"[{name}] {url}  (AI notes to compare: {len(notes['review']) + len(notes['outlook'])})", flush=True)
@@ -420,12 +467,23 @@ def main() -> None:
                 if counts is not None and expected and counts.get("version") != expected:
                     counts["version"], expected = settle_version(
                         counts.get("version", ""), expected, lambda: page_version(b, url), lambda: main_sha7(root))
-                results[name] = report_result(counts, why, fails, a.attempts, bool(os.environ.get("GITHUB_ACTIONS")),
+                if counts is not None and expected and counts.get("loaded") != expected:     # fix34: loaded too
+                    counts["loaded"], expected = settle_version(
+                        counts.get("loaded", ""), expected, lambda: page_version(b, url, LOADED_RE),
+                        lambda: main_sha7(root))
+                results[name] = report_result(counts, why, fails, a.attempts, in_actions,
                                               station=name, expected_version=expected)
                 (root / PROGRESS).write_text(json.dumps(results), encoding="utf-8")      # fix30 D
         finally:
             b.close()
     print("summary: " + ", ".join(f"{k} {v}" for k, v in results.items()), flush=True)
+    sys.exit(exit_code(results))                                       # fix34b: findings make the step red
+
+
+def drill_prefix(env=os.environ) -> str:
+    """fix34c B: a drill run (workflow_dispatch check_minutes=1 sets DRILL=1) names every station 'DRILL-<name>',
+    so its issues and results never count as a real station's (escalation, heartbeat)."""
+    return "DRILL-" if env.get("DRILL") else ""
 
 
 def parse_pages(specs: list[str] | None) -> list[tuple[str, str, str]]:
