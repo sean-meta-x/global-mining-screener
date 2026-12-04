@@ -113,3 +113,24 @@ def test_ai_file_per_site():
     assert k.ai_file("https://ca/|ai_overlay_ca.json", "CA") == ("https://ca/", "ai_overlay_ca.json")
     assert k.ai_file("https://x/", k.STATION) == ("https://x/", k.AI_JSON)
     assert k.ai_file("https://x/", "ZZ") == ("https://x/", None)
+
+
+# ── fix29 D3/D4 ──────────────────────────────────────────────────────────────────────────────────────
+def test_a_repeat_on_the_next_day_is_escalated():
+    yday = k.issue_title("2026-12-04", "katex", "CA")
+    gh = _Gh([yday])
+    assert k.open_issue("body", "2026-12-05", run=gh, station="CA") == "opened, escalated"
+    create = next(c for c in gh.calls if c[:3] == ["gh", "issue", "create"])
+    assert create[-2:] == ["--label", k.ESCALATED] and "escalated (fix29 D3)" in create[create.index("--body") + 1]
+    gh = _Gh([k.issue_title("2026-12-03", "katex", "CA")])                  # two days back: not a repeat
+    assert k.open_issue("body", "2026-12-05", run=gh, station="CA") == "opened"
+
+
+def test_an_app_error_on_any_view_is_reported():
+    gh = _Gh()
+    res = {"counts": {"home": 0, "Analytics": 0}, "tabs_checked": 2, "tabs_total": 2, "ai_mismatch": [],
+           "app_errors": ["home"]}
+    assert k.report_result(res, "", 0, 3, True, run=gh, day="2026-12-05", station="CA") == "apperror"
+    assert any("the app shows an error / traceback" in " ".join(map(str, c)) for c in gh.calls)
+    assert k.app_error(_Frame("AttributeError: This app has encountered an error. …")) is True
+    assert k.app_error(_Frame("当前筛选 171")) is False
