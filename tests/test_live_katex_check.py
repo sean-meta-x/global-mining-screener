@@ -121,7 +121,15 @@ def test_a_repeat_on_the_next_day_is_escalated():
     gh = _Gh([yday])
     assert k.open_issue("body", "2026-12-05", run=gh, station="CA") == "opened, escalated"
     create = next(c for c in gh.calls if c[:3] == ["gh", "issue", "create"])
-    assert create[-2:] == ["--label", k.ESCALATED] and "escalated (fix29 D3)" in create[create.index("--body") + 1]
+    assert "--label" not in create and "escalated (fix29 D3)" in create[create.index("--body") + 1]
+    edit = next(c for c in gh.calls if c[:3] == ["gh", "issue", "edit"])
+    assert edit[-2:] == ["--add-label", k.ESCALATED]
+
+    def no_label(cmd, **kw):                                                 # label missing: the issue stays
+        if cmd[:3] == ["gh", "issue", "edit"]:
+            raise subprocess.CalledProcessError(1, cmd)
+        return _Gh([yday])(cmd, **kw)
+    assert k.open_issue("body", "2026-12-05", run=no_label, station="CA").startswith("opened, escalation label failed")
     gh = _Gh([k.issue_title("2026-12-03", "katex", "CA")])                  # two days back: not a repeat
     assert k.open_issue("body", "2026-12-05", run=gh, station="CA") == "opened"
 

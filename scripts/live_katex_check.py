@@ -67,9 +67,15 @@ def open_issue(body: str, day: str, run=subprocess.run, kind: str = "katex", sta
                  "--limit", "20"], capture_output=True, text=True, check=True)
         repeat = any(i.get("title") == yday for i in json.loads(r.stdout or "[]"))
         run(["gh", "issue", "create", "--title", title, "--body", body + (
-            f"\n\nSame issue yesterday ({yday}): escalated (fix29 D3)." if repeat else "")]
-            + (["--label", ESCALATED] if repeat else []), capture_output=True, text=True, check=True)
-        return "opened, escalated" if repeat else "opened"
+            f"\n\nSame issue yesterday ({yday}): escalated (fix29 D3)." if repeat else "")],
+            capture_output=True, text=True, check=True)
+        if not repeat:
+            return "opened"
+        try:                                   # review: a missing label must never cost the issue itself
+            run(["gh", "issue", "edit", title, "--add-label", ESCALATED], capture_output=True, text=True, check=True)
+            return "opened, escalated"
+        except Exception as e:
+            return f"opened, escalation label failed: {type(e).__name__}"
     except Exception as e:                      # alert only: never fail the job; say why (token, permission)
         why = getattr(e, "stderr", "") or str(e)
         return f"failed: {type(e).__name__}: {str(why).strip()[:200]}"
