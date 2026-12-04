@@ -149,6 +149,40 @@ def source_notes(review_path=None, outlook_path=None) -> dict[str, list[str]]:
     return out
 
 
+def caption_when(generated_at) -> str:
+    """'2026-12-03T22:45Z' -> '2026-12-03 22:45 UTC' (the form caption() puts on the page)."""
+    return str(generated_at or "未知").replace("T", " ").replace("Z", " UTC")
+
+
+def source_meta(review_path=None, outlook_path=None) -> dict:
+    """fix30 B: {'n_lines': entries the page renders as .ai-line, 'dates': sorted caption dates} from the JSON."""
+    n, dates = 0, []
+    for path, key in ((review_path, "items"), (outlook_path, "outlook")):
+        if not path:
+            continue
+        try:
+            with open(path, encoding="utf-8") as f:
+                d = json.load(f)
+        except (OSError, ValueError):
+            continue
+        if isinstance(d, dict):
+            n += len(d.get(key) or [])
+            dates.append(caption_when(d.get("generated_at")))
+    return {"n_lines": n, "dates": sorted(dates)}
+
+
+def ai_line_problems(lines: list[str], page_dates: list[str], notes: dict) -> list[str]:
+    """fix30 B: (a) the count of .ai-line == JSON entries; (b) the page's 'AI 点评生成于' dates == the JSON's;
+    (c) each note found verbatim in the .ai-line text only (not anywhere on the page)."""
+    out = []
+    if "n_lines" in notes and len(lines) != notes["n_lines"]:
+        out.append(f"count: {len(lines)} .ai-line on the page vs {notes['n_lines']} entries in the JSON")
+    if "dates" in notes and sorted(page_dates) != notes["dates"]:
+        out.append(f"date: page {sorted(page_dates)} vs JSON {notes['dates']}")
+    out += render_mismatches("\n".join(lines), notes.get("review", []) + notes.get("outlook", []))
+    return out
+
+
 def main(paths: list[str]) -> int:
     for p in paths:
         try:

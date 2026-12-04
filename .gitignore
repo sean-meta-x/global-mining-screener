@@ -30,3 +30,5 @@ BUILD_PLAN.md
 
 # Bloomberg-derived values never go into this public repo (Sean 2026-11-18), not even one number
 data/gold_consensus.json
+# fix30 D: per-run progress of scripts/live_katex_check.py
+live_check_progress.json

@@ -5,7 +5,7 @@ import ast
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-NOT_RELOADED = {"config"}
+NOT_RELOADED = {"runtime_state"}        # fix30 C: holds the runtime DB path (config is reloaded now)
 
 
 def test_every_repo_module_app_imports_is_reloaded():
@@ -15,5 +15,23 @@ def test_every_repo_module_app_imports_is_reloaded():
     reloaded = {c.args[0].id for c in ast.walk(tree) if isinstance(c, ast.Call) and isinstance(c.func, ast.Attribute)
                 and c.func.attr == "reload" and c.args and isinstance(c.args[0], ast.Name)}
     assert imported, "app.py imports no repo module? the test no longer looks at the right thing"
-    # config is set at runtime (config.DB_PATH = the release DB): a reload would reset it, so it is exempt
+    # runtime_state holds the release DB path chosen at start: a reload would reset it, so it is exempt
     assert imported - reloaded - NOT_RELOADED == set(), f"imported but not reloaded: {sorted(imported - reloaded)}"
+
+
+def test_the_release_db_path_survives_a_config_reload(tmp_path):
+    """fix30 C: the path chosen at start lives in runtime_state, so reloading config no longer resets it."""
+    import importlib
+    import sys
+    sys.path.insert(0, str(ROOT))
+    import config
+    import runtime_state
+    before = runtime_state._db_path
+    try:
+        runtime_state.use(tmp_path / "release.db")
+        importlib.reload(config)
+        assert runtime_state.db_path() == tmp_path / "release.db"
+        runtime_state.use(None)
+        assert runtime_state.db_path() == config.DB_PATH
+    finally:
+        runtime_state.use(before)

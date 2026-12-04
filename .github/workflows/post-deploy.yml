@@ -1,0 +1,59 @@
+name: Post-deploy check
+
+# fix30 C: after every push to main (a deploy of all 7 apps), wait 2 minutes, then check every station: it loads,
+# every tab opens, no app error / traceback, AI text verbatim, no formula, and the page's 版本 equals origin/main
+# (catches a stale process like 12-04 #31, a deploy that did not happen, a failed start). Issues per station.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: post-deploy
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Playwright
+        run: |
+          pip install playwright==1.65.3
+          python -m playwright install --with-deps chromium
+      - name: Wait for the apps to redeploy
+        run: sleep 120
+      - name: Check the 7 stations (incl. version)
+        timeout-minutes: 185
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >
+          python scripts/live_katex_check.py --attempts 2
+          --site 'CA=https://ca-mining-screener.streamlit.app/|ai_overlay_ca.json'
+          --site 'US=https://us-mining-screener.streamlit.app/|ai_overlay_us.json'
+          --site 'UK=https://uk-mining-screener.streamlit.app/|ai_overlay_uk.json'
+          --site 'ZA=https://za-mining-screener.streamlit.app/|ai_overlay_za.json'
+          --site 'ID=https://id-mining-screener.streamlit.app/|ai_overlay_id.json'
+          --site 'HK=https://hk-mining-screener.streamlit.app/|ai_overlay_hk.json'
+          --site 'CN=https://cn-mining-screener.streamlit.app/|ai_overlay_cn.json'
+      - name: Sites not checked
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >
+          python scripts/live_katex_check.py --finalize
+          --site 'CA=https://ca-mining-screener.streamlit.app/|ai_overlay_ca.json'
+          --site 'US=https://us-mining-screener.streamlit.app/|ai_overlay_us.json'
+          --site 'UK=https://uk-mining-screener.streamlit.app/|ai_overlay_uk.json'
+          --site 'ZA=https://za-mining-screener.streamlit.app/|ai_overlay_za.json'
+          --site 'ID=https://id-mining-screener.streamlit.app/|ai_overlay_id.json'
+          --site 'HK=https://hk-mining-screener.streamlit.app/|ai_overlay_hk.json'
+          --site 'CN=https://cn-mining-screener.streamlit.app/|ai_overlay_cn.json'

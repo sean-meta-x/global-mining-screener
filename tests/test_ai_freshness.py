@@ -85,6 +85,25 @@ def test_ai_lines_are_one_html_block_with_the_text_verbatim():
 
 
 # ── fix27 B1: rendered vs source ──────────────────────────────────────────────────────────────────────
+def test_ai_line_checks_count_date_and_only_ai_lines(tmp_path):
+    """fix30 B (a) count, (b) date, (c) notes only inside .ai-line."""
+    f = tmp_path / "r.json"
+    f.write_text(json.dumps({"generated_at": "2026-12-03T22:45Z", "items": [{"ai_note": "a"}, {"ai_note": "b"}]}),
+                 encoding="utf-8")
+    g = tmp_path / "o.json"
+    g.write_text(json.dumps({"generated_at": "2026-12-03T22:22Z", "outlook": {"Gold": {"note": "c"}}}), encoding="utf-8")
+    meta = af.source_meta(f, g)
+    assert meta == {"n_lines": 3, "dates": ["2026-12-03 22:22 UTC", "2026-12-03 22:45 UTC"]}
+    notes = {**af.source_notes(f, g), **meta}
+    lines, dates = ["🔴 A -8 a", "⚪ B 0 b", "Gold 1.10 c"], ["2026-12-03 22:45 UTC", "2026-12-03 22:22 UTC"]
+    assert af.ai_line_problems(lines, dates, notes) == []
+    assert af.ai_line_problems(lines + ["⚪ OLD 0 stale"], dates, notes) == [
+        "count: 4 .ai-line on the page vs 3 entries in the JSON"]                       # (a) a stale extra line
+    assert af.ai_line_problems(lines, ["2026-12-02 22:45 UTC", "2026-12-03 22:22 UTC"], notes)[0].startswith("date:")
+    assert af.ai_line_problems(["🔴 A -8 a", "⚪ B 0 b", "Gold 1.10 x"], dates, notes) == ["c"]   # (c) only .ai-line
+    assert af.source_meta(tmp_path / "none.json") == {"n_lines": 0, "dates": []}
+
+
 def test_render_mismatches_item_by_item(tmp_path):
     panel = "🔴 ABC.AX  -8  " + EVERY_SPECIAL + "\n⚪ XYZ.AX  0  ok note"
     assert af.render_mismatches(panel, [EVERY_SPECIAL, "ok note"]) == []

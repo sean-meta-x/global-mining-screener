@@ -38,10 +38,25 @@ jobs:
       - name: Wait for the apps to load the new data
         run: sleep 360
       - name: Count .katex on home and every tab, 7 stations
+        timeout-minutes: 185         # fix30 D: leaves time for the finalize step inside the 200-min job
         env:
           GH_TOKEN: ${{ github.token }}
         run: >
           python scripts/live_katex_check.py --attempts 3
+          --site 'CA=https://ca-mining-screener.streamlit.app/|ai_overlay_ca.json'
+          --site 'US=https://us-mining-screener.streamlit.app/|ai_overlay_us.json'
+          --site 'UK=https://uk-mining-screener.streamlit.app/|ai_overlay_uk.json'
+          --site 'ZA=https://za-mining-screener.streamlit.app/|ai_overlay_za.json'
+          --site 'ID=https://id-mining-screener.streamlit.app/|ai_overlay_id.json'
+          --site 'HK=https://hk-mining-screener.streamlit.app/|ai_overlay_hk.json'
+          --site 'CN=https://cn-mining-screener.streamlit.app/|ai_overlay_cn.json'
+      # fix30 D: every station the check step did not reach (timeout, crash) is 未检查（超时） + an issue, never 0
+      - name: Sites not checked
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >
+          python scripts/live_katex_check.py --finalize
           --site 'CA=https://ca-mining-screener.streamlit.app/|ai_overlay_ca.json'
           --site 'US=https://us-mining-screener.streamlit.app/|ai_overlay_us.json'
           --site 'UK=https://uk-mining-screener.streamlit.app/|ai_overlay_uk.json'

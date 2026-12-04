@@ -33,7 +33,11 @@ READY = "当前筛选"                    # text on the home view once the app h
 MAX_EXPANDERS = 40
 KINDS = {"katex": "text rendered as a formula", "load": "live page did not load",
          "ai": "AI text not rendered verbatim / AI panel not checked",
-         "apperror": "the app shows an error / traceback"}
+         "apperror": "the app shows an error / traceback",
+         "version": "page version differs from origin/main (not deployed / stale process / failed start)",
+         "timeout": "未检查（超时） / not checked before the workflow timeout"}
+VERSION_RE = r"版本 ([0-9a-f]{7}|未知)"
+PROGRESS = "live_check_progress.json"
 ESCALATED = "连续两天 / escalated"          # fix29 D3: the same issue (station + kind) on two days in a row
 APP_ERROR_TEXT = ("This app has encountered an error", "Traceback (most recent call last)")
 LOAD_FAILS_FOR_ISSUE = 2
@@ -192,8 +196,10 @@ def ai_panel_check(frame, notes: dict) -> dict:
     time.sleep(3)
     text = frame.locator("body").inner_text()
     out["found"] = af.READY_TEXT in text
-    if out["found"]:
-        out["mismatch"] = af.render_mismatches(text, notes.get("review", []) + notes.get("outlook", []))
+    if out["found"]:                       # fix30 B: count, dates, and only the .ai-line text
+        lines = frame.locator(".ai-line").all_inner_texts()
+        dates = re.findall(re.escape(af.READY_TEXT) + r" (\d{4}-\d\d-\d\d \d\d:\d\d UTC)", text)
+        out["mismatch"] = af.ai_line_problems(lines, dates, notes)
     return out
 
 
@@ -212,6 +218,8 @@ def check_once(browser, url: str, notes: dict | None = None) -> tuple[dict | Non
         f, why = app_frame(page)
         if f is None:
             return None, why
+        import re as _re
+        version = (_re.search(VERSION_RE, f.locator("body").inner_text()) or [None, ""])[1]   # fix30 C
         ai = ai_panel_check(f, notes or {})
         if not ai["found"]:
             return None, ("no AI panel on page" if not ai["panels"] else f"AI panel opened but no '{af.READY_TEXT}'")
@@ -234,7 +242,7 @@ def check_once(browser, url: str, notes: dict | None = None) -> tuple[dict | Non
         print(f"  tabs checked {checked}/{len(names)}; AI notes not rendered verbatim: {len(ai['mismatch'])}",
               flush=True)
         return {"counts": counts, "tabs_checked": checked, "tabs_total": len(names), "ai_mismatch": ai["mismatch"],
-                "app_errors": errors}, ""
+                "app_errors": errors, "version": version}, ""
     finally:
         ctx.close()
 
@@ -259,8 +267,29 @@ def check_site(browser, url: str, attempts: int, notes: dict | None = None) -> t
     return counts, why, fails
 
 
+def main_sha7(root=None, run=subprocess.run) -> str:
+    """fix30 C: origin/main's head (7 chars) — what every station should be running."""
+    try:
+        r = run(["git", "ls-remote", "origin", "refs/heads/main"], capture_output=True, text=True, check=True,
+                cwd=root, timeout=60)
+        return r.stdout.split()[0][:7] if r.stdout.strip() else ""
+    except Exception:
+        return ""
+
+
+def version_problem(page: str, expected: str) -> str:
+    """'' when the page runs origin/main; otherwise why not (no version shown, unknown, or another commit)."""
+    if not expected:
+        return ""                                  # origin/main not read: said by the caller, not a page fault
+    if not page:
+        return f"no '版本' on the page (origin/main {expected})"
+    if page != expected:
+        return f"page runs {page}, origin/main is {expected} (not deployed / stale process / failed start)"
+    return ""
+
+
 def report_result(counts: dict | None, why: str, fails: int, attempts: int, in_actions: bool,
-                  run=subprocess.run, day: str | None = None, station: str = STATION) -> str:
+                  run=subprocess.run, day: str | None = None, station: str = STATION, expected_version: str = "") -> str:
     """Warn, and in GitHub Actions open the day's issue for this station: formulas on the page, AI text not
     rendered verbatim, or the page / AI panel not checked on LOAD_FAILS_FOR_ISSUE consecutive attempts.
     -> 'ok' / 'katex: …' / 'ai: …' / 'load: …' / 'warned'. A site that was not checked is never reported as 0.
@@ -268,6 +297,14 @@ def report_result(counts: dict | None, why: str, fails: int, attempts: int, in_a
     ai_out = ""
     if counts is not None and "counts" in counts:
         res, counts = counts, counts["counts"]
+        vp = version_problem(res.get("version", ""), expected_version)
+        if vp:                                                        # fix30 C
+            msg = f"[{station}] version: {vp}"
+            warn(msg)
+            if in_actions:
+                print("  issue:", open_issue(msg, day or hkt_today(), run=run, kind="version", station=station),
+                      flush=True)
+            ai_out = "version"
         if res.get("app_errors"):                                     # fix29 D4
             msg = f"[{station}] the app shows an error / traceback on: {', '.join(res['app_errors'])}"
             warn(msg)
@@ -317,9 +354,16 @@ def main() -> None:
     ap.add_argument("--site", action="append", help="NAME=URL, repeatable; default: this repo's station")
     ap.add_argument("--url", help="(old form) one URL for this repo's station")
     ap.add_argument("--attempts", type=int, default=3)
+    ap.add_argument("--finalize", action="store_true",
+                    help="fix30 D: after the check step (if: always()), mark every site not yet checked 未检查（超时）")
     a = ap.parse_args()
     sites = [(STATION, a.url)] if a.url and not a.site else parse_sites(a.site)
     root = Path(__file__).resolve().parent.parent
+    if a.finalize:
+        sys.exit(finalize([n for n, _ in sites], root / PROGRESS, bool(os.environ.get("GITHUB_ACTIONS"))))
+    (root / PROGRESS).write_text("{}", encoding="utf-8")
+    expected = main_sha7(root)
+    print(f"origin/main: {expected or '(not read)'}", flush=True)
     from playwright.sync_api import sync_playwright
     results = {}
     with sync_playwright() as p:
@@ -327,14 +371,33 @@ def main() -> None:
         try:
             for name, spec in sites:
                 url, ai_json = ai_file(spec, name)
-                notes = af.source_notes(root / ai_json if ai_json else None, root / "ai_outlook.json")
+                paths = (root / ai_json if ai_json else None, root / "ai_outlook.json")
+                notes = {**af.source_notes(*paths), **af.source_meta(*paths)}         # fix30 B
                 print(f"[{name}] {url}  (AI notes to compare: {len(notes['review']) + len(notes['outlook'])})", flush=True)
                 counts, why, fails = check_site(b, url, a.attempts, notes)
                 results[name] = report_result(counts, why, fails, a.attempts, bool(os.environ.get("GITHUB_ACTIONS")),
-                                              station=name)
+                                              station=name, expected_version=expected)
+                (root / PROGRESS).write_text(json.dumps(results), encoding="utf-8")      # fix30 D
         finally:
             b.close()
     print("summary: " + ", ".join(f"{k} {v}" for k, v in results.items()), flush=True)
+
+
+def finalize(names: list[str], progress: Path, in_actions: bool, run=subprocess.run, day: str | None = None) -> int:
+    """fix30 D: every site without a result in the progress file is 未检查（超时） and gets an issue; never 0."""
+    try:
+        done = json.loads(progress.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        done = {}
+    missing = [n for n in names if n not in done]
+    for n in missing:
+        msg = f"[{n}] 未检查（超时） / not checked before the workflow timeout"
+        warn(msg)
+        if in_actions:
+            print("  issue:", open_issue(msg, day or hkt_today(), run=run, kind="timeout", station=n), flush=True)
+    print(f"finalize: {len(names) - len(missing)}/{len(names)} sites checked; not checked: {', '.join(missing) or '-'}",
+          flush=True)
+    return 1 if missing else 0
 
 
 if __name__ == "__main__":

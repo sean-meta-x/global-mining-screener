@@ -51,8 +51,8 @@ def test_page_state_recognises_a_sleeping_app():
 
 # ── fix27 B3: a site counts as checked only with the AI panel; never a 0 for an unchecked site ─────────
 class _Frame:
-    def __init__(self, text):
-        self.text = text
+    def __init__(self, text, lines=None):
+        self.text, self.lines = text, lines
 
     def locator(self, sel, **kw):
         frame = self
@@ -63,6 +63,9 @@ class _Frame:
 
             def all(self):
                 return []
+
+            def all_inner_texts(self):
+                return frame.lines if frame.lines is not None else [frame.text]
 
             def inner_text(self):
                 return frame.text
@@ -113,6 +116,43 @@ def test_ai_file_per_site():
     assert k.ai_file("https://ca/|ai_overlay_ca.json", "CA") == ("https://ca/", "ai_overlay_ca.json")
     assert k.ai_file("https://x/", k.STATION) == ("https://x/", k.AI_JSON)
     assert k.ai_file("https://x/", "ZZ") == ("https://x/", None)
+
+
+# ── fix30 C/D ────────────────────────────────────────────────────────────────────────────────────────
+def test_version_must_match_origin_main():
+    assert k.version_problem("abc1234", "abc1234") == ""
+    assert "page runs 0000000, origin/main is abc1234" in k.version_problem("0000000", "abc1234")
+    assert k.version_problem("", "abc1234").startswith("no '版本' on the page")
+    assert k.version_problem("未知", "abc1234").startswith("page runs 未知")
+    assert k.version_problem("abc1234", "") == ""
+    gh = _Gh()
+    res = {"counts": {"home": 0}, "tabs_checked": 1, "tabs_total": 1, "ai_mismatch": [], "app_errors": [],
+           "version": "0000000"}
+    assert k.report_result(res, "", 0, 3, True, run=gh, day="2026-12-05", station="CA",
+                           expected_version="abc1234") == "version"
+    assert any("version: page runs 0000000" in " ".join(map(str, c)) for c in gh.calls)
+
+
+def test_main_sha7_from_ls_remote():
+    def run(cmd, **kw):
+        return subprocess.CompletedProcess(cmd, 0, "abc1234deadbeef\trefs/heads/main\n", "")
+    assert k.main_sha7(run=run) == "abc1234"
+
+    def boom(cmd, **kw):
+        raise subprocess.CalledProcessError(1, cmd)
+    assert k.main_sha7(run=boom) == ""
+
+
+def test_finalize_marks_unchecked_sites(tmp_path, capsys):
+    p = tmp_path / "progress.json"
+    p.write_text(json.dumps({"CA": "ok", "US": "ok"}), encoding="utf-8")
+    gh = _Gh()
+    assert k.finalize(["CA", "US", "UK", "ZA"], p, True, run=gh, day="2026-12-05") == 1
+    out = capsys.readouterr().out
+    assert "finalize: 2/4 sites checked; not checked: UK, ZA" in out and "[UK] 未检查（超时）" in out
+    assert sum(c[:3] == ["gh", "issue", "create"] for c in gh.calls) == 2
+    assert k.finalize(["CA"], p, True, run=_Gh()) == 0
+    assert k.finalize(["CA"], tmp_path / "none.json", False) == 1                  # no progress file: not checked
 
 
 # ── fix29 D3/D4 ──────────────────────────────────────────────────────────────────────────────────────
