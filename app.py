@@ -16,6 +16,7 @@ import plotly.io as pio
 import streamlit as st
 import importlib
 import site_theme
+import ai_freshness
 # A push reruns the new app.py in the running process, which still holds the old
 # site_theme (2026-11-17: apply() gained an argument and every awake app crashed).
 site_theme = importlib.reload(site_theme)
@@ -153,6 +154,11 @@ from auth import check_auth, current_user, logout
 
 logging.basicConfig(level=logging.INFO,
                     format="%(asctime)s %(levelname)s %(message)s")
+
+def _md(text: str) -> str:
+    """Escape $ for st.markdown / captions: two $ in one string are read as a formula (AU fix15, 12-03)."""
+    return str(text).replace("$", r"\$")
+
 
 # ── Authentication gate (must be called before any other st.* calls) ──
 check_auth()
@@ -1073,10 +1079,11 @@ _AI_OUTLOOK: dict | None = None
 _AI_REVIEW:  dict | None = None
 try:
     import json as _ai_json
-    _p = os.path.join(os.path.dirname(__file__), "ai_outlook.json")
+    _AI_DIR = os.environ.get("AI_OVERLAY_DIR") or os.path.dirname(__file__)   # tests point this at synthetic notes
+    _p = os.path.join(_AI_DIR, "ai_outlook.json")
     if os.path.exists(_p):
         _AI_OUTLOOK = _ai_json.load(open(_p, encoding="utf-8"))
-    _p = os.path.join(os.path.dirname(__file__), f"ai_overlay_{config.MARKET}.json")
+    _p = os.path.join(_AI_DIR, f"ai_overlay_{config.MARKET}.json")
     if os.path.exists(_p):
         _AI_REVIEW = _ai_json.load(open(_p, encoding="utf-8"))
 except Exception:
@@ -1724,6 +1731,12 @@ with tab_today:
                 with st.expander(
                     f"🤖 AI Review — top {len(_ai_items)} candidates checked · "
                     f"{_n_flags} flagged · {_ai_when}", expanded=False):
+                    _ai_fresh_age, _ai_stale = ai_freshness.staleness(_AI_REVIEW.get("generated_at"))
+                    st.caption(_md(ai_freshness.caption(_AI_REVIEW.get("generated_at"))))
+                    if _ai_stale:                  # global katex v2 §3: the AI step keeps `|| true`; say it
+                        st.warning(_md(f"AI Review {ai_freshness.STALE_TEXT}：" + ai_freshness.caption(_AI_REVIEW.get("generated_at"))))
+                    _ai_changed = ai_freshness.grade_changes(str(config.DB_PATH), [i.get("ticker") for i in _ai_items],
+                                                             _AI_REVIEW.get("generated_at"))
                     st.caption(f"Model: {_ai_model} · adjustment bounded ±10 on the quant score · "
                                "quant score is never overwritten, only annotated.")
                     for _it in sorted(_ai_items, key=lambda x: x.get("ai_adjust", 0)):
@@ -1733,18 +1746,22 @@ with tab_today:
                             f"{_em} **{_it['ticker']}**  "
                             f"<span style='color:{'#C8102E' if _adj < 0 else '#1A7F37' if _adj > 0 else '#5F6B7A'};"
                             f"font-weight:700'>{_adj:+d}</span>  "
-                            f"<span style='color:#5F6B7A;font-size:13px'>{_it.get('ai_note','')}</span>",
+                            f"<span style='color:#5F6B7A;font-size:13px'>{_md(_it.get('ai_note') or '')}"
+                            f"{_md(ai_freshness.changed_note(_ai_changed.get(_it.get('ticker'))))}</span>",
                             unsafe_allow_html=True)
             if _AI_OUTLOOK:
                 with st.expander(f"🤖 AI Commodity Outlook — {_AI_OUTLOOK.get('generated_at','')}",
                                  expanded=False):
                     st.caption("Daily multipliers (0.7–1.3) applied to the 5% commodity factor.")
+                    st.caption(_md(ai_freshness.caption(_AI_OUTLOOK.get("generated_at"))))
+                    if ai_freshness.staleness(_AI_OUTLOOK.get("generated_at"))[1]:
+                        st.warning(_md(f"AI Commodity Outlook {ai_freshness.STALE_TEXT}：" + ai_freshness.caption(_AI_OUTLOOK.get("generated_at"))))
                     for _cm, _o in sorted(_AI_OUTLOOK.get("outlook", {}).items()):
                         _m = _o.get("multiplier", 1.0)
                         _c = "#1A7F37" if _m > 1.02 else "#C8102E" if _m < 0.98 else "#5F6B7A"
                         st.markdown(
                             f"**{_cm}** <span style='color:{_c};font-weight:700'>{_m:.2f}</span> "
-                            f"<span style='color:#5F6B7A;font-size:13px'>{_o.get('note','')}</span>",
+                            f"<span style='color:#5F6B7A;font-size:13px'>{_md(_o.get('note') or '')}</span>",
                             unsafe_allow_html=True)
 
         # ── Top Opportunities callout ──────────────────────────────────────────────

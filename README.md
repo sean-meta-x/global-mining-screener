@@ -52,3 +52,16 @@ MARKET = "ca"
 DISABLE_SCHEDULER = "true"
 STATION_PAT = "<fine-grained token: Contents read on this repo>"
 ```
+
+### AI notes: "$", freshness, and the live check (global katex v2, 2026-12-04)
+
+- Model-written text (AI Review notes, AI Commodity Outlook notes) is rendered as markdown; `_md()` escapes
+  `$` so a note like "$1.20 vs $0.95" is not read as a formula. `tests/test_no_formula_dollars.py` runs each of the 7 stations with synthetic notes full of `$` (needs the station DBs from the db-latest release).
+- `ai_freshness.py` (same file in the AU and global stations): the page shows when the AI notes were
+  generated, says "今日未更新" (and warns) when they are more than 1 trading day old, and marks a reviewed name
+  whose stored grade changed after the notes were generated ("生成后档位已变"). The AI steps of the daily
+  refresh keep `|| true`; a following step runs `python ai_freshness.py <files>` and prints a warning
+  annotation when a file is stale.
+- `scripts/live_katex_check.py` (same file in both repos) counts `.katex` on the live pages after each daily
+  refresh (`.github/workflows/live-katex-check.yml`: CA, US, UK, ZA, ID, HK, CN), one station after another in one browser; a count > 0, or a page that does not load
+  twice, is a warning plus one GitHub issue per station + kind + HKT day. Re-run it after a Streamlit upgrade.
