@@ -19,13 +19,19 @@ import datetime as dt
 import json
 import os
 import subprocess
+import sys
 import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import ai_freshness as af  # noqa: E402  (shared with the station repos: render helpers, READY_TEXT)
 
 URL = "https://meta-mining-screener.streamlit.app/"
 STATION = "AU"
 READY = "当前筛选"                    # text on the home view once the app has rendered (every station)
 MAX_EXPANDERS = 40
-KINDS = {"katex": "text rendered as a formula", "load": "live page did not load"}
+KINDS = {"katex": "text rendered as a formula", "load": "live page did not load",
+         "ai": "AI text not rendered verbatim / AI panel not checked"}
 LOAD_FAILS_FOR_ISSUE = 2
 
 
@@ -63,8 +69,12 @@ def hkt_today() -> str:
     return (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=8)).date().isoformat()
 
 
+AI_JSON = "ai_overlay_au.json"
+
+
 def parse_sites(specs: list[str] | None) -> list[tuple[str, str]]:
-    """['CA=https://…', …] -> [('CA', 'https://…'), …]; none given -> this repo's own station."""
+    """['CA=https://…', …] -> [('CA', 'https://…'), …]; none given -> this repo's own station.
+    A site may carry its AI file: 'CA=https://…|ai_overlay_ca.json' (fix27) — see ai_file()."""
     if not specs:
         return [(STATION, URL)]
     out = []
@@ -74,6 +84,12 @@ def parse_sites(specs: list[str] | None) -> list[tuple[str, str]]:
             raise SystemExit(f"--site wants NAME=URL, got {s!r}")
         out.append((name.strip(), url.strip()))
     return out
+
+
+def ai_file(url: str, name: str) -> tuple[str, str | None]:
+    """'https://…|ai_overlay_ca.json' -> (url, path); the repo's own station defaults to AI_JSON."""
+    u, _, f = url.partition("|")
+    return u, (f or (AI_JSON if name == STATION else None))
 
 
 def count_katex(frame, where: str) -> int:
@@ -136,8 +152,26 @@ def app_frame(page):
     return None, ("did not wake up" if woke else "did not load")
 
 
-def check_once(browser, url: str) -> tuple[dict | None, str]:
-    """Home and every other tab the page has (the stations do not all have the same tabs)."""
+def ai_panel_check(frame, notes: dict) -> dict:
+    """fix27 B1/B3: open the AI panels on the home view; the site counts as checked only if READY_TEXT is on
+    the page; every source note must be rendered verbatim."""
+    out = {"found": False, "mismatch": []}
+    for s in frame.locator("details > summary").filter(has_text="AI ").all()[:4]:
+        try:
+            s.click(timeout=3000)
+        except Exception:
+            pass
+    time.sleep(3)
+    text = frame.locator("body").inner_text()
+    out["found"] = af.READY_TEXT in text
+    if out["found"]:
+        out["mismatch"] = af.render_mismatches(text, notes.get("review", []) + notes.get("outlook", []))
+    return out
+
+
+def check_once(browser, url: str, notes: dict | None = None) -> tuple[dict | None, str]:
+    """Home and every other tab the page has (the stations do not all have the same tabs). fix27: the AI
+    panels are checked on home first; without READY_TEXT the attempt counts as not checked."""
     ctx = browser.new_context(viewport={"width": 1440, "height": 1000})
     try:
         page = ctx.new_page()
@@ -145,9 +179,13 @@ def check_once(browser, url: str) -> tuple[dict | None, str]:
         f, why = app_frame(page)
         if f is None:
             return None, why
+        ai = ai_panel_check(f, notes or {})
+        if not ai["found"]:
+            return None, f"AI panel not found ({af.READY_TEXT})"
         counts = {"home": count_katex(f, "home")}
         tabs = f.locator("[role=tablist]").first.get_by_role("tab")     # the page's own tabs, not nested ones
         names = [t.strip() for t in tabs.all_inner_texts()]
+        checked = 1
         for i, name in enumerate(names[1:], start=1):
             try:
                 tabs.nth(i).click(timeout=10000)
@@ -156,16 +194,19 @@ def check_once(browser, url: str) -> tuple[dict | None, str]:
                 continue
             time.sleep(12)
             counts[name if name not in counts else f"{name} #{i}"] = count_katex(f, name)
-        return counts, ""
+            checked += 1
+        print(f"  tabs checked {checked}/{len(names)}; AI notes not rendered verbatim: {len(ai['mismatch'])}",
+              flush=True)
+        return {"counts": counts, "tabs_checked": checked, "tabs_total": len(names), "ai_mismatch": ai["mismatch"]}, ""
     finally:
         ctx.close()
 
 
-def check_site(browser, url: str, attempts: int) -> tuple[dict | None, str, int]:
+def check_site(browser, url: str, attempts: int, notes: dict | None = None) -> tuple[dict | None, str, int]:
     counts, why, fails = None, "", 0
     for k in range(attempts):
         try:
-            counts, why = check_once(browser, url)
+            counts, why = check_once(browser, url, notes)
         except Exception as e:                  # a flaky load is retried, not a crash
             counts, why = None, f"{type(e).__name__}: {str(e)[:120]}"
         print(f"  attempt {k + 1}: {'ok' if counts is not None else why}", flush=True)
@@ -179,13 +220,26 @@ def check_site(browser, url: str, attempts: int) -> tuple[dict | None, str, int]
 
 def report_result(counts: dict | None, why: str, fails: int, attempts: int, in_actions: bool,
                   run=subprocess.run, day: str | None = None, station: str = STATION) -> str:
-    """Warn, and in GitHub Actions open the day's issue for this station: formulas on the page, or the page
-    not loading on LOAD_FAILS_FOR_ISSUE consecutive attempts. -> 'ok' / 'katex: …' / 'load: …' / 'warned'."""
+    """Warn, and in GitHub Actions open the day's issue for this station: formulas on the page, AI text not
+    rendered verbatim, or the page / AI panel not checked on LOAD_FAILS_FOR_ISSUE consecutive attempts.
+    -> 'ok' / 'katex: …' / 'ai: …' / 'load: …' / 'warned'. A site that was not checked is never reported as 0.
+    `counts` is the check_once result ({'counts', 'tabs_checked', 'ai_mismatch'}) or a bare {view: n} (tests)."""
+    if counts is not None and "counts" in counts:
+        res, counts = counts, counts["counts"]
+        if res.get("ai_mismatch"):
+            msg = (f"[{station}] {len(res['ai_mismatch'])} AI note(s) not rendered verbatim: "
+                   + " | ".join(n[:80] for n in res["ai_mismatch"][:5]))
+            warn(msg)
+            if in_actions:
+                r = open_issue(msg, day or hkt_today(), run=run, kind="ai", station=station)
+                print("  issue:", r, flush=True)
+                return f"ai: {r}"
+            return "warned"
     run_url = (f"{os.environ.get('GITHUB_SERVER_URL', '')}/{os.environ.get('GITHUB_REPOSITORY', '')}"
                f"/actions/runs/{os.environ.get('GITHUB_RUN_ID', '')}")
     day = day or hkt_today()
     if counts is None:
-        warn(f"[{station}] live page not checked ({why}) after {attempts} attempts")
+        warn(f"[{station}] 未检查 / not checked ({why}) after {attempts} attempts")
         if fails >= LOAD_FAILS_FOR_ISSUE and in_actions:
             r = open_issue(f"[{station}] live page did not load on {fails} consecutive attempts, 60 s apart "
                            f"(last: {why})\n\nRun: {run_url}", day, run=run, kind="load", station=station)
@@ -213,14 +267,17 @@ def main() -> None:
     ap.add_argument("--attempts", type=int, default=3)
     a = ap.parse_args()
     sites = [(STATION, a.url)] if a.url and not a.site else parse_sites(a.site)
+    root = Path(__file__).resolve().parent.parent
     from playwright.sync_api import sync_playwright
     results = {}
     with sync_playwright() as p:
         b = p.chromium.launch(headless=True)
         try:
-            for name, url in sites:
-                print(f"[{name}] {url}", flush=True)
-                counts, why, fails = check_site(b, url, a.attempts)
+            for name, spec in sites:
+                url, ai_json = ai_file(spec, name)
+                notes = af.source_notes(root / ai_json if ai_json else None, root / "ai_outlook.json")
+                print(f"[{name}] {url}  (AI notes to compare: {len(notes['review']) + len(notes['outlook'])})", flush=True)
+                counts, why, fails = check_site(b, url, a.attempts, notes)
                 results[name] = report_result(counts, why, fails, a.attempts, bool(os.environ.get("GITHUB_ACTIONS")),
                                               station=name)
         finally:

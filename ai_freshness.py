@@ -9,6 +9,7 @@ Display / alerts only. `python ai_freshness.py FILE.json ...` prints a ::warning
 for the refresh workflow.
 """
 import datetime as dt
+import html
 import json
 import os
 import sqlite3
@@ -84,6 +85,68 @@ def grade_changes(db_path, tickers, generated_at) -> dict[str, tuple[str, str]]:
 
 def changed_note(change: tuple[str, str] | None) -> str:
     return f" · ⚠️ {CHANGED_TEXT}（{change[0]} → {change[1]}）" if change else ""
+
+
+# ── fix27: model text is shown as plain text, verbatim ─────────────────────────────────────────────────
+AI_DISCLAIMER = "AI 生成，事实未经核对 / AI-generated, facts not verified"
+READY_TEXT = "AI 点评生成于"          # the live check counts a station as checked only when this is on the page
+
+
+def one_line(text) -> str:
+    """Whitespace collapsed to single spaces (a blank line would end the HTML block)."""
+    return " ".join(str(text or "").split())
+
+
+def plain(text) -> str:
+    """Model text for an HTML block: one line, HTML-escaped. Inside a raw HTML block Streamlit's markdown
+    plugins (math, emoji shortcodes, :red[...] directives, *, _, ~~, [](...), leading # or -) do not run, so the
+    text renders as written."""
+    return html.escape(one_line(text), quote=False)
+
+
+def review_line_html(emoji: str, ticker, adj, note, changed: str = "") -> str:
+    """One AI Review line as a raw HTML block (fix27 B2)."""
+    try:
+        a = int(adj or 0)
+    except (TypeError, ValueError):
+        a = 0
+    color = "#C8102E" if a < 0 else "#1A7F37" if a > 0 else "#5F6B7A"
+    return (f"<div class='ai-line'>{emoji} <b>{plain(ticker)}</b>&nbsp;&nbsp;"
+            f"<span style='color:{color};font-weight:700'>{a:+d}</span>&nbsp;&nbsp;"
+            f"<span style='color:#5F6B7A;font-size:13px'>{plain(note)}{plain(changed)}</span></div>")
+
+
+def outlook_line_html(name, multiplier, note) -> str:
+    """One AI Commodity Outlook line as a raw HTML block (fix27 B2)."""
+    try:
+        m = float(multiplier)
+    except (TypeError, ValueError):
+        m = 1.0
+    color = "#1A7F37" if m > 1.02 else "#C8102E" if m < 0.98 else "#5F6B7A"
+    return (f"<div class='ai-line'><b>{plain(name)}</b> <span style='color:{color};font-weight:700'>{m:.2f}</span> "
+            f"<span style='color:#5F6B7A;font-size:13px'>{plain(note)}</span></div>")
+
+
+def render_mismatches(panel_text: str, notes: list[str]) -> list[str]:
+    """fix27 B1: each source note must appear verbatim (whitespace collapsed) in the rendered panel text."""
+    shown = one_line(panel_text)
+    return [one_line(n) for n in notes if one_line(n) and one_line(n) not in shown]
+
+
+def source_notes(review_path=None, outlook_path=None) -> dict[str, list[str]]:
+    """{'review': [notes], 'outlook': [notes]} from the station's AI JSON files ([] when missing)."""
+    out = {"review": [], "outlook": []}
+    for key, path, pick in (("review", review_path, lambda d: [i.get("ai_note") for i in d.get("items", [])]),
+                            ("outlook", outlook_path, lambda d: [o.get("note") for o in d.get("outlook", {}).values()])):
+        if not path:
+            continue
+        try:
+            with open(path, encoding="utf-8") as f:
+                d = json.load(f)
+            out[key] = [n for n in pick(d) if n] if isinstance(d, dict) else []
+        except (OSError, ValueError):
+            pass
+    return out
 
 
 def main(paths: list[str]) -> int:
