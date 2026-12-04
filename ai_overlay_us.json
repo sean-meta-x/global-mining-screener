@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:52Z",
+ "generated_at": "2026-12-04T21:49Z",
  "model": "qwen3.7-plus",
  "market": "us",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "JAGU",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "微型铀矿勘探股，无新闻，高稀释与炒作风险极大"
+   "ai_note": "微型铀矿勘探股暴跌41%无新闻，高度疑似稀释或钻探失败"
   },
   {
    "ticker": "IONR",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "Rhyolite Ridge项目许可与融资反复延迟，量化模型未反映执行风险"
-  },
-  {
-   "ticker": "CMCL",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "津巴布韦Blanket矿面临主权风险与资金汇回限制"
+   "ai_note": "Rhyolite Ridge项目融资反复受阻，锂价低迷加剧资金压力"
   },
   {
    "ticker": "FSM",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型银矿商运营稳定，估值合理，无明显隐藏风险"
+   "ai_note": "中型银矿生产商运营稳健，跌幅与贵金属板块同步"
+  },
+  {
+   "ticker": "CMCL",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "黄金生产商分红稳定，津巴布韦运营无明显恶化"
   },
   {
    "ticker": "FNUC",
    "ai_view": "red_flag",
    "ai_adjust": -7,
-   "ai_note": "微型铀矿壳公司特征明显，疑似炒作标的，流动性极差"
+   "ai_note": "微型铀矿勘探股市值仅两千万，暴跌无新闻，警惕稀释风险"
+  },
+  {
+   "ticker": "CEXYF",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "市值不足千万的铜矿勘探股跌逾32%，无消息支撑，高度可疑"
   },
   {
    "ticker": "ELVR",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "澳洲锂矿商，锂价低迷叠加产能过剩，盈利前景承压"
+   "ai_note": "锂矿生产商知名度低，市值与跌幅需关注潜在流动性风险"
+  },
+  {
+   "ticker": "GRML",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "格陵兰PGM勘探股逆势上涨但无新闻， Greenland permit风险被低估"
   },
   {
    "ticker": "BVN",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "秘鲁最大矿企但社区冲突频发，一月跌幅15%暗示运营隐患"
+   "ai_note": "秘鲁大型矿企社区冲突与政策风险持续，跌幅反映基本面压力"
   },
   {
    "ticker": "REA",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "稀土勘探股一月暴跌近40%，无新闻支撑，疑似资金出逃"
+   "ai_adjust": -8,
+   "ai_note": "稀土勘探股一月暴跌近48%，无新闻披露，极可能融资稀释"
   },
   {
    "ticker": "LAC",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "Thacker Pass项目面临诉讼与融资不确定性，通用汽车撤资后前景存疑"
+   "ai_note": "Thacker Pass项目资金缺口大，合作伙伴退出后融资前景不明"
   },
   {
    "ticker": "ALOY",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "稀土开发商跌幅22%，项目推进与资金链风险需警惕"
+   "ai_adjust": -4,
+   "ai_note": "稀土开发商跌幅显著，项目推进与资金状况需密切跟踪"
   },
   {
    "ticker": "AABB",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "前身亚洲宽带转型金矿，微型市值治理存疑，典型炒作股"
-  },
-  {
-   "ticker": "OGC",
-   "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "多司法管辖区金矿商，一月涨13.6%有基本面支撑，但菲律宾风险仍在"
-  },
-  {
-   "ticker": "SQM",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "智利锂矿国有化政策阴影笼罩，治理与分红风险长期压制估值"
+   "ai_adjust": -7,
+   "ai_note": "微型金矿生产商历史有推广嫌疑，治理结构薄弱需警惕"
   },
   {
    "ticker": "NMG",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "加拿大石墨开发商，中国石墨出口管制是潜在催化剂，但融资风险犹存"
+   "ai_note": "石墨开发商跌幅温和，魁北克项目许可进展尚可"
   },
   {
-   "ticker": "SLI",
+   "ticker": "OGC",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "大型黄金生产商运营稳定，逆势上涨反映基本面改善"
+  },
+  {
+   "ticker": "SQM",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "DLE技术路线合作伙伴变更，阿肯色项目进度落后于预期"
-  },
-  {
-   "ticker": "IMPUY",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "南非PGM矿企受电动车替代催化converter需求长期下行压制"
+   "ai_note": "智利锂矿巨头面临国有化政策风险与阿塔卡马环保诉讼"
   },
   {
    "ticker": "NB",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "Elk Creek项目多年融资未果，执行力存疑，稀释风险高"
+   "ai_note": "内布拉斯加稀土项目长期融资困难，开发进度屡低于预期"
   },
   {
-   "ticker": "GRML",
-   "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "微型PGM勘探股暴涨22%无新闻支撑，格陵兰政治风险叠加炒作嫌疑"
-  },
-  {
-   "ticker": "ITRG",
+   "ticker": "SLI",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "一月跌超20%，美国金矿商但运营指标可能恶化，需关注成本压力"
+   "ai_note": "锂 Direct提取技术开发商资金消耗快，合作伙伴进展缓慢"
   },
   {
    "ticker": "CLRSF",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "微型铜矿勘探股暴跌44%，市值仅1500万，流动性枯竭与稀释风险极高"
+   "ai_note": "微型铜矿勘探股暴跌44%无新闻，极可能存在融资或钻探问题"
+  },
+  {
+   "ticker": "ITRG",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "PGM生产商跌幅较大，需关注 Idaho 项目资本支出压力"
   }
  ]
 }
