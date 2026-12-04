@@ -36,7 +36,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: >
-          python scripts/live_katex_check.py --attempts 2
+          timeout -s KILL 11090 python scripts/live_katex_check.py --attempts 2
           --site 'CA=https://ca-mining-screener.streamlit.app/|ai_overlay_ca.json'
           --site 'US=https://us-mining-screener.streamlit.app/|ai_overlay_us.json'
           --site 'UK=https://uk-mining-screener.streamlit.app/|ai_overlay_uk.json'

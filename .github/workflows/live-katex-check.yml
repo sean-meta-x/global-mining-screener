@@ -51,8 +51,10 @@ jobs:
         timeout-minutes: ${{ fromJSON(inputs.check_minutes || '185') }}   # fix30 D; fix34g drill input
         env:
           GH_TOKEN: ${{ github.token }}
+          CHECK_MINUTES: ${{ inputs.check_minutes || '185' }}
+        # fix34h: a step timeout does not kill the child (AU drill run 47305549382) — kill it 10 s inside the limit
         run: >
-          python scripts/live_katex_check.py --attempts 3
+          timeout -s KILL "$(( CHECK_MINUTES * 60 - 10 ))" python scripts/live_katex_check.py --attempts 3
           --site 'CA=https://ca-mining-screener.streamlit.app/|ai_overlay_ca.json'
           --site 'US=https://us-mining-screener.streamlit.app/|ai_overlay_us.json'
           --site 'UK=https://uk-mining-screener.streamlit.app/|ai_overlay_uk.json'
