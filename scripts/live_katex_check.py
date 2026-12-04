@@ -146,9 +146,9 @@ WAKE_BUTTON = "Yes, get this app back up!"   # the public button any visitor see
 WAKE_WAIT_S = 300
 
 
-def page_state(text: str) -> str:
+def page_state(text: str, ready: str = READY) -> str:
     """'ready' / 'over' (over capacity) / 'sleeping' / '' (still loading)."""
-    if READY in text:
+    if ready in text:
         return "ready"
     if "over its resource limits" in text:
         return "over"
@@ -157,15 +157,15 @@ def page_state(text: str) -> str:
     return ""
 
 
-def app_frame(page):
-    """The Streamlit app runs in an iframe on Community Cloud; wait until one frame shows READY. An idle app
+def app_frame(page, ready: str = READY):
+    """The Streamlit app runs in an iframe on Community Cloud; wait until one frame shows `ready`. An idle app
     sleeps: press the public wake button once and wait up to WAKE_WAIT_S for it to come back."""
     woke, deadline = False, time.time() + 120
     while time.time() < deadline:
         time.sleep(3)
         for f in page.frames:
             try:
-                state = page_state(f.locator("body").inner_text(timeout=3000))
+                state = page_state(f.locator("body").inner_text(timeout=3000), ready)
             except Exception:
                 continue
             if state == "ready":
@@ -382,9 +382,14 @@ def main() -> None:
     ap.add_argument("--site", action="append", help="NAME=URL, repeatable; default: this repo's station")
     ap.add_argument("--url", help="(old form) one URL for this repo's station")
     ap.add_argument("--attempts", type=int, default=3)
+    ap.add_argument("--page", action="append", help="fix32 D: NAME=URL|marker — another fund site page (load, "
+                    "no app error, no formula); repeatable; no station checks")
     ap.add_argument("--finalize", action="store_true",
                     help="fix30 D: after the check step (if: always()), mark every site not yet checked 未检查（超时）")
     a = ap.parse_args()
+    if a.page:
+        check_pages(parse_pages(a.page), a.attempts, bool(os.environ.get("GITHUB_ACTIONS")))
+        return
     sites = [(STATION, a.url)] if a.url and not a.site else parse_sites(a.site)
     root = Path(__file__).resolve().parent.parent
     if a.finalize:
@@ -412,6 +417,62 @@ def main() -> None:
         finally:
             b.close()
     print("summary: " + ", ".join(f"{k} {v}" for k, v in results.items()), flush=True)
+
+
+def parse_pages(specs: list[str] | None) -> list[tuple[str, str, str]]:
+    """fix32 D: ['HQ=https://…|marker', …] -> [(name, url, marker)]; the marker is text the page shows once loaded."""
+    out = []
+    for s in specs or []:
+        name, _, rest = s.partition("=")
+        url, _, marker = rest.partition("|")
+        if not name or not url or not marker:
+            raise SystemExit(f"--page wants NAME=URL|marker, got {s!r}")
+        out.append((name.strip(), url.strip(), marker.strip()))
+    return out
+
+
+def check_page(browser, url: str, marker: str) -> tuple[dict | None, str]:
+    """fix32 D: a page of another fund site — it loads (waking it if asleep), shows no app error, renders no
+    formula. -> ({'counts': {'page': n}, 'app_errors': [...], ...}, '') or (None, why)."""
+    ctx = browser.new_context(viewport={"width": 1440, "height": 1000})
+    try:
+        page = ctx.new_page()
+        page.goto(url, timeout=90000, wait_until="domcontentloaded")
+        f, why = app_frame(page, marker)
+        if f is None:
+            return None, why
+        time.sleep(5)
+        return {"counts": {"page": count_katex(f, "page")}, "tabs_checked": 1, "tabs_total": 1, "ai_mismatch": [],
+                "app_errors": ["page"] if app_error(f) else []}, ""
+    finally:
+        ctx.close()
+
+
+def check_pages(pages: list[tuple[str, str, str]], attempts: int, in_actions: bool) -> dict:
+    from playwright.sync_api import sync_playwright
+    results = {}
+    with sync_playwright() as p:
+        b = p.chromium.launch(headless=True)
+        try:
+            for name, url, marker in pages:
+                print(f"[{name}] {url}  (ready when it shows {marker!r})", flush=True)
+                res, why, fails = None, "", 0
+                for k in range(attempts):
+                    try:
+                        res, why = check_page(b, url, marker)
+                    except Exception as e:
+                        res, why = None, f"{type(e).__name__}: {str(e)[:120]}"
+                    print(f"  attempt {k + 1}: {'ok' if res is not None else why}", flush=True)
+                    if res is not None:
+                        break
+                    fails += 1
+                    if k + 1 < attempts:
+                        time.sleep(60)
+                results[name] = report_result(res, why, fails, attempts, in_actions, station=name)
+        finally:
+            b.close()
+    print("pages: " + ", ".join(f"{k} {v}" for k, v in results.items()), flush=True)
+    return results
 
 
 def finalize(names: list[str], progress: Path, in_actions: bool, run=subprocess.run, day: str | None = None) -> int:

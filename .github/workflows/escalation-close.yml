@@ -1,0 +1,21 @@
+name: Escalation close guard
+
+# fix32 D: an issue labelled 连续两天 / escalated is closed only with a reason or a commit; otherwise reopened.
+on:
+  issues:
+    types: [closed]
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  guard:
+    if: contains(github.event.issue.labels.*.name, '连续两天 / escalated')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Closed with a reason or a commit?
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/escalation_close_guard.py "${{ github.event.issue.number }}"

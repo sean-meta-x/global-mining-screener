@@ -118,6 +118,31 @@ def test_ai_file_per_site():
     assert k.ai_file("https://x/", "ZZ") == ("https://x/", None)
 
 
+# ── fix32 D: other fund sites ────────────────────────────────────────────────────────────────────────
+def test_pages_parsed_and_ready_marker():
+    assert k.parse_pages(["HQ=https://hq/|净值 · US$", "Brief=https://hq/brief|今日结论"]) == [
+        ("HQ", "https://hq/", "净值 · US$"), ("Brief", "https://hq/brief", "今日结论")]
+    import pytest
+    with pytest.raises(SystemExit):
+        k.parse_pages(["HQ=https://hq/"])                                  # a marker is required
+    assert k.page_state("… 净值 · US$ 116,862", "净值 · US$") == "ready" and k.page_state("loading", "净值 · US$") == ""
+
+
+def test_an_app_error_on_another_site_is_reported():
+    gh = _Gh()
+    res = {"counts": {"page": 0}, "tabs_checked": 1, "tabs_total": 1, "ai_mismatch": [], "app_errors": ["page"]}
+    assert k.report_result(res, "", 0, 2, True, run=gh, day="2026-12-05", station="HQ-radar") == "apperror"
+    assert any("[HQ-radar] the app shows an error" in " ".join(map(str, c)) for c in gh.calls)
+
+
+def test_a_closed_escalation_re_escalates_if_the_problem_persists():
+    """fix32 D: yesterday's escalated issue was closed; the same problem today opens a new issue, escalated again."""
+    yday = k.issue_title("2026-12-04", "katex", "CA")
+    gh = _Gh([yday])                                     # found by `gh issue list --state all` although closed
+    assert k.open_issue("body", "2026-12-05", run=gh, station="CA") == "opened, escalated"
+    assert any(c[:4] == ["gh", "issue", "list", "--state"] and c[4] == "all" for c in gh.calls)
+
+
 # ── fix30 C/D ────────────────────────────────────────────────────────────────────────────────────────
 def test_version_must_match_origin_main():
     assert k.version_problem("abc1234", "abc1234") == ""
