@@ -100,14 +100,19 @@ def reload_in_order(mods: list, log=None) -> list:
 
 def own_loaded(root: str | os.PathLike, skip: set[str] = frozenset()) -> list:
     """Loaded modules whose file is under `root` (the station's own code), except `skip` and __main__."""
-    base = str(Path(root).resolve())
+    base = Path(root).resolve()
     out = []
     for name, m in list(sys.modules.items()):
         f = getattr(m, "__file__", None)
         if not f or name in skip or name == "__main__" or "site-packages" in f:
             continue
         try:
-            if str(Path(f).resolve()).startswith(base) and Path(f).exists():
+            p = Path(f).resolve()
+            # fix34f: never the test suite — reloading tests/conftest.py re-ran it inside a pytest session and
+            # emptied the CI skip guard's list (fix34 B1 drill, run 47301152571)
+            if not p.is_relative_to(base) or p.name == "conftest.py" or p.relative_to(base).parts[0] == "tests":
+                continue
+            if p.exists():
                 out.append(m)
         except OSError:
             continue
