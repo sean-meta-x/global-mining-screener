@@ -54,7 +54,7 @@ class _Frame:
     def __init__(self, text):
         self.text = text
 
-    def locator(self, sel):
+    def locator(self, sel, **kw):
         frame = self
 
         class L:
@@ -71,9 +71,32 @@ class _Frame:
 
 def test_ai_panel_check_needs_the_ready_text(monkeypatch):
     monkeypatch.setattr(k.time, "sleep", lambda s: None)
-    assert k.ai_panel_check(_Frame("no AI here"), {"review": ["x"]}) == {"found": False, "mismatch": []}
+    assert k.ai_panel_check(_Frame("no AI here"), {"review": ["x"]}) == {"found": False, "mismatch": [], "panels": 0}
     got = k.ai_panel_check(_Frame("AI 点评生成于 2026-12-03 … ABC note one"), {"review": ["note one", "note two"]})
-    assert got == {"found": True, "mismatch": ["note two"]}
+    assert got == {"found": True, "mismatch": ["note two"], "panels": 0}
+
+
+def test_ai_summary_pattern_only_matches_the_ai_panels():
+    assert k.AI_SUMMARY.search("🤖 AI Review — top 20 candidates checked")
+    assert k.AI_SUMMARY.search("  🤖 AI Commodity Outlook — 2026-12-03")
+    for other in ("Chain of AI notes", "Fair value", "Explain AI", "📊 AI-free table"):
+        assert not k.AI_SUMMARY.search(other), other
+
+
+def test_ai_mismatch_and_formulas_are_both_reported():
+    gh = _Gh()
+    res = {"counts": {"home": 2}, "tabs_checked": 1, "tabs_total": 1, "ai_mismatch": ["note two"]}
+    assert k.report_result(res, "", 0, 3, True, run=gh, day="2026-12-05", station="CA") == "katex: opened"
+    titles = " ".join(" ".join(map(str, c)) for c in gh.calls)
+    assert "AI text not rendered verbatim" in titles and "text rendered as a formula" in titles
+
+
+def test_check_site_looks_once_more_on_a_mismatch(monkeypatch):
+    monkeypatch.setattr(k.time, "sleep", lambda s: None)
+    seq = iter([{"counts": {"home": 0}, "ai_mismatch": ["x"]}, {"counts": {"home": 0}, "ai_mismatch": []}])
+    monkeypatch.setattr(k, "check_once", lambda b, u, n=None: (next(seq), ""))
+    counts, why, fails = k.check_site(None, "u", 3, {})
+    assert counts["ai_mismatch"] == [] and fails == 0
 
 
 def test_unchecked_site_is_not_a_zero_and_a_mismatch_is_an_issue(capsys):

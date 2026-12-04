@@ -20,6 +20,7 @@ import json
 import os
 import subprocess
 import sys
+import re
 import time
 from pathlib import Path
 
@@ -155,10 +156,13 @@ def app_frame(page):
 def ai_panel_check(frame, notes: dict) -> dict:
     """fix27 B1/B3: open the AI panels on the home view; the site counts as checked only if READY_TEXT is on
     the page; every source note must be rendered verbatim."""
-    out = {"found": False, "mismatch": []}
-    for s in frame.locator("details > summary").filter(has_text="AI ").all()[:4]:
+    out = {"found": False, "mismatch": [], "panels": 0}
+    panels = frame.locator("details").filter(has=frame.locator("summary", has_text=AI_SUMMARY)).all()
+    out["panels"] = len(panels)
+    for d in panels:
         try:
-            s.click(timeout=3000)
+            if d.get_attribute("open") is None:                  # never close a panel that is already open
+                d.locator("summary").first.click(timeout=3000)
         except Exception:
             pass
     time.sleep(3)
@@ -167,6 +171,9 @@ def ai_panel_check(frame, notes: dict) -> dict:
     if out["found"]:
         out["mismatch"] = af.render_mismatches(text, notes.get("review", []) + notes.get("outlook", []))
     return out
+
+
+AI_SUMMARY = re.compile(r"^\s*🤖 AI ")
 
 
 def check_once(browser, url: str, notes: dict | None = None) -> tuple[dict | None, str]:
@@ -181,7 +188,7 @@ def check_once(browser, url: str, notes: dict | None = None) -> tuple[dict | Non
             return None, why
         ai = ai_panel_check(f, notes or {})
         if not ai["found"]:
-            return None, f"AI panel not found ({af.READY_TEXT})"
+            return None, ("no AI panel on page" if not ai["panels"] else f"AI panel opened but no '{af.READY_TEXT}'")
         counts = {"home": count_katex(f, "home")}
         tabs = f.locator("[role=tablist]").first.get_by_role("tab")     # the page's own tabs, not nested ones
         names = [t.strip() for t in tabs.all_inner_texts()]
@@ -203,13 +210,17 @@ def check_once(browser, url: str, notes: dict | None = None) -> tuple[dict | Non
 
 
 def check_site(browser, url: str, attempts: int, notes: dict | None = None) -> tuple[dict | None, str, int]:
-    counts, why, fails = None, "", 0
+    counts, why, fails, retried = None, "", 0, False
     for k in range(attempts):
         try:
             counts, why = check_once(browser, url, notes)
         except Exception as e:                  # a flaky load is retried, not a crash
             counts, why = None, f"{type(e).__name__}: {str(e)[:120]}"
         print(f"  attempt {k + 1}: {'ok' if counts is not None else why}", flush=True)
+        if counts is not None and counts.get("ai_mismatch") and k + 1 < attempts and not retried:
+            retried = True                      # the deploy may still be on yesterday's JSON: look once more
+            time.sleep(120)
+            continue
         if counts is not None:
             break
         fails += 1
@@ -224,6 +235,7 @@ def report_result(counts: dict | None, why: str, fails: int, attempts: int, in_a
     rendered verbatim, or the page / AI panel not checked on LOAD_FAILS_FOR_ISSUE consecutive attempts.
     -> 'ok' / 'katex: …' / 'ai: …' / 'load: …' / 'warned'. A site that was not checked is never reported as 0.
     `counts` is the check_once result ({'counts', 'tabs_checked', 'ai_mismatch'}) or a bare {view: n} (tests)."""
+    ai_out = ""
     if counts is not None and "counts" in counts:
         res, counts = counts, counts["counts"]
         if res.get("ai_mismatch"):
@@ -233,8 +245,9 @@ def report_result(counts: dict | None, why: str, fails: int, attempts: int, in_a
             if in_actions:
                 r = open_issue(msg, day or hkt_today(), run=run, kind="ai", station=station)
                 print("  issue:", r, flush=True)
-                return f"ai: {r}"
-            return "warned"
+                ai_out = f"ai: {r}"
+            else:
+                ai_out = "warned"
     run_url = (f"{os.environ.get('GITHUB_SERVER_URL', '')}/{os.environ.get('GITHUB_REPOSITORY', '')}"
                f"/actions/runs/{os.environ.get('GITHUB_RUN_ID', '')}")
     day = day or hkt_today()
@@ -249,12 +262,14 @@ def report_result(counts: dict | None, why: str, fails: int, attempts: int, in_a
     bad = {k: n for k, n in counts.items() if n}
     if not bad:
         print(f"  OK [{station}]: .katex = 0 on home and {len(counts) - 1} tabs", flush=True)
-        return "ok"
+        return ai_out or "ok"
     msg = (f"[{station}] text rendered as a formula (two $ in one markdown string): "
            + ", ".join(f"{k} {n}" for k, n in bad.items()))
     warn(msg)
     if not in_actions:
         return "warned"
+    if ai_out:
+        print(f"  also: {ai_out}", flush=True)
     r = open_issue(f"{msg}\n\nRun: {run_url}\n\nSee README, \"$\" read as a formula.", day, run=run, station=station)
     print("  issue:", r, flush=True)
     return f"katex: {r}"
