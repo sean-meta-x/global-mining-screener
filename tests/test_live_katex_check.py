@@ -79,6 +79,7 @@ def test_ai_panel_check_needs_the_ready_text(monkeypatch):
 def test_ai_summary_pattern_only_matches_the_ai_panels():
     assert k.AI_SUMMARY.search("🤖 AI Review — top 20 candidates checked")
     assert k.AI_SUMMARY.search("  🤖 AI Commodity Outlook — 2026-12-03")
+    assert k.AI_SUMMARY.search("keyboard_arrow_right\n\n🤖 AI Review — top 20 candidates checked")   # live text
     for other in ("Chain of AI notes", "Fair value", "Explain AI", "📊 AI-free table"):
         assert not k.AI_SUMMARY.search(other), other
 
