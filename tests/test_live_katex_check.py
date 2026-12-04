@@ -11,14 +11,25 @@ import live_katex_check as k  # noqa: E402
 
 
 class _Gh:
-    def __init__(self, titles=()):
+    """A fake gh: `issue list` returns `titles` (+ `filler` unrelated issues), `issue create` prints `create_out`;
+    a call whose argv contains every word of one entry of `fail` raises CalledProcessError (fix34e 4)."""
+
+    def __init__(self, titles=(), create_out="https://github.com/o/r/issues/123\n", fail=(), filler=0):
         self.titles, self.calls = list(titles), []
+        self.create_out, self.fail, self.filler = create_out, [tuple(f) for f in fail], filler
 
     def __call__(self, cmd, **kw):
         self.calls.append(cmd)
-        out = (json.dumps([{"title": t} for t in self.titles]) if cmd[:3] == ["gh", "issue", "list"]
-               else "https://github.com/o/r/issues/123\n" if cmd[:3] == ["gh", "issue", "create"] else "")
+        if any(all(w in cmd for w in f) for f in self.fail):
+            raise subprocess.CalledProcessError(1, cmd, "", "failed (fake)")
+        if cmd[:3] == ["gh", "issue", "list"]:
+            items = [{"title": t} for t in self.titles] + [{"title": f"other {i}"} for i in range(self.filler)]
+            return subprocess.CompletedProcess(cmd, 0, json.dumps(items), "")
+        out = self.create_out if cmd[:3] == ["gh", "issue", "create"] else ""
         return subprocess.CompletedProcess(cmd, 0, out, "")
+
+    def creates(self):
+        return [c for c in self.calls if c[:3] == ["gh", "issue", "create"]]
 
 
 def test_sites():
@@ -127,13 +138,20 @@ def test_pages_parsed_and_ready_marker():
     with pytest.raises(SystemExit):
         k.parse_pages(["HQ=https://hq/"])                                  # a marker is required
     assert k.page_state("… 净值 · US$ 116,862", "净值 · US$") == "ready" and k.page_state("loading", "净值 · US$") == ""
+    assert k.page_state("any page text at all", "") == ""                 # fix34b: an empty marker is never ready
+    with pytest.raises(SystemExit):
+        k.parse_pages(["HQ=https://hq/|"])                                 # fix34b: nor accepted on the command line
 
 
 def test_an_app_error_on_another_site_is_reported():
     gh = _Gh()
     res = {"counts": {"page": 0}, "tabs_checked": 1, "tabs_total": 1, "ai_mismatch": [], "app_errors": ["page"]}
-    assert k.report_result(res, "", 0, 2, True, run=gh, day="2026-12-05", station="HQ-radar") == "apperror"
-    assert any("[HQ-radar] the app shows an error" in " ".join(map(str, c)) for c in gh.calls)
+    result = k.report_result(res, "", 0, 2, True, run=gh, day="2026-12-05", station="HQ-radar")
+    assert result == "apperror"
+    created = gh.creates()                                    # fix34b: an issue was really created (not just listed)
+    assert len(created) == 1 and created[0][created[0].index("--title") + 1] == \
+        "Live check [HQ-radar]: the app shows an error / traceback (2026-12-05)"
+    assert k.exit_code({"HQ-radar": result}) == 1 and k.exit_code({"HQ": "ok"}) == 0          # the run is red
 
 
 def test_a_closed_escalation_re_escalates_if_the_problem_persists():
@@ -142,21 +160,34 @@ def test_a_closed_escalation_re_escalates_if_the_problem_persists():
     gh = _Gh([yday])                                     # found by `gh issue list --state all` although closed
     assert k.open_issue("body", "2026-12-05", run=gh, station="CA") == "opened, escalated"
     assert any(c[:4] == ["gh", "issue", "list", "--state"] and c[4] == "all" for c in gh.calls)
+    (create,) = gh.creates()                                  # fix34b: the label is on the create itself
+    assert create[-2:] == ["--label", k.ESCALATED]
+
+
+def test_no_escalation_when_the_kind_changed_or_a_day_was_skipped():
+    """fix34b counter-tests: yesterday's issue of another kind, or one two days back, is not a repeat."""
+    for prior in (k.issue_title("2026-12-04", "load", "CA"), k.issue_title("2026-12-03", "katex", "CA")):
+        gh = _Gh([prior])
+        assert k.open_issue("body", "2026-12-05", run=gh, station="CA") == "opened"
+        (create,) = gh.creates()
+        assert "--label" not in create
 
 
 # ── fix30 C/D ────────────────────────────────────────────────────────────────────────────────────────
 def test_version_must_match_origin_main():
-    assert k.version_problem("abc1234", "abc1234") == ""
-    assert "page runs 0000000, origin/main is abc1234" in k.version_problem("0000000", "abc1234")
-    assert k.version_problem("", "abc1234").startswith("no '版本' on the page")
-    assert k.version_problem("未知", "abc1234").startswith("page runs 未知")
-    assert k.version_problem("abc1234", "") == ""
-    assert k.version_problem("abc1234", "abc1234", "abc1234") == ""                       # fix33 B
+    assert k.version_problem("abc1234", "abc1234", "abc1234") == ""
+    assert "page runs 0000000, origin/main is abc1234" in k.version_problem("0000000", "abc1234", "abc1234")
+    assert k.version_problem("", "abc1234", "abc1234").startswith("no '版本' on the page")
+    assert k.version_problem("未知", "abc1234", "abc1234").startswith("page runs 未知")
+    assert k.version_problem("abc1234", "", "abc1234") == "版本未核: origin/main not read"   # fix34c A: never a pass
     assert "process loaded 0000000" in k.version_problem("abc1234", "abc1234", "0000000")
     assert "process loaded (none shown)" in k.version_problem("abc1234", "abc1234", "")
+    assert "process loaded 未知" in k.version_problem("abc1234", "abc1234", "未知")           # fix34c C
+    with pytest.raises(TypeError):
+        k.version_problem("abc1234", "abc1234")                       # fix34c C: the loaded version is required
     gh = _Gh()
     res = {"counts": {"home": 0}, "tabs_checked": 1, "tabs_total": 1, "ai_mismatch": [], "app_errors": [],
-           "version": "0000000"}
+           "version": "0000000", "loaded": "0000000"}
     assert k.report_result(res, "", 0, 3, True, run=gh, day="2026-12-05", station="CA",
                            expected_version="abc1234") == "version"
     assert any("version: page runs 0000000" in " ".join(map(str, c)) for c in gh.calls)
@@ -201,17 +232,15 @@ def test_a_repeat_on_the_next_day_is_escalated():
     yday = k.issue_title("2026-12-04", "katex", "CA")
     gh = _Gh([yday])
     assert k.open_issue("body", "2026-12-05", run=gh, station="CA") == "opened, escalated"
-    create = next(c for c in gh.calls if c[:3] == ["gh", "issue", "create"])
-    assert "--label" not in create and "escalated (fix29 D3)" in create[create.index("--body") + 1]
-    edit = next(c for c in gh.calls if c[:3] == ["gh", "issue", "edit"])
-    assert edit[-2:] == ["--add-label", k.ESCALATED]
-    assert edit[3] == "https://github.com/o/r/issues/123"          # fix33 F drill: the URL, not the title
+    (create,) = gh.creates()
+    assert create[-2:] == ["--label", k.ESCALATED] and "escalated (fix29 D3)" in create[create.index("--body") + 1]
+    assert not any(c[:3] == ["gh", "issue", "edit"] for c in gh.calls)     # fix34e: one step, no edit by title
 
-    def no_label(cmd, **kw):                                                 # label missing: the issue stays
-        if cmd[:3] == ["gh", "issue", "edit"]:
-            raise subprocess.CalledProcessError(1, cmd)
-        return _Gh([yday])(cmd, **kw)
-    assert k.open_issue("body", "2026-12-05", run=no_label, station="CA").startswith("opened, escalation label failed")
+    gh = _Gh([yday], fail=[("--label",)])                    # fix34e 1/4: the labelled create fails
+    out = k.open_issue("body", "2026-12-05", run=gh, station="CA")
+    assert out == "opened, 升级判断未核: label step failed (CalledProcessError)"
+    assert [("--label" in c) for c in gh.creates()] == [True, False]        # the issue is still opened, unlabelled
+    assert k.exit_code({"CA": "katex: " + out}) == 1                         # and the run is red
     gh = _Gh([k.issue_title("2026-12-03", "katex", "CA")])                  # two days back: not a repeat
     assert k.open_issue("body", "2026-12-05", run=gh, station="CA") == "opened"
 
@@ -228,7 +257,37 @@ def test_an_app_error_on_any_view_is_reported():
 
 def test_issue_lookup_does_not_use_the_search_index():
     """fix33 F drill: a just-created issue was not found by `gh issue list --search` (index lag), so the escalation
-    was missed; the lookup lists the newest issues and matches titles locally."""
+    was missed; the lookup lists the newest issues and matches titles locally. fix34d: explicit --state all and
+    --limit 200; no form of --search anywhere in any argv (substring match)."""
     gh = _Gh([k.issue_title("2026-12-04", "load", "DRILL")])
     assert k.open_issue("b", "2026-12-05", run=gh, kind="load", station="DRILL") == "opened, escalated"
-    assert not any("--search" in c for c in gh.calls)
+    (lookup,) = [c for c in gh.calls if c[:3] == ["gh", "issue", "list"]]
+    assert lookup[lookup.index("--state") + 1] == "all" and lookup[lookup.index("--limit") + 1] == "200"
+    assert not any("search" in " ".join(map(str, c)) for c in gh.calls)
+
+
+def test_a_full_lookup_without_a_match_is_unverified_and_red():
+    """fix34d 2/3: exactly ISSUE_LIMIT issues listed and none matches -> yesterday's may be beyond the list."""
+    gh = _Gh(filler=k.ISSUE_LIMIT)
+    out = k.open_issue("b", "2026-12-05", run=gh, station="CA")
+    assert out.startswith("opened, 升级判断未核: 200 issues listed, none matched")
+    assert k.exit_code({"CA": "katex: " + out}) == 1
+    assert k.open_issue("b", "2026-12-05", run=_Gh(filler=k.ISSUE_LIMIT - 1), station="CA") == "opened"
+
+
+def test_create_without_an_issue_url_is_unverified_and_red():
+    """fix34e 3/4: gh printed nothing, or not a GitHub issue URL."""
+    for out_text in ("", "Creating issue in o/r\n", "https://github.com/o/r/pull/5\n"):
+        out = k.open_issue("b", "2026-12-05", run=_Gh(create_out=out_text), station="CA")
+        assert "升级判断未核: gh issue create gave no issue URL" in out, out_text
+        assert k.exit_code({"CA": out}) == 1
+    assert k.ISSUE_URL.match("https://github.com/sean-meta-x/australia-mining-screener/issues/102")
+
+
+def test_the_label_is_made_at_job_start_and_drills_are_marked():
+    """fix34e 2: gh label create --force before any issue; fix34c B: a drill run names stations DRILL-<name>."""
+    gh = _Gh()
+    assert k.ensure_label(run=gh) == "ok" and gh.calls[0][:4] == ["gh", "label", "create", k.ESCALATED]
+    assert "--force" in gh.calls[0]
+    assert k.ensure_label(run=_Gh(fail=[("label",)])) == "failed: CalledProcessError"
+    assert k.drill_prefix({"DRILL": "1"}) == "DRILL-" and k.drill_prefix({}) == ""
