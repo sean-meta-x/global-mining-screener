@@ -64,6 +64,27 @@ ISSUE_URL = re.compile(r"^https://github\.com/[^/\s]+/[^/\s]+/issues/\d+$")   # 
 UNSURE = "升级判断未核"                  # fix34d/e: the escalation could not be decided -> the run is red
 
 
+def _list_issues(run) -> list[dict]:
+    """The newest ISSUE_LIMIT issues (open and closed; no search index), with createdAt and url."""
+    r = run(["gh", "issue", "list", "--state", "all", "--limit", str(ISSUE_LIMIT), "--json", "title,createdAt,url"],
+            capture_output=True, text=True, check=True)
+    return json.loads(r.stdout or "[]")
+
+
+def covers_yesterday(items: list[dict], day: str) -> bool:
+    """fix34f: True when the oldest listed issue was created before the start of yesterday (HKT): then every
+    issue of yesterday is in the list, so no match really means no issue yesterday."""
+    start = dt.datetime.combine(dt.date.fromisoformat(day) - dt.timedelta(days=1), dt.time(0, 0),
+                                tzinfo=dt.timezone(dt.timedelta(hours=8)))
+    stamps = []
+    for i in items:
+        try:
+            stamps.append(dt.datetime.fromisoformat(str(i.get("createdAt", "")).replace("Z", "+00:00")))
+        except ValueError:
+            return False                               # a list we cannot date does not prove coverage
+    return bool(stamps) and min(stamps) < start
+
+
 def _create(run, title: str, body: str, label: str | None) -> str:
     """gh issue create (with --label when given) -> the new issue's URL, or '' when gh printed none."""
     made = run(["gh", "issue", "create", "--title", title, "--body", body] + (["--label", label] if label else []),
@@ -83,22 +104,25 @@ def open_issue(body: str, day: str, run=subprocess.run, kind: str = "katex", sta
     title = issue_title(day, kind, station)
     yday = issue_title((dt.date.fromisoformat(day) - dt.timedelta(days=1)).isoformat(), kind, station)
     try:
-        r = run(["gh", "issue", "list", "--state", "all", "--limit", str(ISSUE_LIMIT), "--json", "title"],
-                capture_output=True, text=True, check=True)
-        items = json.loads(r.stdout or "[]")
+        items = _list_issues(run)
         titles = {i.get("title") for i in items}
         if title in titles:
             return "exists"
         repeat = yday in titles
-        full = (not repeat) and len(items) >= ISSUE_LIMIT
+        # fix34f: a full list is fine when it reaches back before yesterday (HKT); only a full list that does not
+        # cover yesterday leaves the escalation undecided (else every repo with 200+ issues would stay red)
+        full = (not repeat) and len(items) >= ISSUE_LIMIT and not covers_yesterday(items, day)
         text = body + (f"\n\nSame issue yesterday ({yday}): escalated (fix29 D3)." if repeat else "")
         notes = []
         if repeat:
             try:
                 url = _create(run, title, text, ESCALATED)
-            except Exception as e:                     # the issue must still be opened
-                url = _create(run, title, text, None)
+            except Exception as e:                     # the issue must still be opened — once
                 notes.append(f"{UNSURE}: label step failed ({type(e).__name__})")
+                again = {i.get("title"): i for i in _list_issues(run)}
+                # fix34f: real gh rejects an unknown label before creating (drill #108/#109: one issue); should a
+                # gh ever create first and fail after, the issue exists now and must not be opened twice
+                url = again[title].get("url", "") if title in again else _create(run, title, text, None)
         else:
             url = _create(run, title, text, None)
         if not ISSUE_URL.match(url):
@@ -442,7 +466,11 @@ def main() -> None:
     a = ap.parse_args()
     in_actions = bool(os.environ.get("GITHUB_ACTIONS"))
     if in_actions and not a.finalize:
-        print("escalation label:", ensure_label(), flush=True)          # fix34e 2
+        lab = ensure_label()                                             # fix34e 2
+        print("escalation label:", lab, flush=True)
+        if lab != "ok":                                                  # fix34f 3: visible in the run summary
+            print(f"::warning title=escalation label::gh label create {ESCALATED!r} {lab} — escalations will be "
+                  f"opened without the label and reported as {UNSURE}", flush=True)
     drill = drill_prefix()
     if a.page:
         sys.exit(exit_code(check_pages([(drill + n, u, m) for n, u, m in parse_pages(a.page)], a.attempts, in_actions)))

@@ -14,16 +14,22 @@ class _Gh:
     """A fake gh: `issue list` returns `titles` (+ `filler` unrelated issues), `issue create` prints `create_out`;
     a call whose argv contains every word of one entry of `fail` raises CalledProcessError (fix34e 4)."""
 
-    def __init__(self, titles=(), create_out="https://github.com/o/r/issues/123\n", fail=(), filler=0):
+    def __init__(self, titles=(), create_out="https://github.com/o/r/issues/123\n", fail=(), filler=0,
+                 filler_created="", create_then_fail=False):
         self.titles, self.calls = list(titles), []
         self.create_out, self.fail, self.filler = create_out, [tuple(f) for f in fail], filler
+        self.filler_created, self.create_then_fail = filler_created, create_then_fail   # fix34f
 
     def __call__(self, cmd, **kw):
         self.calls.append(cmd)
+        if self.create_then_fail and cmd[:3] == ["gh", "issue", "create"] and "--label" in cmd:
+            self.titles.append(cmd[cmd.index("--title") + 1])     # a gh that creates first and fails after
+            raise subprocess.CalledProcessError(1, cmd, "", "label failed after create (fake)")
         if any(all(w in cmd for w in f) for f in self.fail):
             raise subprocess.CalledProcessError(1, cmd, "", "failed (fake)")
         if cmd[:3] == ["gh", "issue", "list"]:
-            items = [{"title": t} for t in self.titles] + [{"title": f"other {i}"} for i in range(self.filler)]
+            items = [{"title": t, "url": f"https://github.com/o/r/issues/{n + 1}"} for n, t in enumerate(self.titles)]
+            items += [{"title": f"other {i}", "createdAt": self.filler_created} for i in range(self.filler)]
             return subprocess.CompletedProcess(cmd, 0, json.dumps(items), "")
         out = self.create_out if cmd[:3] == ["gh", "issue", "create"] else ""
         return subprocess.CompletedProcess(cmd, 0, out, "")
@@ -291,3 +297,28 @@ def test_the_label_is_made_at_job_start_and_drills_are_marked():
     assert "--force" in gh.calls[0]
     assert k.ensure_label(run=_Gh(fail=[("label",)])) == "failed: CalledProcessError"
     assert k.drill_prefix({"DRILL": "1"}) == "DRILL-" and k.drill_prefix({}) == ""
+
+
+
+# ── fix34f: coverage by createdAt; no duplicate issue ────────────────────────────────────────────────
+def test_a_full_list_that_reaches_back_before_yesterday_is_a_real_no_match():
+    """fix34f 1: 200+ issues in the repo must not make every issue 未核: when the oldest listed issue is older than
+    the start of yesterday (HKT), a missing match really means no issue yesterday."""
+    gh = _Gh(filler=k.ISSUE_LIMIT, filler_created="2026-12-03T15:59:00Z")       # 12-03 23:59 HKT < 12-04 00:00 HKT
+    assert k.open_issue("b", "2026-12-05", run=gh, station="CA") == "opened"
+    gh = _Gh(filler=k.ISSUE_LIMIT, filler_created="2026-12-03T16:00:00Z")       # 12-04 00:00 HKT: not before it
+    assert k.open_issue("b", "2026-12-05", run=gh, station="CA").startswith(
+        "opened, 升级判断未核: 200 issues listed, none matched")
+    assert k.covers_yesterday([{"createdAt": "bad"}], "2026-12-05") is False     # undatable: no proof
+    (lookup,) = [c for c in gh.calls if c[:3] == ["gh", "issue", "list"]]
+    assert "createdAt" in lookup[lookup.index("--json") + 1]
+
+
+def test_a_failed_labelled_create_never_opens_a_duplicate():
+    """fix34f 4: if gh created the issue and then failed on the label, the fallback finds it instead of creating
+    a second one (real gh rejects an unknown label before creating — drill #108/#109)."""
+    yday = k.issue_title("2026-12-04", "katex", "CA")
+    gh = _Gh([yday], create_then_fail=True)
+    out = k.open_issue("body", "2026-12-05", run=gh, station="CA")
+    assert out == "opened, 升级判断未核: label step failed (CalledProcessError)"
+    assert len(gh.creates()) == 1                                                # one create call, no second issue
