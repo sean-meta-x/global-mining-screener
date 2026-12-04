@@ -39,8 +39,17 @@ def sha7(root: str | os.PathLike | None = None) -> str:
     return "未知"
 
 
-def caption(root=None) -> str:
-    return f"{LABEL} {sha7(root)}"
+LOADED = "已加载"
+
+
+def loaded(env=os.environ) -> str:
+    """fix33 B: the version whose reload (and cache clear) completed in this process — '未知' before the first."""
+    return env.get(_STATE_KEY) or "未知"
+
+
+def caption(root=None, env=os.environ) -> str:
+    """'版本 <disk sha7> · 已加载 <loaded sha7>': the code on disk, and the code this process finished loading."""
+    return f"{LABEL} {sha7(root)} · {LOADED} {loaded(env)}"
 
 
 def _deps(mod, names: set[str]) -> set[str]:

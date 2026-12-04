@@ -150,6 +150,9 @@ def test_version_must_match_origin_main():
     assert k.version_problem("", "abc1234").startswith("no '版本' on the page")
     assert k.version_problem("未知", "abc1234").startswith("page runs 未知")
     assert k.version_problem("abc1234", "") == ""
+    assert k.version_problem("abc1234", "abc1234", "abc1234") == ""                       # fix33 B
+    assert "process loaded 0000000" in k.version_problem("abc1234", "abc1234", "0000000")
+    assert "process loaded (none shown)" in k.version_problem("abc1234", "abc1234", "")
     gh = _Gh()
     res = {"counts": {"home": 0}, "tabs_checked": 1, "tabs_total": 1, "ai_mismatch": [], "app_errors": [],
            "version": "0000000"}

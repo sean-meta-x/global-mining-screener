@@ -105,6 +105,18 @@ def test_ai_line_checks_count_date_and_only_ai_lines(tmp_path):
     assert af.source_meta(tmp_path / "none.json") == {"n_lines": 0, "dates": []}
 
 
+def test_an_old_reference_json_is_reported_stale(tmp_path):
+    """fix33 C: the page can match its JSON exactly while the JSON itself is days old."""
+    f = tmp_path / "r.json"
+    f.write_text(json.dumps({"generated_at": "2026-11-20T22:45Z", "items": [{"ai_note": "a"}]}), encoding="utf-8")
+    meta = af.source_meta(f)
+    assert meta["stale"].startswith("AI 点评过期：参照 JSON 生成于 2026-11-20 22:45 UTC")
+    assert af.ai_line_problems(["🔴 A -8 a"], ["2026-11-20 22:45 UTC"], {**af.source_notes(f), **meta}) == [meta["stale"]]
+    f.write_text(json.dumps({"generated_at": af.dt.datetime.now(af.dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+                             "items": []}), encoding="utf-8")
+    assert "stale" not in af.source_meta(f)
+
+
 def test_render_mismatches_item_by_item(tmp_path):
     panel = "🔴 ABC.AX  -8  " + EVERY_SPECIAL + "\n⚪ XYZ.AX  0  ok note"
     assert af.render_mismatches(panel, [EVERY_SPECIAL, "ok note"]) == []
