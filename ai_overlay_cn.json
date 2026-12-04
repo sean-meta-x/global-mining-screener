@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-03T22:25Z",
+ "generated_at": "2026-12-04T22:22Z",
  "model": "qwen3.7-plus",
  "market": "cn",
  "items": [
   {
    "ticker": "000807.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "铝价承压叠加大幅回撤，量化未反映行业周期下行风险"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "云南铝业水电铝成本优势明显，无显著治理风险"
   },
   {
    "ticker": "000933.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "一月跌幅与云铝同步，煤电铝一体化利润受挤压"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "神火股份煤电铝一体化布局稳健，无重大负面信息"
   },
   {
    "ticker": "601001.SS",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "晋能控股煤企，回撤温和但缺乏明确催化"
+   "ai_adjust": 0,
+   "ai_note": "晋能控股山西煤电，国企背景稳健，无异常"
   },
   {
    "ticker": "601600.SS",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "中铝历史治理与债务包袱较重，量化模型难以定价"
+   "ai_note": "中铝历史资本配置效率低，治理与亏损风险长期存在"
   },
   {
    "ticker": "002532.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "天山铝业回撤近15%，铝板块系统性风险暴露"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "天山铝业新疆低成本优势，暂无明显治理瑕疵"
   },
   {
    "ticker": "600546.SS",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "山煤国际回撤可控，但煤炭板块整体承压"
+   "ai_adjust": 0,
+   "ai_note": "山西煤国际经营稳健，国企治理规范"
   },
   {
    "ticker": "601101.SS",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "昊华能源回撤温和，无明显治理或稀释风险信号"
+   "ai_adjust": 0,
+   "ai_note": "北京昊华能源体量较小，流动性一般，无重大风险"
   },
   {
    "ticker": "002466.SZ",
    "ai_view": "red_flag",
    "ai_adjust": -5,
-   "ai_note": "天齐锂业收购SQM遗留高负债，锂价低迷下偿债压力巨大"
+   "ai_note": "天齐锂业SQM收购遗留巨额债务，稀释与偿债风险极高"
   },
   {
    "ticker": "600971.SS",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "恒源煤电跌幅偏大，中小煤企流动性与盈利弹性弱"
-  },
-  {
-   "ticker": "002128.SZ",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "霍林河煤炭回撤温和，露天开采成本优势尚可"
+   "ai_adjust": 0,
+   "ai_note": "安徽恒源煤电体量偏小，无显著治理问题"
   },
   {
    "ticker": "601898.SS",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "中煤能源作为央企煤企回撤有限，防御属性尚可"
+   "ai_adjust": 0,
+   "ai_note": "中煤能源大型央企，经营稳健防御属性强"
+  },
+  {
+   "ticker": "002128.SZ",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "霍林河露天煤业运营稳定，无重大治理瑕疵"
   },
   {
    "ticker": "600595.SS",
    "ai_view": "red_flag",
-   "ai_adjust": -4,
-   "ai_note": "中孚实业一月跌近19%为板块最差，基本面或存隐忧"
+   "ai_adjust": -5,
+   "ai_note": "中孚实业曾有连续亏损ST历史，财务风险高企"
   },
   {
    "ticker": "600219.SS",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "南山铝业回撤仅4.8%，产业链一体化提供缓冲"
-  },
-  {
-   "ticker": "601225.SS",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "陕煤是列表中唯一正收益标的，高股息防御价值突出"
-  },
-  {
-   "ticker": "600508.SS",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "上海能源市值偏小且跌幅近10%，流动性风险需关注"
-  },
-  {
-   "ticker": "600490.SS",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "鹏欣资源历史上治理争议较多，海外矿产项目存不确定性"
+   "ai_note": "南山铝业关联交易较多，治理结构需持续关注"
   },
   {
    "ticker": "002192.SZ",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "融捷股份锂矿业务受锂价下行拖累，估值承压"
+   "ai_adjust": -3,
+   "ai_note": "融捷股份涉锂矿关联交易频繁，存在概念炒作嫌疑"
+  },
+  {
+   "ticker": "601225.SS",
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "陕煤股份盈利强劲分红优厚，板块中唯一逆市上涨"
   },
   {
    "ticker": "002379.SZ",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "中国宏桥回撤超12%，铝价走弱叠加电力成本上升"
+   "ai_adjust": -3,
+   "ai_note": "中国宏桥曾遭做空机构质疑，现金及关联交易存疑"
+  },
+  {
+   "ticker": "600508.SS",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "上海大屯能源为中煤子公司，运营平稳无异常"
+  },
+  {
+   "ticker": "600490.SS",
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "鹏欣资源海外矿产估值存疑，治理与信披风险突出"
   },
   {
    "ticker": "601699.SS",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "潞安环能回撤适中，喷吹煤细分赛道有一定韧性"
+   "ai_adjust": 0,
+   "ai_note": "潞安环能山西国企，经营稳健无重大异常"
   },
   {
    "ticker": "601899.SS",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "紫金矿业作为金铜龙头却大跌15.6%，或存海外项目风险"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "紫金矿业基本面扎实，短期回调或为板块情绪因素"
   }
  ]
 }
