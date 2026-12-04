@@ -16,6 +16,11 @@ import runtime_state                       # fix30 C
 
 log = logging.getLogger(__name__)
 
+if globals().get("_ENGINE") is not None:        # fix30 review: a reload must not leak the old pool
+    try:
+        _ENGINE.dispose()
+    except Exception:
+        pass
 _ENGINE = None
 
 

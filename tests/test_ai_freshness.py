@@ -100,6 +100,7 @@ def test_ai_line_checks_count_date_and_only_ai_lines(tmp_path):
     assert af.ai_line_problems(lines + ["⚪ OLD 0 stale"], dates, notes) == [
         "count: 4 .ai-line on the page vs 3 entries in the JSON"]                       # (a) a stale extra line
     assert af.ai_line_problems(lines, ["2026-12-02 22:45 UTC", "2026-12-03 22:22 UTC"], notes)[0].startswith("date:")
+    assert af.ai_line_problems(lines, dates + ["2026-12-03 22:45 UTC"], notes) == []   # review: a stale warning repeats it
     assert af.ai_line_problems(["🔴 A -8 a", "⚪ B 0 b", "Gold 1.10 x"], dates, notes) == ["c"]   # (c) only .ai-line
     assert af.source_meta(tmp_path / "none.json") == {"n_lines": 0, "dates": []}
 

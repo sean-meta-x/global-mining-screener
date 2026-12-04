@@ -57,3 +57,5 @@ def test_caches_cleared_once_per_version(tmp_path):
     os.environ.pop(sv._STATE_KEY, None)
     assert sv.on_new_version(St, tmp_path) is True and C.n == 2          # both caches, once
     assert sv.on_new_version(St, tmp_path) is False and C.n == 2         # same version: nothing
+    env = {}
+    assert sv.on_new_version(St, tmp_path, reload_modules=False, env=env) and env[sv._STATE_KEY] == sv.sha7(tmp_path)

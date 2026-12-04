@@ -177,8 +177,9 @@ def ai_line_problems(lines: list[str], page_dates: list[str], notes: dict) -> li
     out = []
     if "n_lines" in notes and len(lines) != notes["n_lines"]:
         out.append(f"count: {len(lines)} .ai-line on the page vs {notes['n_lines']} entries in the JSON")
-    if "dates" in notes and sorted(page_dates) != notes["dates"]:
-        out.append(f"date: page {sorted(page_dates)} vs JSON {notes['dates']}")
+    shown = sorted({d.strip() for d in page_dates})          # review: a stale day repeats the caption in a warning
+    if "dates" in notes and shown != sorted(set(notes["dates"])):
+        out.append(f"date: page {shown} vs JSON {sorted(set(notes['dates']))}")
     out += render_mismatches("\n".join(lines), notes.get("review", []) + notes.get("outlook", []))
     return out
 

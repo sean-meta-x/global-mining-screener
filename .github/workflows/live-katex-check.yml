@@ -52,7 +52,7 @@ jobs:
           --site 'CN=https://cn-mining-screener.streamlit.app/|ai_overlay_cn.json'
       # fix30 D: every station the check step did not reach (timeout, crash) is 未检查（超时） + an issue, never 0
       - name: Sites not checked
-        if: always()
+        if: ${{ !cancelled() }}      # review: a cancelled run (a newer push) is not a timeout
         env:
           GH_TOKEN: ${{ github.token }}
         run: >

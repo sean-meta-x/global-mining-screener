@@ -113,15 +113,21 @@ def new_version(sha: str, env=os.environ) -> bool:
     return True
 
 
-def on_new_version(st, root, skip: set[str] = frozenset(), log=None) -> bool:
-    """Once per process per version: reload the station's own modules in order and clear Streamlit's caches."""
-    if not new_version(sha7(root)):
+def on_new_version(st, root, skip: set[str] = frozenset(), log=None, reload_modules: bool = True,
+                   env=os.environ) -> bool:
+    """Once per process per version: reload the station's own modules in order (unless the app has its own
+    reloader) and clear Streamlit's caches. The marker is set after the work (review: a concurrent session must
+    not run on half-reloaded modules believing the reload is done)."""
+    sha = sha7(root)
+    if env.get(_STATE_KEY) == sha:
         return False
-    reload_in_order(own_loaded(root, skip), log)
+    if reload_modules:
+        reload_in_order(own_loaded(root, skip), log)
     for c in (getattr(st, "cache_data", None), getattr(st, "cache_resource", None)):
         try:
             c.clear()
         except Exception as e:
             if log:
                 log(f"cache clear failed: {e}")
+    env[_STATE_KEY] = sha
     return True

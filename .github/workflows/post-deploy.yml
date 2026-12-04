@@ -45,7 +45,7 @@ jobs:
           --site 'HK=https://hk-mining-screener.streamlit.app/|ai_overlay_hk.json'
           --site 'CN=https://cn-mining-screener.streamlit.app/|ai_overlay_cn.json'
       - name: Sites not checked
-        if: always()
+        if: ${{ !cancelled() }}      # review: cancelled by a newer push -> that run checks instead
         env:
           GH_TOKEN: ${{ github.token }}
         run: >

@@ -37,6 +37,7 @@ KINDS = {"katex": "text rendered as a formula", "load": "live page did not load"
          "version": "page version differs from origin/main (not deployed / stale process / failed start)",
          "timeout": "未检查（超时） / not checked before the workflow timeout"}
 VERSION_RE = r"版本 ([0-9a-f]{7}|未知)"
+VERSION_WAIT_S, VERSION_POLL_S = 600, 60          # review: Cloud may still be redeploying
 PROGRESS = "live_check_progress.json"
 ESCALATED = "连续两天 / escalated"          # fix29 D3: the same issue (station + kind) on two days in a row
 APP_ERROR_TEXT = ("This app has encountered an error", "Traceback (most recent call last)")
@@ -198,7 +199,7 @@ def ai_panel_check(frame, notes: dict) -> dict:
     out["found"] = af.READY_TEXT in text
     if out["found"]:                       # fix30 B: count, dates, and only the .ai-line text
         lines = frame.locator(".ai-line").all_inner_texts()
-        dates = re.findall(re.escape(af.READY_TEXT) + r" (\d{4}-\d\d-\d\d \d\d:\d\d UTC)", text)
+        dates = re.findall(re.escape(af.READY_TEXT) + r" ([^；\n]+)", text)
         out["mismatch"] = af.ai_line_problems(lines, dates, notes)
     return out
 
@@ -275,6 +276,33 @@ def main_sha7(root=None, run=subprocess.run) -> str:
         return r.stdout.split()[0][:7] if r.stdout.strip() else ""
     except Exception:
         return ""
+
+
+def page_version(browser, url: str) -> str:
+    """Only the 版本 on the page (a light reload, for the re-polls)."""
+    import re as _re
+    ctx = browser.new_context(viewport={"width": 1440, "height": 1000})
+    try:
+        page = ctx.new_page()
+        page.goto(url, timeout=90000, wait_until="domcontentloaded")
+        f, _why = app_frame(page)
+        return (_re.search(VERSION_RE, f.locator("body").inner_text()) or [None, ""])[1] if f else ""
+    except Exception:
+        return ""
+    finally:
+        ctx.close()
+
+
+def settle_version(seen: str, expected: str, reread_page, reread_main, wait_s: int = VERSION_WAIT_S,
+                   poll_s: int = VERSION_POLL_S, sleep=time.sleep) -> tuple[str, str]:
+    """(page version, origin/main) after polling while they differ, up to wait_s; origin/main is re-read too."""
+    waited = 0
+    while expected and seen != expected and waited < wait_s:
+        sleep(poll_s)
+        waited += poll_s
+        expected = reread_main() or expected
+        seen = reread_page() or seen
+    return seen, expected
 
 
 def version_problem(page: str, expected: str) -> str:
@@ -375,6 +403,9 @@ def main() -> None:
                 notes = {**af.source_notes(*paths), **af.source_meta(*paths)}         # fix30 B
                 print(f"[{name}] {url}  (AI notes to compare: {len(notes['review']) + len(notes['outlook'])})", flush=True)
                 counts, why, fails = check_site(b, url, a.attempts, notes)
+                if counts is not None and expected and counts.get("version") != expected:
+                    counts["version"], expected = settle_version(
+                        counts.get("version", ""), expected, lambda: page_version(b, url), lambda: main_sha7(root))
                 results[name] = report_result(counts, why, fails, a.attempts, bool(os.environ.get("GITHUB_ACTIONS")),
                                               station=name, expected_version=expected)
                 (root / PROGRESS).write_text(json.dumps(results), encoding="utf-8")      # fix30 D

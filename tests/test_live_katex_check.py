@@ -133,6 +133,18 @@ def test_version_must_match_origin_main():
     assert any("version: page runs 0000000" in " ".join(map(str, c)) for c in gh.calls)
 
 
+def test_a_version_mismatch_is_polled_before_it_is_reported():
+    """review: Cloud may still be redeploying, or a newer push landed; re-read both before calling it a fault."""
+    pages, mains = iter(["0000000", "abc1234"]), iter(["abc1234", "abc1234"])
+    seen, exp = k.settle_version("0000000", "abc1234", lambda: next(pages), lambda: next(mains), sleep=lambda s: None)
+    assert (seen, exp) == ("abc1234", "abc1234")
+    seen, exp = k.settle_version("0000000", "abc1234", lambda: "0000000", lambda: "abc1234", wait_s=120, poll_s=60,
+                                 sleep=lambda s: None)
+    assert (seen, exp) == ("0000000", "abc1234")                                  # still wrong after the wait
+    assert k.settle_version("abc1234", "def5678", lambda: "abc1234", lambda: "abc1234", sleep=lambda s: None) == \
+        ("abc1234", "abc1234")                                                     # a newer main read again
+
+
 def test_main_sha7_from_ls_remote():
     def run(cmd, **kw):
         return subprocess.CompletedProcess(cmd, 0, "abc1234deadbeef\trefs/heads/main\n", "")
