@@ -32,7 +32,10 @@ STATION = "AU"
 READY = "当前筛选"                    # text on the home view once the app has rendered (every station)
 MAX_EXPANDERS = 40
 KINDS = {"katex": "text rendered as a formula", "load": "live page did not load",
-         "ai": "AI text not rendered verbatim / AI panel not checked"}
+         "ai": "AI text not rendered verbatim / AI panel not checked",
+         "apperror": "the app shows an error / traceback"}
+ESCALATED = "连续两天 / escalated"          # fix29 D3: the same issue (station + kind) on two days in a row
+APP_ERROR_TEXT = ("This app has encountered an error", "Traceback (most recent call last)")
 LOAD_FAILS_FOR_ISSUE = 2
 
 
@@ -54,13 +57,25 @@ def open_issue(body: str, day: str, run=subprocess.run, kind: str = "katex", sta
     """Open one GitHub issue per station + kind + day (gh CLI, GH_TOKEN from the workflow).
     -> 'opened' / 'exists' / 'failed: …'."""
     title = issue_title(day, kind, station)
+    yday = issue_title((dt.date.fromisoformat(day) - dt.timedelta(days=1)).isoformat(), kind, station)
     try:
         r = run(["gh", "issue", "list", "--state", "all", "--search", f'"{title}" in:title', "--json", "title",
                  "--limit", "20"], capture_output=True, text=True, check=True)
         if any(i.get("title") == title for i in json.loads(r.stdout or "[]")):
             return "exists"
-        run(["gh", "issue", "create", "--title", title, "--body", body], capture_output=True, text=True, check=True)
-        return "opened"
+        r = run(["gh", "issue", "list", "--state", "all", "--search", f'"{yday}" in:title', "--json", "title",
+                 "--limit", "20"], capture_output=True, text=True, check=True)
+        repeat = any(i.get("title") == yday for i in json.loads(r.stdout or "[]"))
+        run(["gh", "issue", "create", "--title", title, "--body", body + (
+            f"\n\nSame issue yesterday ({yday}): escalated (fix29 D3)." if repeat else "")],
+            capture_output=True, text=True, check=True)
+        if not repeat:
+            return "opened"
+        try:                                   # review: a missing label must never cost the issue itself
+            run(["gh", "issue", "edit", title, "--add-label", ESCALATED], capture_output=True, text=True, check=True)
+            return "opened, escalated"
+        except Exception as e:
+            return f"opened, escalation label failed: {type(e).__name__}"
     except Exception as e:                      # alert only: never fail the job; say why (token, permission)
         why = getattr(e, "stderr", "") or str(e)
         return f"failed: {type(e).__name__}: {str(why).strip()[:200]}"
@@ -91,6 +106,15 @@ def ai_file(url: str, name: str) -> tuple[str, str | None]:
     """'https://…|ai_overlay_ca.json' -> (url, path); the repo's own station defaults to AI_JSON."""
     u, _, f = url.partition("|")
     return u, (f or (AI_JSON if name == STATION else None))
+
+
+def app_error(frame) -> bool:
+    """fix29 D4: the view shows Streamlit's error box or a traceback (e.g. a stale module after a deploy)."""
+    try:
+        text = frame.locator("body").inner_text()
+    except Exception:
+        return False
+    return any(t in text for t in APP_ERROR_TEXT)
 
 
 def count_katex(frame, where: str) -> int:
@@ -192,6 +216,7 @@ def check_once(browser, url: str, notes: dict | None = None) -> tuple[dict | Non
         if not ai["found"]:
             return None, ("no AI panel on page" if not ai["panels"] else f"AI panel opened but no '{af.READY_TEXT}'")
         counts = {"home": count_katex(f, "home")}
+        errors = ["home"] if app_error(f) else []
         tabs = f.locator("[role=tablist]").first.get_by_role("tab")     # the page's own tabs, not nested ones
         names = [t.strip() for t in tabs.all_inner_texts()]
         checked = 1
@@ -203,10 +228,13 @@ def check_once(browser, url: str, notes: dict | None = None) -> tuple[dict | Non
                 continue
             time.sleep(12)
             counts[name if name not in counts else f"{name} #{i}"] = count_katex(f, name)
+            if app_error(f):
+                errors.append(name)
             checked += 1
         print(f"  tabs checked {checked}/{len(names)}; AI notes not rendered verbatim: {len(ai['mismatch'])}",
               flush=True)
-        return {"counts": counts, "tabs_checked": checked, "tabs_total": len(names), "ai_mismatch": ai["mismatch"]}, ""
+        return {"counts": counts, "tabs_checked": checked, "tabs_total": len(names), "ai_mismatch": ai["mismatch"],
+                "app_errors": errors}, ""
     finally:
         ctx.close()
 
@@ -240,6 +268,13 @@ def report_result(counts: dict | None, why: str, fails: int, attempts: int, in_a
     ai_out = ""
     if counts is not None and "counts" in counts:
         res, counts = counts, counts["counts"]
+        if res.get("app_errors"):                                     # fix29 D4
+            msg = f"[{station}] the app shows an error / traceback on: {', '.join(res['app_errors'])}"
+            warn(msg)
+            if in_actions:
+                print("  issue:", open_issue(msg, day or hkt_today(), run=run, kind="apperror", station=station),
+                      flush=True)
+            ai_out = "apperror"
         if res.get("ai_mismatch"):
             msg = (f"[{station}] {len(res['ai_mismatch'])} AI note(s) not rendered verbatim: "
                    + " | ".join(n[:80] for n in res["ai_mismatch"][:5]))
