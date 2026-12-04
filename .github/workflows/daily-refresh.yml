@@ -104,6 +104,10 @@ jobs:
           AI_API_KEY: ${{ secrets.AI_API_KEY }}
         run: python scripts/ai_overlay.py review --market ${{ matrix.market }} || true
 
+      # global katex v2 §3: the AI steps keep `|| true`; a file older than 1 trading day is a warning
+      - name: AI notes freshness (${{ matrix.market }})
+        run: python ai_freshness.py ai_overlay_${{ matrix.market }}.json ai_outlook.json
+
       # The refresh swallows its own errors, so check the DB before it replaces
       # the good one. --clobber deletes the old asset before uploading, so retry:
       # the only other copies are the Sunday weekly_ copy and what the apps hold.
