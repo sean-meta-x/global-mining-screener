@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T21:49Z",
+ "generated_at": "2026-12-05T21:49Z",
  "model": "qwen3.7-plus",
  "market": "us",
  "items": [
@@ -7,121 +7,115 @@
    "ticker": "JAGU",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "微型铀矿勘探股暴跌41%无新闻，高度疑似稀释或钻探失败"
+   "ai_note": "微盘铀矿股暴跌且无新闻，警惕增发稀释或钻探失败。"
   },
   {
    "ticker": "IONR",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "Rhyolite Ridge项目融资反复受阻，锂价低迷加剧资金压力"
+   "ai_adjust": -5,
+   "ai_note": "锂矿开发商Rhyolite Ridge项目面临融资与审批双重延迟风险。"
   },
   {
    "ticker": "FSM",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型银矿生产商运营稳健，跌幅与贵金属板块同步"
+   "ai_note": "中型银金矿企基本面稳健，近期下跌主要受贵金属板块整体回调影响。"
   },
   {
    "ticker": "CMCL",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "黄金生产商分红稳定，津巴布韦运营无明显恶化"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "津巴布韦矿区存在潜在政策与汇兑风险，且公司治理偶受市场质疑。"
   },
   {
    "ticker": "FNUC",
    "ai_view": "red_flag",
    "ai_adjust": -7,
-   "ai_note": "微型铀矿勘探股市值仅两千万，暴跌无新闻，警惕稀释风险"
-  },
-  {
-   "ticker": "CEXYF",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "市值不足千万的铜矿勘探股跌逾32%，无消息支撑，高度可疑"
+   "ai_note": "极小市值铀矿勘探公司流动性差且无实质利好，极易遭遇定向增发。"
   },
   {
    "ticker": "ELVR",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "锂矿生产商知名度低，市值与跌幅需关注潜在流动性风险"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "锂矿开发商受行业周期下行拖累，需关注后续项目融资与建设进度。"
   },
   {
    "ticker": "GRML",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "格陵兰PGM勘探股逆势上涨但无新闻， Greenland permit风险被低估"
+   "ai_adjust": -4,
+   "ai_note": "格陵兰岛采矿审批极严且环保阻力大，微盘股短期暴涨需警惕游资炒作。"
   },
   {
    "ticker": "BVN",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "秘鲁大型矿企社区冲突与政策风险持续，跌幅反映基本面压力"
+   "ai_adjust": -6,
+   "ai_note": "秘鲁矿区社区冲突与罢工频发，严重拖累产量并增加项目审批不确定性。"
   },
   {
    "ticker": "REA",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "稀土勘探股一月暴跌近48%，无新闻披露，极可能融资稀释"
+   "ai_adjust": -9,
+   "ai_note": "稀土勘探股单月腰斩且无新闻，大概率遭遇严重股权稀释或核心钻探失利。"
   },
   {
    "ticker": "LAC",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "Thacker Pass项目资金缺口大，合作伙伴退出后融资前景不明"
-  },
-  {
-   "ticker": "ALOY",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "稀土开发商跌幅显著，项目推进与资金状况需密切跟踪"
+   "ai_note": "虽获关键环保许可，但项目资本开支巨大且面临严峻的债务融资压力。"
   },
   {
    "ticker": "AABB",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "微型金矿生产商历史有推广嫌疑，治理结构薄弱需警惕"
+   "ai_adjust": -10,
+   "ai_note": "公司历史更名频繁且主业模糊，属于典型的高风险炒作微盘股，治理存疑。"
   },
   {
    "ticker": "NMG",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "石墨开发商跌幅温和，魁北克项目许可进展尚可"
+   "ai_adjust": -2,
+   "ai_note": "魁北克石墨项目推进相对稳健，但需警惕电池材料需求不及预期带来的回调。"
   },
   {
    "ticker": "OGC",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型黄金生产商运营稳定，逆势上涨反映基本面改善"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "黄金产量稳步增长且成本控制良好，近期金价上涨为其提供强劲盈利弹性。"
   },
   {
    "ticker": "SQM",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "智利锂矿巨头面临国有化政策风险与阿塔卡马环保诉讼"
+   "ai_adjust": -6,
+   "ai_note": "智利锂矿国有化政策阴影持续笼罩，公私合营协议细节仍存重大不确定性。"
   },
   {
    "ticker": "NB",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "内布拉斯加稀土项目长期融资困难，开发进度屡低于预期"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "内布拉斯加项目历经多年延期与融资挫折，商业化落地遥遥无期，资金链承压。"
   },
   {
    "ticker": "SLI",
-   "ai_view": "caution",
+   "ai_view": "neutral",
    "ai_adjust": -3,
-   "ai_note": "锂 Direct提取技术开发商资金消耗快，合作伙伴进展缓慢"
-  },
-  {
-   "ticker": "CLRSF",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微型铜矿勘探股暴跌44%无新闻，极可能存在融资或钻探问题"
+   "ai_note": "直接提锂技术具备潜力，但商业化放大生产仍需验证，受锂价低迷拖累明显。"
   },
   {
    "ticker": "ITRG",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "PGM生产商跌幅较大，需关注 Idaho 项目资本支出压力"
+   "ai_adjust": -4,
+   "ai_note": "虽为贵金属勘探开发商，但近期大幅回调反映市场对中小矿企融资环境的担忧。"
+  },
+  {
+   "ticker": "KGC",
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "资产优化策略成效显著，核心矿山产量超预期，是大型金矿股中的优质标的。"
+  },
+  {
+   "ticker": "IMPUY",
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "南非深部矿井面临电力短缺与人工成本上升双重挤压，铂族金属价格低迷拖累盈利。"
   }
  ]
 }
