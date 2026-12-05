@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T21:59Z",
+ "generated_at": "2026-12-05T21:58Z",
  "model": "qwen3.7-plus",
  "market": "uk",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "THX.L",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "尼日利亚Segilola运营稳定，无异常信号"
+   "ai_note": "高分与正回报一致，巴西和塞内加尔运营稳定，无明显隐藏风险"
   },
   {
    "ticker": "SRB.L",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "高量化分却月跌16%，隐含未披露运营问题"
+   "ai_adjust": -3,
+   "ai_note": "小盘巴西金矿商，高分与-15.8%回报背离，Palito矿成本控制存疑"
   },
   {
    "ticker": "POW.L",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型镍矿勘探股，流动性差且板块情绪低迷"
+   "ai_adjust": -4,
+   "ai_note": "微型镍矿勘探公司，量化分84对勘探阶段公司明显虚高，流动性差"
   },
   {
    "ticker": "CMCL.L",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "津巴布韦Blanket矿面临汇率与政策风险"
+   "ai_note": "津巴布韦运营面临严重汇率与政策风险，近期回报持续走弱"
   },
   {
    "ticker": "ZIOC.L",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "月跌31%且无任何公告，开发项目或遇重大阻碍"
+   "ai_adjust": -7,
+   "ai_note": "铁矿开发商一月暴跌30.6%，项目融资与可行性存在重大不确定性"
   },
   {
    "ticker": "SLP.L",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "PGM价格疲软拖累南非铂族矿企盈利预期"
+   "ai_adjust": -3,
+   "ai_note": "南非PGM生产商受铂族金属价格低迷与电力短缺双重压力"
   },
   {
    "ticker": "CAML.L",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "巴尔干铜矿运营正常，估值合理"
+   "ai_note": "北马其顿铜锌生产商基本面尚可，回报下跌主要反映铜价回调"
   },
   {
    "ticker": "RSG.L",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "马里Syama矿区面临地缘安全与政策不确定性"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "中型金矿商运营多元化，正回报与量化评分基本匹配"
   },
   {
    "ticker": "ATYM.L",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "西班牙Riotinto铜矿运营稳健，管理层可靠"
+   "ai_note": "西班牙大型铜矿商治理良好，近期下跌属铜价周期性调整"
+  },
+  {
+   "ticker": "JLP.L",
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "小盘PGM生产商一月暴跌26.5%，存在稀释或运营失败风险"
   },
   {
    "ticker": "PAF.L",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "南非金矿大盘股，表现符合行业趋势"
-  },
-  {
-   "ticker": "JLP.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "月跌27%且市值极小，疑似稀释或项目挫折"
+   "ai_note": "南非大型金矿商，回报下跌与行业趋势一致，无明显治理问题"
   },
   {
    "ticker": "ALTN.L",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "月跌21%无公告，哈萨克斯坦金矿或遇生产问题"
+   "ai_adjust": -3,
+   "ai_note": "哈萨克斯坦金矿商回报大跌21%，需关注当地政策与运营风险"
   },
   {
    "ticker": "GGP.L",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "Havieron仍处开发阶段非生产商，分类可能有误"
+   "ai_adjust": -2,
+   "ai_note": "市值数据存疑，Havieron仍处开发阶段非量产商，量化分类有误"
   },
   {
    "ticker": "KEFI.L",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "埃塞俄比亚开发阶段项目，融资与许可风险高"
+   "ai_note": "埃塞俄比亚与土耳其开发项目面临较高地缘政治与许可风险"
   },
   {
    "ticker": "THS.L",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "南非PGM生产商，受铂族金属价格周期影响"
+   "ai_note": "南非PGM与铬矿生产商，回报温和下跌符合行业整体表现"
   },
   {
    "ticker": "AAZ.L",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "阿塞拜疆金矿历史治理争议，月跌16%需警惕"
+   "ai_adjust": -3,
+   "ai_note": "阿塞拜疆金矿商回报大跌16%，治理争议与 jurisdiction 风险较高"
   },
   {
    "ticker": "EDV.L",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "西非大型金矿商，分散化运营风险可控"
+   "ai_note": "西非大型金矿商基本面稳健，近期回调属正常市场波动"
   },
   {
    "ticker": "KOD.L",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "马里锂矿勘探股，锂价崩跌叠加融资风险"
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "马里微型锂矿勘探商，锂价低迷叠加非洲政治风险，前景堪忧"
   },
   {
    "ticker": "TGA.L",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "南非煤炭生产商短期受益煤价，月涨6%"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "南非煤炭生产商虽有正回报，但能源转型下长期需求面临结构性风险"
   },
   {
    "ticker": "HOC.L",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "拉美金矿组合正常波动，无突出催化或风险"
+   "ai_note": "秘鲁阿根廷金银生产商，回报下跌与贵金属板块一致，无突出风险"
   }
  ]
 }
