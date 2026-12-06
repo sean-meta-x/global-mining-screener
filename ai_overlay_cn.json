@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-05T22:22Z",
+ "generated_at": "2026-12-06T22:21Z",
  "model": "qwen3.7-plus",
  "market": "cn",
  "items": [
   {
    "ticker": "000807.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "铝价走弱板块普跌，无公司层面特异性风险"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "云南水电依赖度高，枯水期限电风险压制铝产能利用率"
   },
   {
    "ticker": "000933.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "铝煤双主业承压，量化已反映估值，无额外风险"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "煤电铝双主业同步承压，跌幅远超板块均值需警惕"
   },
   {
    "ticker": "601001.SS",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "煤企中跌幅相对温和，中型矿稳健"
+   "ai_adjust": -1,
+   "ai_note": "跌幅温和，山西国企煤矿基本面尚可"
   },
   {
    "ticker": "601600.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "国企铝业龙头，板块系统性回调无特异利空"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "中铝历史资本配置效率低，国企治理折价持续"
   },
   {
    "ticker": "002532.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "新疆成本优势仍在，跟随铝板块调整"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "内陆产能电力成本劣势明显，跌幅大于同行"
   },
   {
    "ticker": "600546.SS",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "煤炭板块中动量较优，基本面稳定"
+   "ai_adjust": -1,
+   "ai_note": "跌幅在煤炭板块正常范围内，无特殊风险"
   },
   {
    "ticker": "601101.SS",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "小市值煤企抗跌性偏弱，流动性风险略高"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "跌幅略超煤炭板块均值，中小市值流动性偏弱"
   },
   {
    "ticker": "002466.SZ",
    "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "锂价崩塌叠加SQM收购高负债，资产负债表风险极大"
+   "ai_adjust": -7,
+   "ai_note": "收购SQM背负巨额债务，锂价暴跌下偿债压力极大"
   },
   {
    "ticker": "600971.SS",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "小市值煤企跌幅偏大，关注现金流压力"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "跌幅超煤炭板块均值，中小煤矿经营压力上升"
   },
   {
    "ticker": "601898.SS",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "大型央企煤企仅跌1%，防御属性突出"
+   "ai_adjust": 0,
+   "ai_note": "大型央企煤炭抗跌性强，基本面稳健"
   },
   {
    "ticker": "002128.SZ",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "大型露天煤矿相对强势，成本端有支撑"
+   "ai_adjust": -1,
+   "ai_note": "跌幅在煤炭板块正常区间，露天矿成本优势仍在"
   },
   {
    "ticker": "600595.SS",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "暴跌22%且市值偏小，财务脆弱性需警惕"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "全板块跌幅最大，历史财务困境与治理问题频发"
   },
   {
    "ticker": "600219.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "民营铝业龙头估值合理，板块联动下跌"
+   "ai_adjust": -1,
+   "ai_note": "南山铝产业链完整，跌幅随板块正常回调"
   },
   {
    "ticker": "002192.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "锂矿板块承压，锂辉石价格低迷需求待验证"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "转型锂业体量偏小，行业下行期执行力存疑"
   },
   {
    "ticker": "601225.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 2,
-   "ai_note": "唯一正收益煤企，优质现金流龙头资金青睐"
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "煤炭板块唯一正收益，龙头溢价与高分红凸显"
   },
   {
    "ticker": "002379.SZ",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "跌16%叠加历史财务造假前科，治理折价持续"
+   "ai_adjust": -4,
+   "ai_note": "全球最大民营铝企但关联交易与治理争议不断"
   },
   {
    "ticker": "600508.SS",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "中小煤企跌幅偏大，无明确催化剂"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "跌幅超煤炭板块均值，中小市值资源矿关注持续性"
   },
   {
    "ticker": "600490.SS",
    "ai_view": "red_flag",
-   "ai_adjust": -4,
-   "ai_note": "历史治理违规频发，暴跌17%或隐含未披露风险"
+   "ai_adjust": -6,
+   "ai_note": "海外收购屡次失败，公司治理与信披记录堪忧"
   },
   {
    "ticker": "601699.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型煤企正常回调，无特异性事件"
+   "ai_adjust": -1,
+   "ai_note": "跌幅随煤炭板块正常波动，无突出风险信号"
   },
   {
    "ticker": "601899.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "金铜龙头，黄金避险属性对冲铜价走弱"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "紫金基本面优质多元，但跌幅偏大或隐含海外矿风险"
   }
  ]
 }
