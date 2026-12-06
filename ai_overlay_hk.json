@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T22:13Z",
+ "generated_at": "2026-12-06T22:13Z",
  "model": "qwen3.7-plus",
  "market": "hk",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "1712.HK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "小盘金矿股量价背离，警惕流动性与治理风险。"
+   "ai_note": "金价强势下仍跑输，量化未捕捉潜在运营或治理隐忧"
   },
   {
    "ticker": "0621.HK",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "南非金矿勘探商，钻探与许可风险高，大幅跑输。"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "微型金矿勘探公司，流动性极差且存在持续摊薄风险"
   },
   {
    "ticker": "1229.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "市值仅七千万港元，流动性极差，治理风险突出。"
+   "ai_adjust": -8,
+   "ai_note": "市值不足八千万，微型煤炭股流动性与治理风险极高"
   },
   {
    "ticker": "0433.HK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小盘钼矿股量价背离，基本面存疑需进一步验证。"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "北方矿业历史上有严重关联交易与股权摊薄劣迹"
   },
   {
    "ticker": "1303.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "小盘煤炭股跌幅温和，无显著独立利空信号。"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "小市值煤炭股，流动性受限且信息透明度不足"
   },
   {
    "ticker": "2489.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "中盘金矿股回调幅度可控，暂无明显风险信号。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "次新黄金股，金价大涨背景下跑输暗示运营隐忧"
   },
   {
    "ticker": "9696.HK",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "锂价下行周期叠加历史债务包袱，跌幅显著。"
+   "ai_note": "锂价持续低迷叠加收购遗留高负债，基本面承压"
   },
   {
    "ticker": "1208.HK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "秘鲁Las Bambas矿社区阻塞风险持续影响运营。"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "五矿资源旗下Las Bambas社区阻塞风险长期存在"
   },
   {
    "ticker": "2600.HK",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "国企铝业龙头，跌幅属板块系统性调整。"
+   "ai_note": "国企铝业龙头，产能过剩与低利润率结构性问题"
   },
   {
    "ticker": "1258.HK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "非洲铜矿运营面临政治与汇率双重风险。"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "铜价走弱叠加海外矿山地缘政治风险敞口"
   },
   {
    "ticker": "1378.HK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "历史关联交易与治理争议未完全消除，需关注。"
+   "ai_adjust": -3,
+   "ai_note": "民营铝业巨头，历史治理争议与高负债值得关注"
   },
   {
    "ticker": "3636.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "小盘铜矿股跌幅随板块，无独立利空信号。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "次新小市值铜企，上市时间短且流动性有限"
   },
   {
    "ticker": "1898.HK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "国企煤炭龙头走势稳健，无显著风险。"
+   "ai_note": "大型国企煤炭股，月跌幅极小，防御性相对突出"
   },
   {
    "ticker": "1029.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "俄罗斯铁矿资产面临制裁与地缘政治重大风险。"
+   "ai_adjust": -7,
+   "ai_note": "铁货曾经历破产重组，俄罗斯资产地缘风险极高"
   },
   {
    "ticker": "2099.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "加拿大矿山运营曾遇困难，跌幅超板块均值。"
+   "ai_adjust": -4,
+   "ai_note": "金价大涨期跌幅超两成，矿山运营或成本存隐患"
   },
   {
    "ticker": "2302.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "铀矿小盘股受核能政策影响大，走势偏弱。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "小市值铀矿股，流动性差且核能政策依赖度高"
   },
   {
    "ticker": "2362.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "关键数据缺失，镍矿股受印尼政策影响暂中性。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "印尼镍供应过剩持续压制镍价，盈利前景不明"
   },
   {
    "ticker": "2610.HK",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "中盘铝业股跌幅温和，无独立风险信号。"
+   "ai_note": "铝业中游整合企业，行业产能过剩制约估值空间"
   },
   {
    "ticker": "0975.HK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "蒙古国别风险高且曾经历债务重组，需警惕。"
+   "ai_note": "蒙古司法管辖区风险及对华出口依赖度较高"
   },
   {
    "ticker": "0639.HK",
    "ai_view": "bullish",
    "ai_adjust": 3,
-   "ai_note": "唯一正收益煤炭股动量强劲，或有催化因素。"
+   "ai_note": "唯一正收益煤炭股，动量强劲且高息防御属性突出"
   }
  ]
 }
