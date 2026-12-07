@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T21:59Z",
+ "generated_at": "2026-12-07T22:00Z",
  "model": "qwen3.7-plus",
  "market": "uk",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "THX.L",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "科特迪瓦Seguela矿投产顺利，需关注西非地缘风险。"
+   "ai_note": "科特迪瓦金矿稳定产出，无重大风险信号。"
   },
   {
    "ticker": "SRB.L",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "巴西Palito矿运营曾有波折，近期股价大跌需警惕产量不及预期。"
+   "ai_note": "单月跌16.7%异常，巴西小矿企运营存疑。"
   },
   {
    "ticker": "POW.L",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "镍价因印尼供给过剩持续低迷，微型勘探股面临融资与估值双重压力。"
-  },
-  {
-   "ticker": "CMCL.L",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "津巴布韦Bilta矿受当地外汇管制与通胀困扰，地缘治理风险较高。"
+   "ai_adjust": -2,
+   "ai_note": "微型镍矿勘探商，资金风险高，流动性差。"
   },
   {
    "ticker": "ZIOC.L",
    "ai_view": "red_flag",
-   "ai_adjust": -10,
-   "ai_note": "刚果(布)Zanaga项目停滞十余年未建，持续烧钱且面临极高稀释风险。"
+   "ai_adjust": -7,
+   "ai_note": "刚果铁矿项目停滞多年，典型炒作壳公司。"
+  },
+  {
+   "ticker": "CMCL.L",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "津巴布韦政权与汇兑风险高，资产安全存隐患。"
   },
   {
    "ticker": "SLP.L",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "南非PGM价格疲软且电力与人工成本高企，利润空间受严重挤压。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "铂族金属价格承压，但南非运营相对稳定。"
   },
   {
    "ticker": "CAML.L",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "铜价回调拖累短期表现，但公司资产负债表健康且分红记录良好。"
+   "ai_note": "北马其顿铜矿运营良好，无特殊风险。"
   },
   {
    "ticker": "RSG.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "马里军政府修改矿业法并存在地缘冲突，Syama矿运营面临严峻政策风险。"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "金价上行受益，西非矿产组合稳健有动能。"
+  },
+  {
+   "ticker": "GGP.L",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "大市值标的，Havieron项目进展待验证。"
   },
   {
    "ticker": "ATYM.L",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "西班牙Riotinto矿运营稳健，但Touro项目面临当地环保审批阻力。"
+   "ai_adjust": 0,
+   "ai_note": "西班牙铜矿政治风险低，运营基本面稳健。"
+  },
+  {
+   "ticker": "ALTN.L",
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "单月暴跌22%，哈萨克斯坦治理风险暴露。"
   },
   {
    "ticker": "JLP.L",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "南非PGM行业寒冬叠加公司过往激进的资本运作，治理与流动性风险犹存。"
+   "ai_adjust": -3,
+   "ai_note": "微型PGM生产商，行业逆风下流动性堪忧。"
   },
   {
    "ticker": "PAF.L",
-   "ai_view": "neutral",
+   "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "尾矿回收业务提供成本护城河，但南非深部开采与宏观环境仍是隐患。"
-  },
-  {
-   "ticker": "ALTN.L",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "哈萨克斯坦Bakyrchik矿投产屡次延期，叠加卢布与坚戈汇率波动风险。"
-  },
-  {
-   "ticker": "GGP.L",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "核心资产Havieron已出售，目前处于现金壳或新项目探索期，缺乏明确催化剂。"
-  },
-  {
-   "ticker": "KEFI.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "埃塞俄比亚矿区受地方武装冲突威胁，安全与基础设施风险极高。"
+   "ai_note": "南非金矿运营挑战频出，产量不及预期。"
   },
   {
    "ticker": "THS.L",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "虽管理相对稳健，但南非电力短缺与PGM价格低迷仍压制盈利预期。"
+   "ai_note": "津巴布韦司法与汇兑风险持续压制估值。"
   },
   {
    "ticker": "AAZ.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "阿塞拜疆政府与公司存在长期税务与特许权争议，治理与政策风险极高。"
-  },
-  {
-   "ticker": "KOD.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -9,
-   "ai_note": "马里军政府政策极度不稳定，叠加锂价暴跌，项目推进与融资面临绝境。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "阿塞拜疆治理透明度低，历史争议不断。"
   },
   {
    "ticker": "TGA.L",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "煤炭现货价格支撑强劲现金流，但需警惕南非铁路运输瓶颈与ESG撤资。"
+   "ai_note": "煤炭ESG逆风但现金流尚可，中性看待。"
   },
   {
    "ticker": "EDV.L",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "正加速剥离布基纳法索高风险资产，但西非整体地缘与社区风险仍存。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "西非大型金矿商，基本面稳健无异常。"
+  },
+  {
+   "ticker": "KOD.L",
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "马里政变后矿业法趋严，勘探风险极高。"
   },
   {
    "ticker": "HOC.L",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "秘鲁社区抗议频发影响Pallancata矿运营，阿根廷宏观环境依然复杂。"
+   "ai_adjust": -2,
+   "ai_note": "秘鲁社区冲突频发，生产连续性受威胁。"
+  },
+  {
+   "ticker": "VALT.L",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "超大市值但回报平淡，需关注治理结构。"
   }
  ]
 }
