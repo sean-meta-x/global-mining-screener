@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T22:03Z",
+ "generated_at": "2026-12-07T22:04Z",
  "model": "qwen3.7-plus",
  "market": "za",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "MRF.JO",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "历史存审计与治理瑕疵，小市值流动性差，需警惕。"
+   "ai_note": "Glencore关联交易历史存疑，小盘铬矿治理风险被低估"
   },
   {
    "ticker": "KIO.JO",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "南非铁路物流瓶颈制约产量释放，中性看待。"
+   "ai_note": "Transnet物流瓶颈持续制约产量，量化模型未充分定价"
   },
   {
    "ticker": "APH.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "刚果(金)高品位锡矿运营稳健，无明显隐藏风险。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "刚果金管辖风险极高，锡价强势难抵政策不确定性"
   },
   {
    "ticker": "THA.JO",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "铬矿副产收益难掩铂族金属价格低迷的拖累。"
-  },
-  {
-   "ticker": "SLG.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微型煤炭股暴跌且流动性枯竭，存在退市或暴雷风险。"
+   "ai_adjust": -3,
+   "ai_note": "铂族金属结构性下行，南非运营风险叠加"
   },
   {
    "ticker": "SSW.JO",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "深井开采成本高企且面临工会压力，运营风险大。"
+   "ai_adjust": -4,
+   "ai_note": "债务高企且铂族金属低迷，多次融资稀释股东权益"
+  },
+  {
+   "ticker": "SLG.JO",
+   "ai_view": "red_flag",
+   "ai_adjust": -10,
+   "ai_note": "市值极小单月暴跌37%无公告，疑似流动性危机或内幕交易"
   },
   {
    "ticker": "JBL.JO",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "频繁进行复杂合资与配股，存在过度宣传与稀释风险。"
+   "ai_note": "大幅下跌无公告，历史上有激进融资稀释前科"
   },
   {
    "ticker": "IMP.JO",
-   "ai_view": "caution",
+   "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "铂族金属价格疲软叠加高运营成本，利润承压。"
+   "ai_note": "铂族金属行业逆风，但管理层相对稳健"
+  },
+  {
+   "ticker": "PAN.JO",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "金价强势下仍跑输，深部开采成本压力显现"
   },
   {
    "ticker": "ARI.JO",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "资产质量尚可，但难以完全抵御铂族金属周期下行。"
-  },
-  {
-   "ticker": "PAN.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "尾矿项目增长良好，但需警惕南非通胀推高成本。"
+   "ai_adjust": -2,
+   "ai_note": "Motsepe关联治理争议，铂族金属敞口拖累"
   },
   {
    "ticker": "EXX.JO",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "煤炭ESG压力但现金流稳健，管理层较可靠"
+  },
+  {
+   "ticker": "HAR.JO",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "动力煤短期现金流好，但长期面临ESG与融资困境。"
+   "ai_adjust": -3,
+   "ai_note": "历史高成本运营商，金价强势下仍下跌令人担忧"
+  },
+  {
+   "ticker": "TGA.JO",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "出口煤受益能源危机但长期结构性衰退"
   },
   {
    "ticker": "GFI.JO",
    "ai_view": "bullish",
    "ai_adjust": 2,
-   "ai_note": "资产全球分散，有效降低了南非单一管辖区风险。"
-  },
-  {
-   "ticker": "HAR.JO",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "南非地下金矿成本偏高，拖累整体利润率。"
-  },
-  {
-   "ticker": "TGA.JO",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "单一动力煤资产面临长期需求萎缩与ESG撤资风险。"
-  },
-  {
-   "ticker": "ANG.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "赴美上市利好流动性，但资产整合与执行风险犹存。"
-  },
-  {
-   "ticker": "DRD.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "地表尾矿回收风险低，但利润率薄且高度依赖金价。"
+   "ai_note": "全球资产分散风险低，金价上涨直接受益"
   },
   {
    "ticker": "VAL.JO",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "纯铂族金属资产在当前弱势周期中缺乏防御性。"
+   "ai_adjust": -3,
+   "ai_note": "新上市铂族金属公司缺乏业绩记录，行业逆风严重"
+  },
+  {
+   "ticker": "ANG.JO",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "运营转型进行中，市场对其执行力持观望态度"
+  },
+  {
+   "ticker": "DRD.JO",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "尾矿处理业务有限但稳定，金价强势下表现平平"
   },
   {
    "ticker": "NPH.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "虽为南非最低成本铂矿，但仍难逃行业周期波动。"
+   "ai_note": "铂族金属行业中管理较优，表现相对抗跌"
   },
   {
    "ticker": "MTU.JO",
    "ai_view": "red_flag",
    "ai_adjust": -10,
-   "ai_note": "微型股短期暴涨81%，典型庄股炒作，极度危险。"
+   "ai_note": "市值仅5千万暴涨82%无任何公告，典型微盘股炒作"
   },
   {
    "ticker": "ORN.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "未投产铜矿开发商，面临巨大的融资稀释与审批风险。"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "勘探阶段铜矿无产出，大幅下跌无消息或暗示钻探失利"
   }
  ]
 }
