@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-06T22:47Z",
+ "generated_at": "2026-12-07T22:48Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
   {
-   "ticker": "VIO.V",
+   "ticker": "MRZL.V",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "微型金矿勘探股量价背离，流动性存疑"
+   "ai_note": "微型稀土勘探商无新闻催化，融资稀释风险高"
+  },
+  {
+   "ticker": "VIO.V",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "小市值金矿勘探商零新闻，存在壳公司炒作风险"
   },
   {
    "ticker": "LIFT.V",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "锂矿勘探股评分高但月跌26%，疑似过时动量信号"
+   "ai_adjust": -3,
+   "ai_note": "锂矿板块整体走弱，公司无新催化，跌幅显著"
   },
   {
    "ticker": "MMY.V",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "Monument有历史治理问题，产量不稳需谨慎"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "金矿生产商动量正向，但无明确催化事件"
   },
   {
    "ticker": "THX.V",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型金矿生产商基本面稳健，无明显风险"
+   "ai_note": "塞内加尔金矿生产商运营稳定，估值合理"
   },
   {
    "ticker": "MJS.V",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "小型生产商月跌12%且无新闻，或有未披露问题"
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "市值仅7300万却标注为生产商，治理存疑"
   },
   {
    "ticker": "SBI.TO",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "Serabi巴西运营有治理前科，月跌16%需警惕"
+   "ai_adjust": -3,
+   "ai_note": "巴西运营挑战持续，股价大幅回调需警惕"
   },
   {
    "ticker": "OC.V",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "市值仅1400万零成交无新闻，壳公司风险极高"
+   "ai_adjust": -5,
+   "ai_note": "微型多元化勘探商业务模糊，壳公司风险极高"
   },
   {
    "ticker": "V.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微型铀矿股月跌32%无新闻，或已钻探失败或稀释"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "铀矿勘探商月跌超30%，无钻探结果催化"
   },
   {
    "ticker": "STGO.TO",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "蒙古国运营有地缘政策风险，月跌10%需关注"
-  },
-  {
-   "ticker": "STUD.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "名称含铀却归为金矿板块，微型股暴跌18%极可疑"
-  },
-  {
-   "ticker": "IPT.V",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "墨西哥矿业政策风险上升，股价横盘暂无催化"
-  },
-  {
-   "ticker": "CEXY.CN",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "CSE微型铜矿股月跌25%，推广稀释风险高"
-  },
-  {
-   "ticker": "IRV.CN",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "CSE微型金矿股月跌17%无新闻，警惕稀释"
-  },
-  {
-   "ticker": "AFM.V",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "刚果(金)运营有地缘风险，但为真实锡矿生产商"
-  },
-  {
-   "ticker": "MANU.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "名称含铀却归为金矿，微型股暴跌21%极可疑"
+   "ai_note": "蒙古国政治风险较高，股价持续走弱"
   },
   {
    "ticker": "YMC.CN",
    "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "微型勘探商跌幅近28%，信息透明度不足"
+  },
+  {
+   "ticker": "STUD.V",
+   "ai_view": "red_flag",
    "ai_adjust": -5,
-   "ai_note": "CSE微型金矿股月跌22%，无新闻需防稀释"
+   "ai_note": "公司名称含铀却标注金矿，数据错乱或存欺诈"
+  },
+  {
+   "ticker": "UTWO.V",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "微型铀矿勘探商零成交波动，流动性堪忧"
+  },
+  {
+   "ticker": "CEXY.CN",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "微型铜矿勘探商大幅下跌，缺乏实质进展"
+  },
+  {
+   "ticker": "IPT.V",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "墨西哥银矿生产商动量良好，运营尚可"
+  },
+  {
+   "ticker": "IRV.CN",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "微型金矿勘探商持续下跌，无实质催化"
+  },
+  {
+   "ticker": "AFM.V",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "刚果金管辖风险显著，锡矿价格波动大"
+  },
+  {
+   "ticker": "APM.TO",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "玻利维亚国有化风险高企，政策不确定性大"
   },
   {
    "ticker": "JUGR.V",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "微型金矿勘探股月跌14%，流动性差谨慎对待"
-  },
-  {
-   "ticker": "NVO.TO",
-   "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "Novo历史争议多，项目结果参差需谨慎"
+   "ai_note": "微型金矿勘探商跌幅显著，无钻探进展披露"
   },
   {
-   "ticker": "EMO.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -9,
-   "ai_note": "月暴跌45%却无新闻，极可能有未公开重大利空"
-  },
-  {
-   "ticker": "FVI.TO",
+   "ticker": "LAB.V",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "正规中型银金矿商，小幅回调无重大风险"
+   "ai_note": "纽芬兰勘探资产优质但缺乏近期催化剂"
   }
  ]
 }
