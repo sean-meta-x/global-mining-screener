@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-06T22:21Z",
+ "generated_at": "2026-12-07T22:23Z",
  "model": "qwen3.7-plus",
  "market": "cn",
  "items": [
   {
    "ticker": "000807.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "云南水电依赖度高，枯水期限电风险压制铝产能利用率"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "量化高分但月跌16%，铝板块整体回调，无特殊催化"
   },
   {
    "ticker": "000933.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "煤电铝双主业同步承压，跌幅远超板块均值需警惕"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "神火股份经营稳定，无近期负面消息，板块跟随调整"
   },
   {
    "ticker": "601001.SS",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "跌幅温和，山西国企煤矿基本面尚可"
+   "ai_adjust": 0,
+   "ai_note": "晋控煤业为山西国企，运营平稳，无异常信号"
   },
   {
    "ticker": "601600.SS",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "中铝历史资本配置效率低，国企治理折价持续"
+   "ai_adjust": -2,
+   "ai_note": "中铝作为央企效率偏低，历史治理溢价有限，估值承压"
   },
   {
    "ticker": "002532.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "内陆产能电力成本劣势明显，跌幅大于同行"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "天山铝业一体化布局完整，无重大风险暴露"
   },
   {
    "ticker": "600546.SS",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "跌幅在煤炭板块正常范围内，无特殊风险"
+   "ai_adjust": 0,
+   "ai_note": "山西煤炭国际体量偏小，流动性一般但无硬伤"
   },
   {
    "ticker": "601101.SS",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "跌幅略超煤炭板块均值，中小市值流动性偏弱"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "昊华能源为京能旗下煤企，经营正常无异常"
   },
   {
    "ticker": "002466.SZ",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "收购SQM背负巨额债务，锂价暴跌下偿债压力极大"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "天齐锂业收购SQM后债务负担重，锂价下行周期压力大"
   },
   {
    "ticker": "600971.SS",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "跌幅超煤炭板块均值，中小煤矿经营压力上升"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "恒源煤电体量较小，无近期重大事件"
   },
   {
    "ticker": "601898.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型央企煤炭抗跌性强，基本面稳健"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "中煤能源月涨1.6%逆势走强，央企估值重塑逻辑延续"
   },
   {
    "ticker": "002128.SZ",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "跌幅在煤炭板块正常区间，露天矿成本优势仍在"
-  },
-  {
-   "ticker": "600595.SS",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "全板块跌幅最大，历史财务困境与治理问题频发"
+   "ai_adjust": 0,
+   "ai_note": "霍林河露天煤业运营稳定，跌幅有限显示韧性"
   },
   {
    "ticker": "600219.SS",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "南山铝产业链完整，跌幅随板块正常回调"
+   "ai_adjust": 0,
+   "ai_note": "南山铝业产业链完整，航空板材高端化进展正常"
+  },
+  {
+   "ticker": "600595.SS",
+   "ai_view": "red_flag",
+   "ai_adjust": -4,
+   "ai_note": "中孚实业月跌近19%，历史有财务困境记录，需警惕"
   },
   {
    "ticker": "002192.SZ",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "转型锂业体量偏小，行业下行期执行力存疑"
+   "ai_adjust": -3,
+   "ai_note": "融捷股份月跌22%领跌，小市值锂矿波动大且流动性差"
+  },
+  {
+   "ticker": "600508.SS",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "上海大屯能源为中煤子公司，经营平稳"
   },
   {
    "ticker": "601225.SS",
    "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "煤炭板块唯一正收益，龙头溢价与高分红凸显"
-  },
-  {
-   "ticker": "002379.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "全球最大民营铝企但关联交易与治理争议不断"
-  },
-  {
-   "ticker": "600508.SS",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "跌幅超煤炭板块均值，中小市值资源矿关注持续性"
+   "ai_adjust": 2,
+   "ai_note": "陕煤月涨8.9%动量最强，高分红逻辑持续获资金认可"
   },
   {
    "ticker": "600490.SS",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "海外收购屡次失败，公司治理与信披记录堪忧"
+   "ai_adjust": -4,
+   "ai_note": "鹏欣资源历史有治理争议和监管问询，铜矿项目存不确定性"
+  },
+  {
+   "ticker": "002379.SZ",
+   "ai_view": "neutral",
+   "ai_adjust": 1,
+   "ai_note": "中国宏桥全球最大铝企，低估值有安全边际"
   },
   {
    "ticker": "601699.SS",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "跌幅随煤炭板块正常波动，无突出风险信号"
+   "ai_adjust": 0,
+   "ai_note": "潞安环能喷吹煤龙头，经营稳健无异常"
   },
   {
    "ticker": "601899.SS",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "紫金基本面优质多元，但跌幅偏大或隐含海外矿风险"
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "紫金矿业为全球级矿企，金价高位回调提供布局机会"
   }
  ]
 }
