@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:50Z",
+ "generated_at": "2026-12-08T21:50Z",
  "model": "qwen3.7-plus",
  "market": "us",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "JAGU",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "微盘铀矿股暴跌且无新闻，警惕隐性稀释或流动性陷阱。"
+   "ai_note": "微型铀矿勘探股流动性差，缺乏实质资产支撑，存在高度稀释风险。"
   },
   {
    "ticker": "IONR",
    "ai_view": "caution",
-   "ai_adjust": -6,
-   "ai_note": "Rhyolite Ridge项目许可受阻且资金存疑，量化评分虚高。"
+   "ai_adjust": -4,
+   "ai_note": "锂矿开发商Rhyolite Ridge项目面临严重环保审批延迟与成本超支。"
   },
   {
    "ticker": "REA",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "单月暴跌近半且无消息，极可能遭遇钻探失败或紧急融资。"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "稀土勘探股暴跌，缺乏可行性研究支撑，面临严峻的环保审批与融资风险。"
   },
   {
-   "ticker": "FNUC",
+   "ticker": "ALOY",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "微型铀矿股持续阴跌无公告，需防范壳公司炒作后遗症。"
+   "ai_adjust": -3,
+   "ai_note": "稀土开发商存在过度营销嫌疑，公司治理与项目实际推进进度存疑。"
   },
   {
    "ticker": "FSM",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "中型银矿商基本面尚可，但近期产区运营扰动被量化忽略。"
+   "ai_adjust": 0,
+   "ai_note": "中型白银生产商基本面稳健，但短期产量指引与成本压力限制了上涨空间。"
   },
   {
    "ticker": "CMCL",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "津巴布韦主权风险与电力短缺隐患，量化模型未能充分定价。"
+   "ai_adjust": -2,
+   "ai_note": "津巴布韦金矿商虽有稳定分红，但面临较高的主权风险与外汇管制隐患。"
+  },
+  {
+   "ticker": "FNUC",
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "微型铀矿勘探股名称具炒作嫌疑，缺乏核心资产与实质性钻探成果。"
   },
   {
    "ticker": "ELVR",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "锂矿开发商被误标为生产商，且行业整体面临锂价低迷压力。"
+   "ai_note": "量化模型将其误判为生产商，实为早期勘探股，存在数据错误与流动性风险。"
   },
   {
    "ticker": "GRML",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "无利好却暴涨两成，典型微盘股流动性溢价或炒作拉升。"
-  },
-  {
-   "ticker": "ALOY",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "稀土开发商单月重挫且无公告，暗示资金链紧张或项目延期。"
+   "ai_adjust": -4,
+   "ai_note": "格陵兰岛采矿面临极高的政治与环保监管风险，反采矿情绪可能阻碍项目推进。"
   },
   {
    "ticker": "BVN",
    "ai_view": "caution",
-   "ai_adjust": -6,
-   "ai_note": "秘鲁社区阻工风险高企且成本失控，量化评分严重脱离基本面。"
+   "ai_adjust": -3,
+   "ai_note": "秘鲁大型矿企负债率偏高，且近期面临社区抗议与运营成本上升压力。"
   },
   {
    "ticker": "LAC",
-   "ai_view": "red_flag",
-   "ai_adjust": -9,
-   "ai_note": "Thacker Pass项目面临严峻许可诉讼与资金缺口，评分严重失真。"
-  },
-  {
-   "ticker": "AABB",
-   "ai_view": "red_flag",
-   "ai_adjust": -10,
-   "ai_note": "典型炒作型微盘股，实际黄金产量存疑，治理与信披风险极高。"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "虽有大厂资金背书，但Thacker Pass项目资本开支巨大，债务负担与执行风险高。"
   },
   {
    "ticker": "NMG",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "魁北克石墨项目遭遇强烈环保抵制且融资困难，前景堪忧。"
+   "ai_adjust": -3,
+   "ai_note": "电池级石墨开发商面临严峻的融资缺口与下游客户承购协议落地不及预期的风险。"
+  },
+  {
+   "ticker": "AABB",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "典型的微盘仙股与炒作标的，所谓生产商名不副实，存在极高的本金永久损失风险。"
   },
   {
    "ticker": "SQM",
-   "ai_view": "neutral",
-   "ai_adjust": -3,
-   "ai_note": "智利锂矿国有化政策阴影笼罩，量化未充分计入长期政策风险。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "面临智利政府锂资源国有化政策压制，且公司内部存在严重的家族治理与合规风险。"
   },
   {
    "ticker": "OGC",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "基本面稳健但部分矿区品位波动，量化评分合理无需大幅调整。"
+   "ai_adjust": -1,
+   "ai_note": "整体运营稳健，但菲律宾Didipio矿区的社区关系与长期采矿许可续期存在隐患。"
   },
   {
    "ticker": "NB",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "十年未建成的铌稀土项目，资金消耗巨大且存在严重稀释风险。"
+   "ai_adjust": -7,
+   "ai_note": "项目拖延十余年未投产，长期依赖股权融资导致严重稀释，管理层执行力存疑。"
   },
   {
    "ticker": "SLI",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "阿肯色州提锂项目进度滞后且资本开支巨大，行业逆风明显。"
+   "ai_adjust": -3,
+   "ai_note": "DLE技术商业化验证不足，核心合作伙伴退出导致项目推进与资金链存疑。"
   },
   {
    "ticker": "ITRG",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "单月跌幅超两成，Idaho项目许可延期风险被市场重新定价。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "核心矿山推进顺利，但量化模型将其误判为PGM，实际为金银矿，需修正行业标签。"
   },
   {
    "ticker": "KGC",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "大熊项目并购增厚储量且运营强劲，量化评分略显保守。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "管理层资本配置优秀，但核心资产位于毛里塔尼亚，存在一定地缘政治风险溢价。"
   },
   {
    "ticker": "IMPUY",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "铂族金属价格低迷致公司被迫关停矿井，量化评分严重脱离现实。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "南非与津巴布韦深部开采面临电力短缺与成本飙升，且铂族金属价格疲软压制盈利。"
   }
  ]
 }
