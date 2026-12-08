@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T22:48Z",
+ "generated_at": "2026-12-08T22:48Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "MRZL.V",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "微型稀土勘探商无新闻催化，融资稀释风险高"
+   "ai_note": "稀土微型勘探股流动性差且无实质进展，量化高分或为过拟合。"
   },
   {
    "ticker": "VIO.V",
-   "ai_view": "caution",
+   "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "小市值金矿勘探商零新闻，存在壳公司炒作风险"
+   "ai_note": "微型金矿勘探股缺乏近期催化剂，下跌反映市场情绪降温。"
   },
   {
    "ticker": "LIFT.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "锂矿板块整体走弱，公司无新催化，跌幅显著"
+   "ai_adjust": -4,
+   "ai_note": "锂矿勘探股遭遇板块抛售，量化模型未能捕捉行业基本面恶化。"
   },
   {
    "ticker": "MMY.V",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "金矿生产商动量正向，但无明确催化事件"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "作为生产商跌幅异常，需警惕潜在的矿山运营或成本超支风险。"
+  },
+  {
+   "ticker": "MJS.V",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "微型生产商流动性匮乏，量化高分可能源于短期资金操纵。"
   },
   {
    "ticker": "THX.V",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "塞内加尔金矿生产商运营稳定，估值合理"
-  },
-  {
-   "ticker": "MJS.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "市值仅7300万却标注为生产商，治理存疑"
+   "ai_adjust": -1,
+   "ai_note": "塞古拉金矿运营平稳，轻微回调属正常市场波动，无需过度担忧。"
   },
   {
    "ticker": "SBI.TO",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "巴西运营挑战持续，股价大幅回调需警惕"
-  },
-  {
-   "ticker": "OC.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "微型多元化勘探商业务模糊，壳公司风险极高"
+   "ai_adjust": -4,
+   "ai_note": "生产商单月暴跌逾两成，暗示可能存在未公开的运营或品位问题。"
   },
   {
    "ticker": "V.V",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "铀矿勘探商月跌超30%，无钻探结果催化"
+   "ai_note": "微型铀矿勘探股跌幅巨大，需防范融资稀释及项目停滞风险。"
   },
   {
    "ticker": "STGO.TO",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "蒙古国政治风险较高，股价持续走弱"
+   "ai_adjust": -4,
+   "ai_note": "生产商遭遇大幅抛售，可能面临蒙古当地政策或运营层面的隐患。"
   },
   {
    "ticker": "YMC.CN",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型勘探商跌幅近28%，信息透明度不足"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "CSE微型壳股特征明显，无量暴跌极大概率是流动性枯竭或庄家撤退。"
   },
   {
    "ticker": "STUD.V",
    "ai_view": "red_flag",
    "ai_adjust": -5,
-   "ai_note": "公司名称含铀却标注金矿，数据错乱或存欺诈"
+   "ai_note": "名称与业务分类矛盾且市值极低，存在严重的信息不透明与炒作嫌疑。"
+  },
+  {
+   "ticker": "IPT.V",
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "白银生产商随贵金属板块回调，基本面未见明显恶化迹象。"
   },
   {
    "ticker": "UTWO.V",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "微型铀矿勘探商零成交波动，流动性堪忧"
+   "ai_note": "微型铀矿股缺乏实质进展，量化高分难以掩盖其极高的资金链风险。"
   },
   {
    "ticker": "CEXY.CN",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型铜矿勘探商大幅下跌，缺乏实质进展"
-  },
-  {
-   "ticker": "IPT.V",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "墨西哥银矿生产商动量良好，运营尚可"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "CSE微型铜矿股单月暴跌超三成，典型的炒作后流动性崩盘特征。"
   },
   {
    "ticker": "IRV.CN",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型金矿勘探商持续下跌，无实质催化"
+   "ai_adjust": -4,
+   "ai_note": "CSE微型金矿股交投清淡，量化模型极易被少量异常交易数据误导。"
   },
   {
    "ticker": "AFM.V",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "刚果金管辖风险显著，锡矿价格波动大"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "中型锡矿生产商估值合理，小幅回调受大宗商品周期影响，基本面稳健。"
   },
   {
    "ticker": "APM.TO",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "玻利维亚国有化风险高企，政策不确定性大"
+   "ai_adjust": -5,
+   "ai_note": "玻利维亚矿山面临极高的社区与政策风险，暴跌反映市场对主权风险的重新定价。"
+  },
+  {
+   "ticker": "LAB.V",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "微型勘探股走势平稳，缺乏明确催化剂，维持中性观望态度。"
   },
   {
    "ticker": "JUGR.V",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "微型金矿勘探商跌幅显著，无钻探进展披露"
+   "ai_note": "微型金矿勘探股持续阴跌，需警惕后续可能发布的融资稀释公告。"
   },
   {
-   "ticker": "LAB.V",
+   "ticker": "NVO.TO",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "纽芬兰勘探资产优质但缺乏近期催化剂"
+   "ai_adjust": 1,
+   "ai_note": "唯一逆势上涨的微型股，但需防范游资短期炒作后的剧烈回撤风险。"
   }
  ]
 }
