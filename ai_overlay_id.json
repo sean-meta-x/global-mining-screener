@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-07T22:10Z",
+ "generated_at": "2026-12-08T22:08Z",
  "model": "qwen3.7-plus",
  "market": "id",
  "items": [
   {
    "ticker": "TINS.JK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "国有锡企受出口配额及ESG合规困扰，政策风险被量化忽略。"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "国企效率偏低且受锡出口政策扰动，估值难有溢价。"
   },
   {
    "ticker": "IFSH.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "镍价低迷期中小盘镍企缺乏催化剂，基本面平稳无突出风险。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "小市值镍矿企流动性差，需警惕隐性治理与环保合规风险。"
   },
   {
    "ticker": "KKGI.JK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "短期涨幅过大且无实质利好支撑，警惕流动性折价与资金炒作。"
+   "ai_adjust": -3,
+   "ai_note": "近期涨幅过大，中小煤企常存关联交易与激进扩张隐患。"
   },
   {
    "ticker": "MBAP.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型煤炭生产商，基本面与行业同步，无显著治理或运营异常。"
+   "ai_note": "基本面稳健但缺乏催化剂，煤炭板块整体受ESG资金压制。"
   },
   {
    "ticker": "AADI.JK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "刚自Adaro分拆，独立运营历史短且存在关联交易与治理隐忧。"
+   "ai_adjust": -3,
+   "ai_note": "刚从ADRO分拆上市，业务边界与关联交易清晰度仍需观察。"
   },
   {
    "ticker": "MCOL.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "煤炭主业稳健，市值适中，量化得分合理反映其当前基本面。"
+   "ai_note": "产能释放稳定，但作为传统煤企缺乏绿色转型的估值溢价。"
+  },
+  {
+   "ticker": "PTBA.JK",
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "国企高股息标的，现金流极佳，量化模型低估了其分红防御价值。"
   },
   {
    "ticker": "BSSR.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "传统煤炭开采商，运营稳定，无明显的许可证或稀释风险。"
+   "ai_note": "治理结构在私企中较规范，但煤炭长周期下行限制了向上弹性。"
   },
   {
    "ticker": "HRUM.JK",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "向镍及新能源转型资本开支大，项目落地与许可进度存在不确定性。"
-  },
-  {
-   "ticker": "PTBA.JK",
-   "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "国企背景分红稳定，但受国内煤炭保供政策压制，估值弹性有限。"
-  },
-  {
-   "ticker": "SMGA.JK",
-   "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "极小市值镍企流动性极差，大股东质押或治理瑕疵风险远超量化评分。"
+   "ai_note": "镍转型战略明确，但RKEF产能过剩导致新业务短期难贡献利润。"
   },
   {
    "ticker": "NCKL.JK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "镍价深陷周期底部，高成本冶炼厂面临利润挤压，量化未反映商品暴跌。"
+   "ai_adjust": -4,
+   "ai_note": "印尼镍产能严重过剩导致价格低迷，量化模型未充分计入供需恶化。"
+  },
+  {
+   "ticker": "SMGA.JK",
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "极小市值镍企，财务透明度低，极易受资金操纵及稀释风险。"
   },
   {
    "ticker": "ADRO.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "资产重组后聚焦绿能与铝，概念溢价已部分兑现，需观察实际业绩。"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "剥离煤炭后聚焦铝镍，绿色金属转型逻辑顺畅，具备重估潜力。"
   },
   {
    "ticker": "DKFT.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "镍矿生产商，近期反弹属行业超跌修复，无重大基本面恶化信号。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "镍价承压下中小矿企抗风险能力弱，需警惕成本超支与现金流断裂。"
   },
   {
    "ticker": "ITMG.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "泰国资背景，高股息特征明显，但长期面临煤炭需求衰退的结构性压力。"
+   "ai_note": "母公司Banpu支持且分红慷慨，但煤炭资产老化及ESG排斥限制估值。"
   },
   {
    "ticker": "DWGL.JK",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "小盘煤炭股短期异动缺乏基本面支撑，高度疑似庄股炒作与流动性陷阱。"
+   "ai_note": "短期异常拉升，小市值煤企常伴随庄家控盘与基本面脱节的炒作风险。"
   },
   {
    "ticker": "GEMS.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "煤炭资产质量尚可，估值合理，无明显的环保或许可证违规风险。"
+   "ai_note": "产量增长确定性强，但高度依赖单一矿区，缺乏资产多元化的护城河。"
   },
   {
    "ticker": "NICL.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "锡矿小盘股，走势跟随国际锡价，无突出的公司治理或稀释负面。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "锡价波动剧烈且公司体量小，量化动量得分可能掩盖了流动性枯竭风险。"
   },
   {
    "ticker": "ANTM.JK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "国企治理效率偏低，且镍业务受印尼出口政策及全球镍价低迷双重压制。"
+   "ai_adjust": -3,
+   "ai_note": "承担政府保供任务牺牲部分利润，HPAL项目延期风险被模型低估。"
   },
   {
    "ticker": "INDY.JK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "激进转型新能源导致资本开支剧增，主业煤炭现金流承压，转型存疑。"
+   "ai_note": "激进转型新能源导致资本开支巨大，短期自由现金流承压拖累估值。"
   },
   {
    "ticker": "TOBA.JK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "借绿能转型概念短期遭资金爆炒，实际新能源业务利润贡献微乎其微。"
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "频繁激进并购推高负债率，近期暴涨多为资金炒作，基本面难以支撑。"
   }
  ]
 }
