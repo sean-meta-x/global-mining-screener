@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T22:04Z",
+ "generated_at": "2026-12-08T22:04Z",
  "model": "qwen3.7-plus",
  "market": "za",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "MRF.JO",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "Glencore关联交易历史存疑，小盘铬矿治理风险被低估"
+   "ai_note": "曾经历商业救援和BEE纠纷，公司治理存在隐患。"
   },
   {
    "ticker": "KIO.JO",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "Transnet物流瓶颈持续制约产量，量化模型未充分定价"
+   "ai_adjust": 0,
+   "ai_note": "铁矿石价格走弱抵消了高股息优势，表现中规中矩。"
   },
   {
    "ticker": "APH.JO",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "刚果金管辖风险极高，锡价强势难抵政策不确定性"
+   "ai_adjust": -2,
+   "ai_note": "刚果(金)管辖权风险及物流瓶颈未在估值中体现。"
   },
   {
    "ticker": "THA.JO",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "铂族金属结构性下行，南非运营风险叠加"
-  },
-  {
-   "ticker": "SSW.JO",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "债务高企且铂族金属低迷，多次融资稀释股东权益"
+   "ai_adjust": -2,
+   "ai_note": "铂族金属价格低迷叠加南非高昂运营成本，承压明显。"
   },
   {
    "ticker": "SLG.JO",
    "ai_view": "red_flag",
-   "ai_adjust": -10,
-   "ai_note": "市值极小单月暴跌37%无公告，疑似流动性危机或内幕交易"
+   "ai_adjust": -8,
+   "ai_note": "微盘股单月暴跌近四成，存在严重流动性或经营危机。"
+  },
+  {
+   "ticker": "SSW.JO",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "美国铂矿减值及南非劳资关系风险拖累整体表现。"
   },
   {
    "ticker": "JBL.JO",
-   "ai_view": "caution",
+   "ai_view": "red_flag",
    "ai_adjust": -5,
-   "ai_note": "大幅下跌无公告，历史上有激进融资稀释前科"
+   "ai_note": "频繁融资稀释股东权益，管理层过度营销需警惕。"
   },
   {
    "ticker": "IMP.JO",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "铂族金属行业逆风，但管理层相对稳健"
-  },
-  {
-   "ticker": "PAN.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "金价强势下仍跑输，深部开采成本压力显现"
+   "ai_adjust": -1,
+   "ai_note": "管理层稳健但难以完全抵御铂族金属价格下行周期。"
   },
   {
    "ticker": "ARI.JO",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "Motsepe关联治理争议，铂族金属敞口拖累"
+   "ai_adjust": 1,
+   "ai_note": "资产多元化且内部人利益高度一致，具备一定防御性。"
+  },
+  {
+   "ticker": "PAN.JO",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "金价上涨红利被高昂的地下开采成本部分抵消。"
   },
   {
    "ticker": "EXX.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "煤炭ESG压力但现金流稳健，管理层较可靠"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "煤炭业务提供强劲现金流，正稳步向绿色金属转型。"
   },
   {
    "ticker": "HAR.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "历史高成本运营商，金价强势下仍下跌令人担忧"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "维持成本较高且巴布亚新几内亚资产存在地缘风险。"
   },
   {
    "ticker": "TGA.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "出口煤受益能源危机但长期结构性衰退"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "动力煤需求面临结构性下滑，长期上行空间受限。"
   },
   {
    "ticker": "GFI.JO",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "全球资产分散风险低，金价上涨直接受益"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "产量增长前景良好，但需警惕多地区地缘政治风险。"
   },
   {
    "ticker": "VAL.JO",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "新上市铂族金属公司缺乏业绩记录，行业逆风严重"
+   "ai_adjust": -2,
+   "ai_note": "新上市的铂矿分拆公司正面临严峻的行业逆风。"
   },
   {
    "ticker": "ANG.JO",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "运营转型进行中，市场对其执行力持观望态度"
-  },
-  {
-   "ticker": "DRD.JO",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "尾矿处理业务有限但稳定，金价强势下表现平平"
+   "ai_adjust": 0,
+   "ai_note": "强劲金价被复杂的全球矿区管辖权风险所抵消。"
   },
   {
    "ticker": "NPH.JO",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "铂族金属行业中管理较优，表现相对抗跌"
+   "ai_adjust": 1,
+   "ai_note": "作为最低成本铂矿商具优势，但仍受金属价格拖累。"
+  },
+  {
+   "ticker": "DRD.JO",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "尾矿处理业务利润率微薄，对通胀和成本极度敏感。"
   },
   {
    "ticker": "MTU.JO",
    "ai_view": "red_flag",
-   "ai_adjust": -10,
-   "ai_note": "市值仅5千万暴涨82%无任何公告，典型微盘股炒作"
+   "ai_adjust": -8,
+   "ai_note": "市值极小且单月暴涨四成，高度疑似缺乏流动性的炒作。"
   },
   {
-   "ticker": "ORN.JO",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "勘探阶段铜矿无产出，大幅下跌无消息或暗示钻探失利"
+   "ticker": "BHG.JO",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "超级大盘股具备安全性，但铁矿石疲软限制了涨幅。"
   }
  ]
 }
