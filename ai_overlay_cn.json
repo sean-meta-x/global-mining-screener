@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-07T22:23Z",
+ "generated_at": "2026-12-08T22:23Z",
  "model": "qwen3.7-plus",
  "market": "cn",
  "items": [
   {
    "ticker": "000807.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "量化高分但月跌16%，铝板块整体回调，无特殊催化"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "云南枯水期限电风险常被量化模型低估，需防范季节性减产。"
   },
   {
    "ticker": "000933.SZ",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "神火股份经营稳定，无近期负面消息，板块跟随调整"
+   "ai_adjust": -1,
+   "ai_note": "煤电铝一体化优势已兑现，缺乏新催化，周期下行时利润弹性转负。"
   },
   {
    "ticker": "601001.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "晋控煤业为山西国企，运营平稳，无异常信号"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "山西煤矿安监趋严可能影响产量，且长协煤价中枢下移压制盈利。"
   },
   {
    "ticker": "601600.SS",
-   "ai_view": "caution",
+   "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "中铝作为央企效率偏低，历史治理溢价有限，估值承压"
+   "ai_note": "历史包袱较重且资产负债率偏高，氧化铝涨价挤压电解铝利润。"
   },
   {
    "ticker": "002532.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "天山铝业一体化布局完整，无重大风险暴露"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "国内产能触顶，印尼氧化铝项目面临海外政策及地缘政治不确定性。"
   },
   {
    "ticker": "600546.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "山西煤炭国际体量偏小，流动性一般但无硬伤"
-  },
-  {
-   "ticker": "601101.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "昊华能源为京能旗下煤企，经营正常无异常"
+   "ai_adjust": -1,
+   "ai_note": "业绩对煤价敏感度高，煤价中枢下移可能削弱其高股息吸引力。"
   },
   {
    "ticker": "002466.SZ",
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "锂价暴跌叠加巨额并购债务，财务费用高企，现金流与盈利承压极大。"
+  },
+  {
+   "ticker": "601101.SS",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "天齐锂业收购SQM后债务负担重，锂价下行周期压力大"
+   "ai_adjust": -4,
+   "ai_note": "历史存在信披违规及财务数据更正等治理瑕疵，需警惕合规风险。"
   },
   {
    "ticker": "600971.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "恒源煤电体量较小，无近期重大事件"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "主力矿井面临资源枯竭与老化问题，产量增长乏力且开采成本上升。"
   },
   {
    "ticker": "601898.SS",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "中煤能源月涨1.6%逆势走强，央企估值重塑逻辑延续"
-  },
-  {
-   "ticker": "002128.SZ",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "霍林河露天煤业运营稳定，跌幅有限显示韧性"
-  },
-  {
-   "ticker": "600219.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "南山铝业产业链完整，航空板材高端化进展正常"
+   "ai_note": "煤化工业务拖累整体利润率，但长协比例高，业绩确定性与抗跌性强。"
   },
   {
    "ticker": "600595.SS",
    "ai_view": "red_flag",
-   "ai_adjust": -4,
-   "ai_note": "中孚实业月跌近19%，历史有财务困境记录，需警惕"
+   "ai_adjust": -5,
+   "ai_note": "缺乏上游铝土矿资源导致成本劣势，且资产负债率高、盈利能力弱。"
+  },
+  {
+   "ticker": "600219.SS",
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "航空汽车板高端产能释放，印尼氧化铝项目提供低成本资源保障。"
+  },
+  {
+   "ticker": "002128.SZ",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "新能源转型资本开支较大，煤炭主业利润需持续补贴绿电项目建设。"
   },
   {
    "ticker": "002192.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "融捷股份月跌22%领跌，小市值锂矿波动大且流动性差"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "甲基卡矿山复产及扩产进度屡次不及预期，存在严重的产能落地风险。"
   },
   {
    "ticker": "600508.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "上海大屯能源为中煤子公司，经营平稳"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "华东老矿井开采深度大导致成本偏高，且面临较大的新能源转型压力。"
   },
   {
    "ticker": "601225.SS",
    "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "陕煤月涨8.9%动量最强，高分红逻辑持续获资金认可"
+   "ai_adjust": 3,
+   "ai_note": "主业成本优势极强且分红慷慨，新能源投资布局带来额外收益弹性。"
   },
   {
    "ticker": "600490.SS",
    "ai_view": "red_flag",
-   "ai_adjust": -4,
-   "ai_note": "鹏欣资源历史有治理争议和监管问询，铜矿项目存不确定性"
+   "ai_adjust": -8,
+   "ai_note": "海外矿山治理混乱，历史上频发业绩变脸与资产减值，合规风险极高。"
   },
   {
    "ticker": "002379.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "中国宏桥全球最大铝企，低估值有安全边际"
-  },
-  {
-   "ticker": "601699.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "潞安环能喷吹煤龙头，经营稳健无异常"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "魏桥系关联交易频繁，业务独立性存疑，需警惕利益输送与利润挤压。"
   },
   {
    "ticker": "601899.SS",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "紫金矿业为全球级矿企，金价高位回调提供布局机会"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "估值处于历史高位，且海外核心矿山面临地缘政治与社区干扰风险。"
+  },
+  {
+   "ticker": "000983.SZ",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "地产下行拖累钢铁需求，焦煤价格中枢面临长期下移的结构性风险。"
   }
  ]
 }
