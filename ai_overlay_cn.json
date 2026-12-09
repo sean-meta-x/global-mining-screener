@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-08T22:23Z",
+ "generated_at": "2026-12-09T22:23Z",
  "model": "qwen3.7-plus",
  "market": "cn",
  "items": [
   {
    "ticker": "000807.SZ",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "云南枯水期限电风险常被量化模型低估，需防范季节性减产。"
+   "ai_adjust": -2,
+   "ai_note": "高分却大跌，铝价走弱叠加治理隐忧"
   },
   {
    "ticker": "000933.SZ",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "煤电铝一体化优势已兑现，缺乏新催化，周期下行时利润弹性转负。"
-  },
-  {
-   "ticker": "601001.SS",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "山西煤矿安监趋严可能影响产量，且长协煤价中枢下移压制盈利。"
+   "ai_adjust": 0,
+   "ai_note": "煤电铝一体化，随板块调整无特殊风险"
   },
   {
    "ticker": "601600.SS",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "历史包袱较重且资产负债率偏高，氧化铝涨价挤压电解铝利润。"
+   "ai_adjust": -1,
+   "ai_note": "国企效率偏低、负债率高，估值长期承压"
+  },
+  {
+   "ticker": "601001.SS",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "焦煤价格平稳，量价无明显异动"
   },
   {
    "ticker": "002532.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "国内产能触顶，印尼氧化铝项目面临海外政策及地缘政治不确定性。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "新疆低电价优势稳固，随板块波动"
   },
   {
    "ticker": "600546.SS",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "业绩对煤价敏感度高，煤价中枢下移可能削弱其高股息吸引力。"
+   "ai_adjust": 0,
+   "ai_note": "动力煤基本面平稳，无特殊催化"
   },
   {
    "ticker": "002466.SZ",
-   "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "锂价暴跌叠加巨额并购债务，财务费用高企，现金流与盈利承压极大。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "锂价低迷且收购SQM遗留高负债风险"
   },
   {
    "ticker": "601101.SS",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "历史存在信披违规及财务数据更正等治理瑕疵，需警惕合规风险。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "小市值动力煤，流动性一般但无硬伤"
   },
   {
    "ticker": "600971.SS",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "主力矿井面临资源枯竭与老化问题，产量增长乏力且开采成本上升。"
+   "ai_note": "小市值月跌近13%，流动性与基本面存疑"
   },
   {
    "ticker": "601898.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "煤化工业务拖累整体利润率，但长协比例高，业绩确定性与抗跌性强。"
+   "ai_note": "央企煤炭龙头，逆市微涨防御性尚可"
   },
   {
    "ticker": "600595.SS",
    "ai_view": "red_flag",
    "ai_adjust": -5,
-   "ai_note": "缺乏上游铝土矿资源导致成本劣势，且资产负债率高、盈利能力弱。"
+   "ai_note": "铝板带月跌逾14%，成本与盈利结构恶化"
+  },
+  {
+   "ticker": "002192.SZ",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "锂盐月跌超15%，行业下行叠加小市值风险"
   },
   {
    "ticker": "600219.SS",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "航空汽车板高端产能释放，印尼氧化铝项目提供低成本资源保障。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "铝加工龙头抗跌，基本面相对稳健"
   },
   {
    "ticker": "002128.SZ",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "新能源转型资本开支较大，煤炭主业利润需持续补贴绿电项目建设。"
-  },
-  {
-   "ticker": "002192.SZ",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "甲基卡矿山复产及扩产进度屡次不及预期，存在严重的产能落地风险。"
+   "ai_adjust": 0,
+   "ai_note": "蒙东褐煤长协稳定，逆市持平"
   },
   {
    "ticker": "600508.SS",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "华东老矿井开采深度大导致成本偏高，且面临较大的新能源转型压力。"
+   "ai_note": "小市值煤炭月跌近10%，关注现金流"
+  },
+  {
+   "ticker": "600490.SS",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "铜价回调叠加历史并购治理争议"
+  },
+  {
+   "ticker": "002379.SZ",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "民营铝龙头成本优势明显，随板块调整"
   },
   {
    "ticker": "601225.SS",
    "ai_view": "bullish",
    "ai_adjust": 3,
-   "ai_note": "主业成本优势极强且分红慷慨，新能源投资布局带来额外收益弹性。"
+   "ai_note": "煤炭龙头月涨逾10%，量价动能强劲"
   },
   {
-   "ticker": "600490.SS",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "海外矿山治理混乱，历史上频发业绩变脸与资产减值，合规风险极高。"
-  },
-  {
-   "ticker": "002379.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "魏桥系关联交易频繁，业务独立性存疑，需警惕利益输送与利润挤压。"
+   "ticker": "601699.SS",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "潞安环能喷吹煤稳定，无特殊催化"
   },
   {
    "ticker": "601899.SS",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "估值处于历史高位，且海外核心矿山面临地缘政治与社区干扰风险。"
-  },
-  {
-   "ticker": "000983.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "地产下行拖累钢铁需求，焦煤价格中枢面临长期下移的结构性风险。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "金铜龙头获利回吐，长期逻辑未破坏"
   }
  ]
 }
