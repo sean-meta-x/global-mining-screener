@@ -1,66 +1,66 @@
 {
- "generated_at": "2026-12-09T21:37Z",
+ "generated_at": "2026-12-10T21:36Z",
  "model": "qwen3.7-plus",
  "outlook": {
   "Gold": {
    "multiplier": 1.1,
-   "note": "Central bank buying and rate cut expectations offset recent consolidation."
+   "note": "Central bank buying and anticipated rate cuts support prices."
   },
   "Silver": {
-   "multiplier": 0.9,
-   "note": "Industrial demand weakness from manufacturing slowdown offsets monetary premium."
+   "multiplier": 1.05,
+   "note": "Strong solar panel demand offsets broader industrial slowdown risks."
   },
   "Copper": {
-   "multiplier": 1.05,
-   "note": "Tight mine supply and energy transition demand offset China property weakness."
+   "multiplier": 1.15,
+   "note": "Tight concentrate markets and energy transition demand outweigh property weakness."
   },
   "Uranium": {
    "multiplier": 1.2,
-   "note": "Structural primary supply deficit aligns with global nuclear renaissance."
+   "note": "Structural supply deficit and renewed global nuclear capacity additions."
   },
   "Lithium": {
-   "multiplier": 0.85,
-   "note": "Persistent oversupply and EV demand growth deceleration pressure margins."
+   "multiplier": 0.8,
+   "note": "Persistent oversupply and moderating EV battery demand growth."
   },
   "Nickel": {
-   "multiplier": 0.8,
-   "note": "Massive Indonesian supply growth continues to overwhelm battery demand."
+   "multiplier": 0.85,
+   "note": "Surging Indonesian supply growth continues to outpace stainless and battery demand."
   },
   "Zinc": {
-   "multiplier": 1.0,
-   "note": "Offsetting smelter cuts and soft galvanized steel demand keep market balanced."
+   "multiplier": 1.05,
+   "note": "Smelter treatment charges at record lows indicate tight mine supply."
   },
   "Iron Ore": {
-   "multiplier": 0.9,
-   "note": "Chinese property sector weakness outweighs targeted infrastructure stimulus."
+   "multiplier": 0.85,
+   "note": "Weak Chinese property sector continues to suppress seaborne steel demand."
   },
   "Coal": {
-   "multiplier": 0.95,
-   "note": "Normalization of global seaborne supply and mild weather patterns cap upside."
+   "multiplier": 0.9,
+   "note": "Ample global inventories and long-term thermal coal demand destruction."
   },
   "Rare Earths": {
    "multiplier": 1.0,
-   "note": "Geopolitical supply risks are balanced by sluggish EV motor demand."
+   "note": "Geopolitical supply risks balanced by soft electric vehicle motor demand."
   },
   "Manganese": {
-   "multiplier": 1.0,
-   "note": "Stable global steel production offsets lack of major supply disruptions."
+   "multiplier": 0.95,
+   "note": "South African logistics bottlenecks offset by weak global steel production."
   },
   "PGM": {
-   "multiplier": 1.1,
-   "note": "South African power constraints tighten supply despite weak auto catalyst demand."
+   "multiplier": 1.0,
+   "note": "Supply constraints in South Africa balanced by sluggish auto catalyst demand."
   },
   "Potash": {
-   "multiplier": 1.0,
-   "note": "Global agricultural application rates are stabilizing after previous price shocks."
+   "multiplier": 1.05,
+   "note": "Geopolitical supply risks supported by steady global agricultural application rates."
   },
   "Aluminum": {
-   "multiplier": 1.15,
-   "note": "China capacity caps and regional alumina shortages restrict primary supply growth."
+   "multiplier": 1.1,
+   "note": "Strict Chinese production capacity caps and strong renewable energy demand."
   },
   "Diversified": {
    "multiplier": 1.0,
-   "note": "Broad commodity exposure balances copper strength against iron ore weakness."
+   "note": "Balanced exposure to growth metals offsets iron ore price weakness."
   }
  }
 }
