@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-09T22:05Z",
+ "generated_at": "2026-12-10T22:08Z",
  "model": "qwen3.7-plus",
  "market": "za",
  "items": [
   {
    "ticker": "MRF.JO",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "铬矿小盘股，流动性与治理风险需折价。"
+   "ai_adjust": -3,
+   "ai_note": "铬矿供过于求且ESG合规成本上升，量化未计入长期需求风险。"
   },
   {
    "ticker": "KIO.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "铁矿石受中国需求疲软及南非铁路物流瓶颈压制。"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "铁矿石需求见顶且面临物流瓶颈，高分缺乏宏观基本面支撑。"
   },
   {
    "ticker": "APH.JO",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "刚果(金)高品位锡矿面临地缘政治与管辖权风险。"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "刚果金物流与地缘风险高企，锡价波动大，量化未充分折价。"
   },
   {
    "ticker": "THA.JO",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "铂族金属处于结构性低迷，汽车需求疲软拖累盈利。"
+   "ai_note": "铂族金属面临电动车替代的结构性需求衰退，基本面恶化。"
+  },
+  {
+   "ticker": "IMP.JO",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "同样受制于铂族金属结构性熊市，量化模型滞后于行业现状。"
   },
   {
    "ticker": "SSW.JO",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "铂族金属暴跌叠加南非深井开采高昂的电力与人工成本。"
+   "ai_adjust": -8,
+   "ai_note": "美国铂业重组失败风险高，现金流严重消耗，存在治理隐患。"
   },
   {
    "ticker": "SLG.JO",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "极小市值煤炭股，面临严重的流动性枯竭与持续经营风险。"
+   "ai_adjust": -10,
+   "ai_note": "微型煤炭股单月暴跌超三成，存在严重的流动性或退市风险。"
   },
   {
    "ticker": "JBL.JO",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "尾矿处理与铂族金属业务存在项目执行及价格双重风险。"
+   "ai_adjust": -5,
+   "ai_note": "频繁增发稀释股东，复杂合资项目多，存在过度营销嫌疑。"
   },
   {
    "ticker": "PAN.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "黄金生产商受益于金价上涨，但需关注海外项目执行。"
-  },
-  {
-   "ticker": "IMP.JO",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "铂族金属价格低迷导致利润大幅承压，重组成本上升。"
-  },
-  {
-   "ticker": "ARI.JO",
-   "ai_view": "neutral",
-   "ai_adjust": -3,
-   "ai_note": "多元化资产组合提供缓冲，但铂族金属敞口仍拖累估值。"
+   "ai_note": "黄金生产商基本面稳健，但需警惕南非司法管辖区的长期风险。"
   },
   {
    "ticker": "EXX.JO",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "动力煤现金流强劲，但ESG撤资压力导致长期估值受抑。"
+   "ai_note": "煤炭业务虽现金流强劲，但面临巨大的能源转型与撤资风险。"
   },
   {
-   "ticker": "TGA.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "纯动力煤标的面临极大的ESG合规风险与资产搁浅危机。"
+   "ticker": "ARI.JO",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "铂族金属敞口拖累整体业绩，量化未反映该业务线的拖累。"
   },
   {
    "ticker": "HAR.JO",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "黄金业务受益于宏观利好，但南非本土矿山通胀压力仍存。"
+   "ai_adjust": -2,
+   "ai_note": "深部矿井成本高企且受通胀挤压，量化评分偏低符合实际。"
+  },
+  {
+   "ticker": "TGA.JO",
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "动力煤面临严峻的ESG撤资与承购风险，反弹难以持续。"
   },
   {
    "ticker": "GFI.JO",
    "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "全球化资产布局有效对冲了南非本土的宏观与政策风险。"
+   "ai_adjust": 4,
+   "ai_note": "黄金处于牛市但量化模型滞后，未能捕捉宏观金价上涨红利。"
   },
   {
    "ticker": "VAL.JO",
    "ai_view": "caution",
-   "ai_adjust": -6,
-   "ai_note": "剥离出的纯铂族金属资产，在行业寒冬中面临极高下行风险。"
+   "ai_adjust": -4,
+   "ai_note": "作为铂族金属巨头，同样面临结构性需求萎缩的长期逆风。"
   },
   {
    "ticker": "ANG.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "全球化黄金巨头，资产组合稳健，估值处于合理区间。"
+   "ai_view": "bullish",
+   "ai_adjust": 5,
+   "ai_note": "黄金巨头在金价创历史新高时评分偏低，量化存在严重滞后。"
   },
   {
    "ticker": "NPH.JO",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "行业最低成本的铂族金属矿商，但难以完全抵御周期下行。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "虽具低成本优势，但无法逆转铂族金属价格结构性下跌趋势。"
   },
   {
    "ticker": "EPS.JO",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "极小市值且短期暴涨，存在极高的流动性陷阱与炒作风险。"
+   "ai_adjust": -9,
+   "ai_note": "微型股单月暴涨48%，极可能是流动性枯竭导致的异常波动。"
   },
   {
    "ticker": "DRD.JO",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "靠地表尾矿复采产金，成本优势明显，业绩确定性较高。"
+   "ai_adjust": -1,
+   "ai_note": "尾矿回收模式限制了产量上限，低评分合理，缺乏爆发力。"
   },
   {
-   "ticker": "BHG.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "全球矿业巨头，约翰内斯堡仅为二次上市，受本土干扰小。"
+   "ticker": "ORN.JO",
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "勘探阶段无现金流，面临极高的增发稀释与许可证审批风险。"
   }
  ]
 }
