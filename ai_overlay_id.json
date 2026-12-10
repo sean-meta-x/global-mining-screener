@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:09Z",
+ "generated_at": "2026-12-10T22:12Z",
  "model": "qwen3.7-plus",
  "market": "id",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "TINS.JK",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "国企背景但印尼锡矿非法开采及治理问题频发，需警惕合规风险。"
+   "ai_note": "锡价虽高但深陷出口许可腐败丑闻，治理风险被低估。"
   },
   {
    "ticker": "IFSH.JK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "小市值镍企流动性差，且缺乏明确扩产催化剂，易受资金操纵。"
+   "ai_adjust": -3,
+   "ai_note": "镍价低迷且小盘股流动性差，需警惕潜在股权稀释风险。"
   },
   {
    "ticker": "KKGI.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "巴太平洋集团背景治理尚可，但煤炭主业受ESG压制估值。"
-  },
-  {
-   "ticker": "AADI.JK",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "作为Adaro分拆的纯煤炭平台，面临长期ESG资金撤离风险。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "频繁关联交易与资本运作，公司治理与中小股东利益存疑。"
   },
   {
    "ticker": "MBAP.JK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "巴太平洋集团控股，基本面稳健但体量较小，缺乏爆发弹性。"
+   "ai_adjust": -2,
+   "ai_note": "煤炭板块整体承压，中型矿企缺乏显著成本优势与扩张催化。"
+  },
+  {
+   "ticker": "AADI.JK",
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "作为新分拆上市标的，面临解禁抛压与业务结构单一风险。"
   },
   {
    "ticker": "MCOL.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "煤炭产量稳定且背靠大集团，但行业整体缺乏成长溢价。"
-  },
-  {
-   "ticker": "HRUM.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "高股息提供安全垫，但向镍业务转型的资本开支压力被低估。"
-  },
-  {
-   "ticker": "PTBA.JK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "国企煤炭巨头分红虽高，但易受政府干预及出口政策变动影响。"
+   "ai_note": "基本面稳健但缺乏新增长极，煤价下行周期中估值修复受限。"
   },
   {
    "ticker": "BSSR.JK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "治理规范且分红慷慨，但单一煤炭资产难以获得估值提升。"
+   "ai_adjust": -1,
+   "ai_note": "治理相对规范但受累于煤价中枢下移，业绩弹性显著减弱。"
   },
   {
-   "ticker": "SMGA.JK",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "典型的小市值镍矿概念股，流动性极差且存在庄股炒作嫌疑。"
+   "ticker": "HRUM.JK",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "跨界投资镍矿消耗大量现金流，在镍价下行期增加财务负担。"
+  },
+  {
+   "ticker": "PTBA.JK",
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "国企背景分红稳定，但煤化工下游项目拖累长期资本回报率。"
+  },
+  {
+   "ticker": "GEMS.JK",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "历史并购激进导致负债率高企，煤价下跌时财务脆弱性凸显。"
   },
   {
    "ticker": "ADRO.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "剥离煤炭资产转型绿电和铝，战略清晰但短期重组阵痛难消。"
+   "ai_note": "绿色转型战略清晰，但传统煤炭业务现金流贡献仍在下滑。"
   },
   {
    "ticker": "NCKL.JK",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "萨林姆集团背景扎实，但镍价低迷及印尼配额审批延迟拖累业绩。"
+   "ai_note": "印尼镍矿供应严重过剩，HPAL项目资本开支大且面临环保审查。"
+  },
+  {
+   "ticker": "SMGA.JK",
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "极小市值镍企缺乏规模效应，警惕流动性枯竭与隐性债务风险。"
   },
   {
    "ticker": "DKFT.JK",
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "镍业务占比提升但受行业周期压制，需关注实际产能释放进度。"
+  },
+  {
+   "ticker": "DWGL.JK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "镍矿项目推进受限于印尼政策，小市值在镍过剩周期中风险极高。"
+   "ai_note": "煤炭开采成本偏高且面临越来越严的环保与矿区复垦合规压力。"
   },
   {
    "ticker": "ITMG.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "泰国Banpu控股，高股息属性明显，但产量增长停滞限制上限。"
-  },
-  {
-   "ticker": "DWGL.JK",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "小市值煤炭股，财务透明度一般，需警惕大股东股权质押风险。"
+   "ai_note": "产量指引常偏保守且分红极高，煤价下跌将直接冲击盈利底线。"
   },
   {
    "ticker": "NICL.JK",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "锡矿小盘股，基本面薄弱且极易受游资爆炒，流动性折价严重。"
-  },
-  {
-   "ticker": "GEMS.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "煤炭资产优质且分红高，但缺乏新能源转型故事，估值难扩张。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "锡矿监管趋严打击非法开采，中小矿企原料获取与合规成本剧增。"
   },
   {
    "ticker": "INDY.JK",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "激进转型绿能导致资本开支庞大，煤炭主业下滑难以覆盖债务。"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "激进转型新能源导致现金流失控，传统煤炭利润难填新业务黑洞。"
   },
   {
    "ticker": "ANTM.JK",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "屡涉高管贪腐丑闻且受国企体制拖累，治理风险远超量化模型认知。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "国企决策效率偏低，虽受益于电池生态但镍价低迷拖累整体业绩。"
   },
   {
    "ticker": "TOBA.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "煤炭向可再生能源转型中，但绿电业务占比仍低，短期看煤价脸色。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "传统煤炭现金流被大量抽调用于新能源投资，短期股东回报承压。"
   }
  ]
 }
