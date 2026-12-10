@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-09T22:23Z",
+ "generated_at": "2026-12-10T22:26Z",
  "model": "qwen3.7-plus",
  "market": "cn",
  "items": [
   {
    "ticker": "000807.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "高分却大跌，铝价走弱叠加治理隐忧"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "量化高分但月跌13%，铝价承压与能耗双控风险未被充分定价"
   },
   {
    "ticker": "000933.SZ",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "煤电铝一体化，随板块调整无特殊风险"
+   "ai_note": "跌幅与板块同步，神火一体化成本优势尚可，暂无额外风险信号"
   },
   {
    "ticker": "601600.SS",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "国企效率偏低、负债率高，估值长期承压"
+   "ai_adjust": 0,
+   "ai_note": "中铝为央企龙头，政策托底预期强，跌幅温和属正常波动"
   },
   {
    "ticker": "601001.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "焦煤价格平稳，量价无明显异动"
+   "ai_note": "晋能控股煤炭平台，月度持平走势稳健，未见异常"
   },
   {
    "ticker": "002532.SZ",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "新疆低电价优势稳固，随板块波动"
+   "ai_adjust": -1,
+   "ai_note": "天山铝业新疆产能受能耗政策约束，月跌7%反映隐性政策风险"
   },
   {
    "ticker": "600546.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "动力煤基本面平稳，无特殊催化"
+   "ai_note": "山煤国际为山西国资优质煤炭标的，跌幅有限，基本面稳健"
   },
   {
    "ticker": "002466.SZ",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "锂价低迷且收购SQM遗留高负债风险"
+   "ai_adjust": -3,
+   "ai_note": "天齐锂业收购SQM后债务负担沉重，锂价低迷下偿债压力被低估"
   },
   {
    "ticker": "601101.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "小市值动力煤，流动性一般但无硬伤"
+   "ai_adjust": -1,
+   "ai_note": "昊华能源小市值煤炭股，流动性偏弱，月跌6.5%需关注"
   },
   {
    "ticker": "600971.SS",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小市值月跌近13%，流动性与基本面存疑"
-  },
-  {
-   "ticker": "601898.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "央企煤炭龙头，逆市微涨防御性尚可"
-  },
-  {
-   "ticker": "600595.SS",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "铝板带月跌逾14%，成本与盈利结构恶化"
-  },
-  {
-   "ticker": "002192.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "锂盐月跌超15%，行业下行叠加小市值风险"
-  },
-  {
-   "ticker": "600219.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "铝加工龙头抗跌，基本面相对稳健"
+   "ai_adjust": -2,
+   "ai_note": "恒源煤电市值不足80亿，月跌12%或隐含流动性与经营双重压力"
   },
   {
    "ticker": "002128.SZ",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "蒙东褐煤长协稳定，逆市持平"
+   "ai_note": "霍林河露天煤业为蒙东褐煤龙头，月度仅跌1.7%，走势抗跌"
+  },
+  {
+   "ticker": "601898.SS",
+   "ai_view": "bullish",
+   "ai_adjust": 1,
+   "ai_note": "中煤能源为央企煤炭龙头，月涨3.3%显示资金偏好，估值安全边际高"
+  },
+  {
+   "ticker": "600595.SS",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "中孚实业历史财务波动大，月跌13%为铝板块最差之一，治理存疑"
+  },
+  {
+   "ticker": "600219.SS",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "南山铝业产业链完整，月仅跌0.9%，航空板材高端化逻辑未变"
+  },
+  {
+   "ticker": "002192.SZ",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "融捷股份月跌近15%为全场最大，锂矿概念退潮后估值承压严重"
   },
   {
    "ticker": "600508.SS",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "小市值煤炭月跌近10%，关注现金流"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "大屯能源为中煤子公司，月跌10%略超预期，但母公司支撑尚在"
   },
   {
    "ticker": "600490.SS",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "铜价回调叠加历史并购治理争议"
+   "ai_view": "red_flag",
+   "ai_adjust": -4,
+   "ai_note": "鹏欣资源海外矿产收购屡现治理争议，月跌11%叠加信息不透明风险"
   },
   {
    "ticker": "002379.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "民营铝龙头成本优势明显，随板块调整"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "宏创控股与中国宏桥关联交易复杂，少数股东利益保障需警惕"
   },
   {
    "ticker": "601225.SS",
    "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "煤炭龙头月涨逾10%，量价动能强劲"
+   "ai_adjust": 2,
+   "ai_note": "陕煤月涨11%领跑板块，产能核增与高分红构成双重催化"
   },
   {
    "ticker": "601699.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "潞安环能喷吹煤稳定，无特殊催化"
+   "ai_adjust": -1,
+   "ai_note": "潞安环能月跌6.9%，喷吹煤需求受钢铁减产拖累，短期承压"
   },
   {
    "ticker": "601899.SS",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "金铜龙头获利回吐，长期逻辑未破坏"
+   "ai_view": "bullish",
+   "ai_adjust": 1,
+   "ai_note": "紫金矿业月跌9.7%属金价高位获利回吐，铜金双轮驱动长期逻辑不变"
   }
  ]
 }
