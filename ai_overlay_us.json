@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-09T21:51Z",
+ "generated_at": "2026-12-10T21:54Z",
  "model": "qwen3.7-plus",
  "market": "us",
  "items": [
   {
    "ticker": "JAGU",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型铀矿勘探股，无新闻且流动性极差，警惕稀释风险。"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "微型铀矿勘探股，无新闻且单月暴跌，需警惕流动性陷阱。"
   },
   {
    "ticker": "IONR",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "锂矿开发商受行业周期下行拖累，需关注资本开支压力。"
+   "ai_adjust": -5,
+   "ai_note": "核心锂硼项目许可审批屡遭延迟，基本面存在不确定性。"
   },
   {
    "ticker": "REA",
    "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "稀土勘探微盘股，单月暴跌超50%且无消息，极高风险。"
+  },
+  {
+   "ticker": "ELVR",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "锂矿开发商受锂价低迷拖累，需密切关注资金消耗情况。"
+  },
+  {
+   "ticker": "ALOY",
+   "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "稀土勘探股单月暴跌超五成，极可能存在增发或钻探失败。"
+   "ai_note": "稀土开发商单月大幅下跌，缺乏实质性新闻与催化剂。"
   },
   {
    "ticker": "FNUC",
    "ai_view": "red_flag",
-   "ai_adjust": -4,
-   "ai_note": "微型铀矿股缺乏基本面支撑，无新闻却大跌，警惕庄股陷阱。"
+   "ai_adjust": -8,
+   "ai_note": "微型铀矿股无新闻且大幅回调，谨防缺乏基本面支撑。"
+  },
+  {
+   "ticker": "CMCL",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "津巴布韦金矿生产商运营稳定，但需警惕潜在国别风险。"
   },
   {
    "ticker": "FSM",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型银矿商基本面稳健，近期下跌仅为贵金属板块回调。"
-  },
-  {
-   "ticker": "CMCL",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "津巴布韦金矿商面临潜在的地缘政治与治理风险折价。"
-  },
-  {
-   "ticker": "ELVR",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "锂板块整体承压，公司产能释放与成本控制面临双重考验。"
+   "ai_note": "中型银矿商随贵金属板块正常回调，基本面暂无异常。"
   },
   {
    "ticker": "GRML",
-   "ai_view": "red_flag",
-   "ai_adjust": -4,
-   "ai_note": "微型PGM勘探股逆势上涨且无新闻，高度疑似资金炒作。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "格陵兰PGM勘探微盘股，仅靠微涨难掩长期流动性风险。"
   },
   {
-   "ticker": "ALOY",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "稀土开发商单月暴跌超四成，融资困难与股权稀释风险极高。"
+   "ticker": "BVN",
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "秘鲁大型矿企受当地社区冲突及政策风险持续压制。"
   },
   {
    "ticker": "LAC",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "虽拥有优质资产，但锂价低迷导致项目融资与估值双杀。"
+   "ai_adjust": -4,
+   "ai_note": "旗舰项目推进中，但锂价暴跌重创估值，需防股权稀释。"
+  },
+  {
+   "ticker": "IMPUY",
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "铂族金属价格持续低迷，大型矿企未来盈利面临严峻考验。"
   },
   {
    "ticker": "AABB",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "典型微盘炒作股，基本面与治理结构存疑，强烈建议规避。"
+   "ai_adjust": -9,
+   "ai_note": "OTC微盘金矿股，历史上有过度宣传与频繁稀释劣迹。"
   },
   {
    "ticker": "NMG",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "石墨板块需求疲软，但公司在魁北克项目推进相对稳健。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "电池级石墨需求不及预期，开发商在熊市中需防资金断裂。"
   },
   {
    "ticker": "OGC",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "大型金矿商资产组合优质，近期下跌属行业正常波动。"
+   "ai_note": "大型金矿商产量稳定，近期股价回落属板块正常波动。"
   },
   {
    "ticker": "SQM",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "智利锂矿巨头面临资源民族主义与锂价下跌的双重压制。"
-  },
-  {
-   "ticker": "BVN",
-   "ai_view": "caution",
+   "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "秘鲁矿业巨头受当地社区抗议及政策不确定性拖累。"
-  },
-  {
-   "ticker": "NB",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "长期面临融资难题与股权稀释，项目推进缓慢，风险极高。"
+   "ai_note": "锂业巨头受碳酸锂价格持续下跌拖累，短期业绩承压。"
   },
   {
    "ticker": "SLI",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "锂提取技术虽有前景，但当前锂价难以支撑高资本开支。"
+   "ai_adjust": -5,
+   "ai_note": "提锂技术路线与资金链在当前锂价熊市中面临严峻考验。"
   },
   {
-   "ticker": "KGC",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "剥离俄罗斯资产后现金流改善，金价高位下具备看涨期权。"
+   "ticker": "NB",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "稀土及铌开发项目周期长，极度依赖外部融资且易被稀释。"
   },
   {
    "ticker": "ITRG",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "小盘矿企流动性较差，单月大跌近三成，需警惕资金面恶化。"
+   "ai_note": "贵金属生产商单月跌幅较大，需关注通胀下的成本压力。"
   },
   {
-   "ticker": "IMPUY",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "铂族金属价格低迷，且南非和津巴布韦运营风险居高不下。"
+   "ticker": "KGC",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "大型金矿商资产组合优质，近期回调属宏观预期正常反应。"
   }
  ]
 }
