@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:54Z",
+ "generated_at": "2026-12-11T21:50Z",
  "model": "qwen3.7-plus",
  "market": "us",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "JAGU",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "微型铀矿勘探股，无新闻且单月暴跌，需警惕流动性陷阱。"
+   "ai_note": "微盘铀矿勘探股，无新闻且暴跌，警惕稀释与炒作风险。"
   },
   {
    "ticker": "IONR",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "核心锂硼项目许可审批屡遭延迟，基本面存在不确定性。"
+   "ai_note": "锂矿开发商Rhyolite Ridge项目面临许可与资金延迟风险。"
   },
   {
    "ticker": "REA",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "稀土勘探微盘股，单月暴跌超50%且无消息，极高风险。"
+   "ai_adjust": -7,
+   "ai_note": "微型稀土勘探股跌幅近半，缺乏实质进展，谨防股本稀释。"
   },
   {
    "ticker": "ELVR",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "锂矿开发商受锂价低迷拖累，需密切关注资金消耗情况。"
+   "ai_note": "被误标为生产商实为勘探阶段，基本面与分类不符需警惕。"
   },
   {
    "ticker": "ALOY",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "稀土开发商单月大幅下跌，缺乏实质性新闻与催化剂。"
+   "ai_note": "稀土开发商面临严峻融资与包销挑战，股价大跌反映市场担忧。"
   },
   {
    "ticker": "FNUC",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "微型铀矿股无新闻且大幅回调，谨防缺乏基本面支撑。"
+   "ai_note": "市值仅千万的微型铀矿股，无新闻支撑，极易遭遇恶意炒作与稀释。"
   },
   {
    "ticker": "CMCL",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "津巴布韦金矿生产商运营稳定，但需警惕潜在国别风险。"
+   "ai_note": "津巴布韦金矿生产商，基本面稳健但需关注当地地缘政治风险。"
   },
   {
    "ticker": "FSM",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型银矿商随贵金属板块正常回调，基本面暂无异常。"
+   "ai_note": "中型银金矿商运营稳健，无重大负面消息，维持中性评级。"
   },
   {
    "ticker": "GRML",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "格陵兰PGM勘探微盘股，仅靠微涨难掩长期流动性风险。"
+   "ai_adjust": -4,
+   "ai_note": "格陵兰岛采矿面临极大政治与环保阻力，短期反弹难掩长期风险。"
   },
   {
    "ticker": "BVN",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "秘鲁大型矿企受当地社区冲突及政策风险持续压制。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "被误标为PGM实为金银矿商，秘鲁社区冲突频发影响生产稳定性。"
   },
   {
    "ticker": "LAC",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "旗舰项目推进中，但锂价暴跌重创估值，需防股权稀释。"
-  },
-  {
-   "ticker": "IMPUY",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "铂族金属价格持续低迷，大型矿企未来盈利面临严峻考验。"
+   "ai_note": "Thacker Pass项目受DOE贷款延迟及成本通胀影响，资金压力犹存。"
   },
   {
    "ticker": "AABB",
    "ai_view": "red_flag",
-   "ai_adjust": -9,
-   "ai_note": "OTC微盘金矿股，历史上有过度宣传与频繁稀释劣迹。"
+   "ai_adjust": -10,
+   "ai_note": "刚果金微型金矿股，历史上有严重炒作与治理问题，绝对规避。"
+  },
+  {
+   "ticker": "IMPUY",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "铂族金属价格持续低迷，尽管市值庞大但盈利前景承压。"
   },
   {
    "ticker": "NMG",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "电池级石墨需求不及预期，开发商在熊市中需防资金断裂。"
+   "ai_note": "石墨项目面临严峻融资挑战且下游需求疲软，开发前景存在不确定性。"
   },
   {
    "ticker": "OGC",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型金矿商产量稳定，近期股价回落属板块正常波动。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "菲律宾Didipio矿面临采矿许可证续期及社区关系等潜在运营风险。"
   },
   {
    "ticker": "SQM",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "锂业巨头受碳酸锂价格持续下跌拖累，短期业绩承压。"
-  },
-  {
-   "ticker": "SLI",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "提锂技术路线与资金链在当前锂价熊市中面临严峻考验。"
+   "ai_note": "锂价暴跌叠加智利国有化协议阴影，长期盈利与治理风险显著。"
+  },
+  {
+   "ticker": "ITRG",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "被误标为PGM实为金银矿商，项目推进正常但短期缺乏催化剂。"
   },
   {
    "ticker": "NB",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "稀土及铌开发项目周期长，极度依赖外部融资且易被稀释。"
+   "ai_adjust": -5,
+   "ai_note": "内布拉斯加项目历经十余年仍未投产，持续融资需求与执行风险极高。"
   },
   {
-   "ticker": "ITRG",
+   "ticker": "SLI",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "贵金属生产商单月跌幅较大，需关注通胀下的成本压力。"
+   "ai_adjust": -4,
+   "ai_note": "锂价崩盘叠加阿肯色州项目进度延迟，短期资金与估值压力巨大。"
   },
   {
    "ticker": "KGC",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型金矿商资产组合优质，近期回调属宏观预期正常反应。"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "资产组合优化后聚焦美洲优质金矿，成本控制良好，具备防御价值。"
   }
  ]
 }
