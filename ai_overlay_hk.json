@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-10T22:18Z",
+ "generated_at": "2026-12-11T22:15Z",
  "model": "qwen3.7-plus",
  "market": "hk",
  "items": [
   {
    "ticker": "1712.HK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小盘金矿股，流动性差，缺乏可见催化剂"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "澳洲金矿基本面稳健，但小市值流动性溢价有限。"
   },
   {
    "ticker": "2489.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "2023年新上市，治理记录短，哈萨克斯坦运营风险"
+   "ai_adjust": -2,
+   "ai_note": "新晋黄金股处于产能爬坡期，需警惕海外矿山运营及地缘风险。"
   },
   {
    "ticker": "0621.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "勘探阶段壳股特征明显，南非许可证风险极高"
+   "ai_adjust": -8,
+   "ai_note": "典型仙股特征，南非金矿资产推进缓慢，基本面极差。"
   },
   {
    "ticker": "1229.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "市值不足8000万，多次更名重组，壳股嫌疑大"
+   "ai_adjust": -9,
+   "ai_note": "市值极小且历史上有财技操作，流动性枯竭，治理风险极高。"
   },
   {
    "ticker": "1303.HK",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "小盘煤炭，关联交易频繁，治理存疑"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "曾长期停牌且经历复杂重组，煤矿资产质量与合规性存疑。"
   },
   {
    "ticker": "0433.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "曾有停牌历史，股东纠纷频发，治理堪忧"
+   "ai_adjust": -9,
+   "ai_note": "老牌仙股，频繁供股摊薄权益，缺乏实质性矿产运营支撑。"
   },
   {
    "ticker": "9696.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "锂业龙头但收购SQM遗留高负债，周期下行"
-  },
-  {
-   "ticker": "1208.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "秘鲁Las Bambas社区封路风险反复影响生产"
+   "ai_adjust": -4,
+   "ai_note": "锂价下行周期叠加高额并购债务，财务费用严重侵蚀利润。"
   },
   {
    "ticker": "2600.HK",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "国企铝龙头，经营平稳但缺乏弹性"
+   "ai_note": "央企铝龙头，受宏观周期与氧化铝价格波动影响，弹性一般。"
+  },
+  {
+   "ticker": "1208.HK",
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "核心矿山屡遭社区封锁，秘鲁运营与地缘政治风险极高。"
   },
   {
    "ticker": "1258.HK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "赞比亚运营面临政策变动与税务风险"
-  },
-  {
-   "ticker": "1378.HK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "曾有做空报告质疑会计处理，治理仍需观察"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "赞比亚铜矿资产优质，但需关注当地主权债务及政策变动风险。"
   },
   {
    "ticker": "3636.HK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "新上市且资产位于刚果金，司法与政治风险高"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "刚果金铜钴项目产能释放中，需关注当地政策及汇率波动风险。"
+  },
+  {
+   "ticker": "1378.HK",
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "民营铝业龙头，成本控制极佳且分红慷慨，具备较强估值修复空间。"
   },
   {
    "ticker": "1898.HK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "国企煤炭龙头，防御性强，估值合理"
+   "ai_note": "央企煤炭龙头，长协煤占比高业绩稳健，但缺乏长期增长弹性。"
   },
   {
    "ticker": "2302.HK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "小盘铀矿股，流动性差，铀价波动大"
+   "ai_adjust": -3,
+   "ai_note": "铀矿资产推进缓慢且体量小，更多是概念炒作，缺乏实质业绩。"
   },
   {
    "ticker": "2610.HK",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "铝行业中游，运营平稳但缺乏亮点"
+   "ai_note": "母公司资产注入预期反复落空，流动性较差，估值长期受压。"
   },
   {
    "ticker": "1091.HK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "锰矿规模有限，受价格周期影响大"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "澳洲锰矿运营稳定，但受锰矿价格周期及海运费波动影响较大。"
   },
   {
    "ticker": "2362.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "金川集团镍矿运营稳定，但缺明确催化剂"
-  },
-  {
-   "ticker": "0975.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "蒙古煤炭生产商，政策与运输风险需关注"
-  },
-  {
-   "ticker": "2099.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "中国黄金国际子公司，运营相对稳定"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "镍价受印尼产能过剩冲击持续低迷，公司利润空间遭严重挤压。"
   },
   {
    "ticker": "8203.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "市值不足5000万，微型壳股，流动性极差"
+   "ai_adjust": -10,
+   "ai_note": "创业板仙股，市值极小且无实质盈利能力，纯属资金炒作标的。"
+  },
+  {
+   "ticker": "0975.HK",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "炼焦煤出口中国现金流改善，但历史债务重组背景仍需警惕治理风险。"
+  },
+  {
+   "ticker": "2099.HK",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "央企黄金平台，资产质量尚可，但海外矿山运营效率及成本需优化。"
   }
  ]
 }
