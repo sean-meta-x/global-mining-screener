@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-10T22:03Z",
+ "generated_at": "2026-12-11T22:00Z",
  "model": "qwen3.7-plus",
  "market": "uk",
  "items": [
   {
-   "ticker": "SRB.L",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "Micro-cap流动性差且估值溢价，需警惕流动性折价风险。"
-  },
-  {
    "ticker": "THX.L",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "科特迪瓦Seguela金矿稳步增产，但需关注西非地缘风险。"
+   "ai_note": "新晋金矿生产商，科特迪瓦执行风险尚待验证，估值偏高。"
+  },
+  {
+   "ticker": "SRB.L",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "巴西小型金矿，流动性差且一月跌幅显著，运营风险偏高。"
   },
   {
    "ticker": "POW.L",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "镍价暴跌且为微型勘探公司，缺乏资金与催化剂，风险极高。"
+   "ai_adjust": -7,
+   "ai_note": "微型镍矿勘探股，无实质进展却获高量化评分，疑似炒作。"
   },
   {
    "ticker": "ZIOC.L",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "刚果铁矿石项目长期停滞，极度缺乏流动性，典型的故事股。"
+   "ai_adjust": -6,
+   "ai_note": "刚果铁矿项目停滞多年，反复融资无产出，典型价值陷阱。"
   },
   {
    "ticker": "SLP.L",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "铂族金属价格大幅回落，叠加南非电力与物流瓶颈压制盈利。"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "南非铂族矿商，受电力和劳工风险拖累，PGM价格承压。"
   },
   {
    "ticker": "CMCL.L",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "津巴布韦Blanket金矿运营稳定，但需折价反映当地主权风险。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "津巴布韦运营面临政策与汇兑风险，国别溢价应被扣减。"
   },
   {
    "ticker": "CAML.L",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "巴尔干铜锌资产现金流良好，管理层分红慷慨，基本面扎实。"
+   "ai_adjust": -2,
+   "ai_note": "保加利亚和北马其顿铜矿，运营稳定但近期跌幅偏大。"
   },
   {
    "ticker": "RSG.L",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "马里Syama高品位项目贡献增量，但西非基础设施与政策风险犹存。"
+   "ai_adjust": 0,
+   "ai_note": "中型金矿商，西非与澳洲资产组合合理，无明显异常。"
   },
   {
    "ticker": "ATYM.L",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "西班牙Riotinto铜矿品位优异且司法管辖区安全，具备估值修复潜力。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "西班牙铜矿运营稳健，但铜价波动与评分偏低反映隐忧。"
   },
   {
    "ticker": "KAV.L",
    "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "镍市场严重过剩，微型勘探公司融资困难，股价已现崩盘迹象。"
-  },
-  {
-   "ticker": "PAF.L",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "南非金矿成本控制优秀，但宏观环境与电力短缺仍是长期隐患。"
-  },
-  {
-   "ticker": "ALTN.L",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "哈萨克斯坦微型金矿企，流动性极差且过往存在治理与推广争议。"
+   "ai_adjust": -8,
+   "ai_note": "微型镍矿勘探股，一月暴跌25%或暗示钻探失败或稀释。"
   },
   {
    "ticker": "JLP.L",
    "ai_view": "red_flag",
    "ai_adjust": -7,
-   "ai_note": "管理层过度营销且资本配置复杂，南非PGM资产受价格暴跌重创。"
+   "ai_note": "历史上有过度推广和治理争议，大幅下跌印证基本面恶化。"
   },
   {
-   "ticker": "AAZ.L",
+   "ticker": "PAF.L",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "南非大型金矿商，管理稳健但行业性回调拖累表现。"
+  },
+  {
+   "ticker": "ALTN.L",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "阿塞拜疆资产盈利尚可，但单一国家风险高且过往治理记录存疑。"
+   "ai_note": "哈萨克斯坦金矿面临地缘政治风险，近期跌幅反映担忧。"
   },
   {
    "ticker": "GGP.L",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "Havieron项目有纽蒙特背书，但作为开发商当前估值已充分反映预期。"
-  },
-  {
-   "ticker": "THS.L",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "与SLP类似，高度依赖铂族金属价格，南非运营环境持续恶化。"
-  },
-  {
-   "ticker": "KEFI.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "埃塞俄比亚项目面临严峻的地缘冲突与外汇管制风险，开发停滞。"
-  },
-  {
-   "ticker": "HOC.L",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "秘鲁银金矿运营稳健，成本曲线位置合理，属于防御性配置标的。"
+   "ai_adjust": -2,
+   "ai_note": "大市值公司却无任何新闻，可能存在信息不对称或数据异常。"
   },
   {
    "ticker": "EDV.L",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "西非金矿组合产量稳定且分红丰厚，但萨赫勒地区安全风险需警惕。"
+   "ai_adjust": 0,
+   "ai_note": "西非大型金矿商，基本面扎实但地缘风险限制估值。"
+  },
+  {
+   "ticker": "HOC.L",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "秘鲁和阿根廷金矿运营正常，小幅回调属行业常态。"
+  },
+  {
+   "ticker": "THS.L",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "南非铂族矿商，电力短缺与PGM价格疲软双重压力。"
+  },
+  {
+   "ticker": "AAZ.L",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "阿塞拜疆金矿治理记录存疑，大幅下跌需警惕政策风险。"
+  },
+  {
+   "ticker": "KEFI.L",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "埃塞俄比亚开发阶段项目，政治风险高且融资不确定。"
   },
   {
    "ticker": "TGA.L",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "南非煤炭高股息诱人，但ESG排斥与Transnet物流瓶颈限制长期估值。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "南非煤炭面临ESG结构性逆风，短期反弹不改长期衰退。"
   }
  ]
 }
