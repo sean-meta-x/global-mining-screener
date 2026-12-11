@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:08Z",
+ "generated_at": "2026-12-11T22:04Z",
  "model": "qwen3.7-plus",
  "market": "za",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "MRF.JO",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "铬矿供过于求且ESG合规成本上升，量化未计入长期需求风险。"
+   "ai_note": "流动性极差且依赖大股东，量化高分存在失真风险。"
   },
   {
    "ticker": "KIO.JO",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "铁矿石需求见顶且面临物流瓶颈，高分缺乏宏观基本面支撑。"
+   "ai_note": "南非铁路物流瓶颈严重制约铁矿石出口与产量兑现。"
   },
   {
    "ticker": "APH.JO",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "刚果金物流与地缘风险高企，锡价波动大，量化未充分折价。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "刚果金矿区面临严重的物流瓶颈与地缘政治管辖风险。"
   },
   {
    "ticker": "THA.JO",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "铂族金属面临电动车替代的结构性需求衰退，基本面恶化。"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "津巴布韦面临恶性通胀与电力短缺，资产安全性存疑。"
   },
   {
    "ticker": "IMP.JO",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "同样受制于铂族金属结构性熊市，量化模型滞后于行业现状。"
+   "ai_adjust": -3,
+   "ai_note": "铂族金属价格持续低迷，高成本矿山面临现金流压力。"
   },
   {
    "ticker": "SSW.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "美国铂业重组失败风险高，现金流严重消耗，存在治理隐患。"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "历史上有频繁稀释股权记录，且深部开采成本居高不下。"
   },
   {
    "ticker": "SLG.JO",
    "ai_view": "red_flag",
    "ai_adjust": -10,
-   "ai_note": "微型煤炭股单月暴跌超三成，存在严重的流动性或退市风险。"
+   "ai_note": "市值极小且单月暴跌超30%，存在严重的流动性与退市风险。"
   },
   {
    "ticker": "JBL.JO",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "频繁增发稀释股东，复杂合资项目多，存在过度营销嫌疑。"
+   "ai_adjust": -4,
+   "ai_note": "公司结构复杂且常有过度营销嫌疑，需警惕估值泡沫。"
+  },
+  {
+   "ticker": "ARI.JO",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "管理层优秀但受累于铂族金属周期下行，基本面尚可。"
   },
   {
    "ticker": "PAN.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "黄金生产商基本面稳健，但需警惕南非司法管辖区的长期风险。"
+   "ai_note": "尾矿项目执行良好，但南非金矿整体面临品位下降挑战。"
   },
   {
    "ticker": "EXX.JO",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "煤炭业务虽现金流强劲，但面临巨大的能源转型与撤资风险。"
-  },
-  {
-   "ticker": "ARI.JO",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "铂族金属敞口拖累整体业绩，量化未反映该业务线的拖累。"
+   "ai_note": "煤炭业务受ESG融资限制，且受困于南非铁路运力不足。"
   },
   {
    "ticker": "HAR.JO",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "深部矿井成本高企且受通胀挤压，量化评分偏低符合实际。"
+   "ai_adjust": -1,
+   "ai_note": "产量增长依赖并购，南非深部矿井的通胀与罢工风险犹存。"
   },
   {
    "ticker": "TGA.JO",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "动力煤面临严峻的ESG撤资与承购风险，反弹难以持续。"
+   "ai_adjust": -3,
+   "ai_note": "虽短期分红高，但煤炭资产长期面临搁浅资产与ESG风险。"
   },
   {
    "ticker": "GFI.JO",
-   "ai_view": "bullish",
-   "ai_adjust": 4,
-   "ai_note": "黄金处于牛市但量化模型滞后，未能捕捉宏观金价上涨红利。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "全球资产组合分散了风险，但南非本土矿山成本压力较大。"
   },
   {
    "ticker": "VAL.JO",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "作为铂族金属巨头，同样面临结构性需求萎缩的长期逆风。"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "作为低品位资产剥离标的，在铂价下行期极易陷入现金流失血。"
   },
   {
    "ticker": "ANG.JO",
-   "ai_view": "bullish",
-   "ai_adjust": 5,
-   "ai_note": "黄金巨头在金价创历史新高时评分偏低，量化存在严重滞后。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "成功转型为全球化矿企，但近期股价回调反映金价高位震荡。"
   },
   {
    "ticker": "NPH.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "虽具低成本优势，但无法逆转铂族金属价格结构性下跌趋势。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "属于行业内低成本生产商，但难以完全对冲铂族金属价格暴跌。"
   },
   {
    "ticker": "EPS.JO",
    "ai_view": "red_flag",
-   "ai_adjust": -9,
-   "ai_note": "微型股单月暴涨48%，极可能是流动性枯竭导致的异常波动。"
+   "ai_adjust": -10,
+   "ai_note": "极小市值股票单月暴涨48%，高度疑似资金操纵或流动性陷阱。"
   },
   {
    "ticker": "DRD.JO",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "尾矿回收模式限制了产量上限，低评分合理，缺乏爆发力。"
+   "ai_adjust": 0,
+   "ai_note": "尾矿回收成本优势明显，但利润空间受限于金价波动与电费。"
   },
   {
    "ticker": "ORN.JO",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "勘探阶段无现金流，面临极高的增发稀释与许可证审批风险。"
+   "ai_adjust": -10,
+   "ai_note": "勘探阶段公司单月暴跌且无消息，极可能遭遇钻探失败或融资断裂。"
   }
  ]
 }
