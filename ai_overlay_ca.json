@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-10T22:48Z",
+ "generated_at": "2026-12-11T22:47Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
   {
-   "ticker": "MRZL.V",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "稀土勘探微盘股无消息且持续下跌，量化高分或为流动性陷阱。"
-  },
-  {
    "ticker": "VIO.V",
-   "ai_view": "caution",
-   "ai_adjust": -6,
-   "ai_note": "黄金勘探股单月暴跌且无新闻催化，警惕资金链断裂或钻探失败。"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "微型勘探股无新闻且暴跌，疑为量化未识别的流动性陷阱或拉高出货。"
   },
   {
    "ticker": "LIFT.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "锂矿勘探股单月重挫逾三成且毫无音讯，行业逆风下量化高分失效。"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "锂矿勘探处于行业寒冬，微盘股缺乏基本面支撑，暴跌反映资金出逃。"
   },
   {
    "ticker": "MMY.V",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "黄金生产商单月微跌且无新闻，蒙古资产存在潜在地缘与运营风险。"
+   "ai_note": "老牌小型金矿生产商，业绩平稳但历史上有过治理瑕疵，需防范尾部风险。"
   },
   {
    "ticker": "MJS.V",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "黄金生产商单月下跌超一成且缺乏消息面支撑，需警惕隐性运营成本问题。"
+   "ai_adjust": -3,
+   "ai_note": "小型金矿生产商流动性较差，近期回调明显，需警惕隐性稀释或运营瓶颈。"
   },
   {
    "ticker": "THX.V",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型黄金生产商市值较大且走势平稳，基本面尚可，量化评分具参考价值。"
+   "ai_note": "塞古拉金矿投产带来稳定现金流，基本面扎实，量化评分相对合理。"
   },
   {
    "ticker": "SBI.TO",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "巴西黄金生产商单月下跌近15%，需关注当地社区关系及环保许可风险。"
-  },
-  {
-   "ticker": "V.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "铀矿勘探微盘股单月暴跌且零消息，极易遭遇流动性枯竭或定增稀释。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "巴西小型金矿生产商，运营相对稳定，但规模较小且近期随金价回调。"
   },
   {
    "ticker": "STGO.TO",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "蒙古黄金生产商单月大跌，地缘政治风险及当地矿业政策变动需重点防范。"
+   "ai_adjust": -3,
+   "ai_note": "蒙古国金矿生产商，虽有产量增长，但需警惕当地地缘政治与社区许可风险。"
   },
   {
    "ticker": "YMC.CN",
    "ai_view": "red_flag",
+   "ai_adjust": -10,
+   "ai_note": "毫无新闻且单月暴跌近四成，典型的僵尸勘探股，量化模型严重误判。"
+  },
+  {
+   "ticker": "V.V",
+   "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "黄金勘探股单月重挫超三成且毫无音讯，极大概率存在融资受阻或项目停滞。"
+   "ai_note": "铀矿微盘勘探股，无实质利好且遭资金抛弃，存在极高的稀释与退市风险。"
   },
   {
    "ticker": "STUD.V",
-   "ai_view": "caution",
-   "ai_adjust": -6,
-   "ai_note": "勘探微盘股单月大跌超两成且无新闻，量化高分掩盖了流动性与融资风险。"
+   "ai_view": "red_flag",
+   "ai_adjust": -9,
+   "ai_note": "名称与行业分类错位，单月暴跌且无新闻，属典型的高风险垃圾微盘股。"
+  },
+  {
+   "ticker": "IBAT.V",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "电池金属微盘勘探股，在金属熊市中毫无抗跌性，量化高分属数据幻觉。"
   },
   {
    "ticker": "IPT.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "墨西哥白银生产商单月下跌超10%，需警惕当地社区抗议及特许权纠纷。"
+   "ai_adjust": -4,
+   "ai_note": "墨西哥银矿生产商，近期面临当地社区与环保许可压力，运营存在不确定性。"
   },
   {
    "ticker": "CEXY.CN",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "铜矿勘探微盘股单月跌两成且无消息，面临极高的资金链断裂与稀释风险。"
+   "ai_adjust": -8,
+   "ai_note": "铜矿微盘勘探股，无新闻且大幅下挫，流动性枯竭，量化模型失效。"
   },
   {
    "ticker": "AFM.V",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "刚果金锡矿中型生产商市值较大，单月温和回调，需关注当地物流与政策风险。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "刚果金锡矿生产商，现金流虽好但地缘政治风险极高，需下调估值溢价。"
   },
   {
    "ticker": "APM.TO",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "玻利维亚黄金生产商单月小幅下跌，需警惕当地资源民族主义及政策风险。"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "玻利维亚金矿生产商，当地政策与社区关系风险突出，量化低估了主权风险。"
+  },
+  {
+   "ticker": "LAB.V",
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "微盘金矿勘探股，单月跌幅达两成且无消息面支撑，谨防内幕交易或资金盘。"
   },
   {
    "ticker": "IRV.CN",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "黄金勘探微盘股逆势微涨，但缺乏新闻催化，流动性溢价可能导致评分失真。"
+   "ai_adjust": -2,
+   "ai_note": "唯一微涨的微盘勘探股，但缺乏实质基本面改善，逆势上涨多为资金炒作。"
   },
   {
    "ticker": "JUGR.V",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "黄金勘探微盘股单月大跌近两成且无消息，需防范钻探不及预期或资金耗尽。"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "微盘金矿勘探股，无新闻且持续阴跌，流动性极差，量化高分缺乏逻辑。"
   },
   {
-   "ticker": "LAB.V",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "黄金勘探微盘股单月下跌一成且零新闻，量化模型未能反映其流动性折价。"
-  },
-  {
-   "ticker": "NVO.TO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "黄金勘探股逆势上涨但无新闻，需警惕管理层过往过度营销与潜在稀释风险。"
+   "ticker": "FVI.TO",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "大型银金矿生产商，近期管理层变动及并购带来整合风险，但底盘相对稳固。"
   },
   {
    "ticker": "MANU.V",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "勘探微盘股横盘且毫无消息面支撑，量化高分缺乏基本面逻辑，建议规避。"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "名称与行业分类再次错位，微盘铀矿股无实质进展，量化评分存在严重盲区。"
   }
  ]
 }
