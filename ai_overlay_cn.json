@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-11T22:23Z",
+ "generated_at": "2026-12-12T22:22Z",
  "model": "qwen3.7-plus",
  "market": "cn",
  "items": [
   {
    "ticker": "000807.SZ",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "量化未计入云南枯水期电力扰动及前期获利盘兑现压力。"
+   "ai_adjust": -2,
+   "ai_note": "云南水电季节性短缺制约电解铝产能释放，量化模型未充分反映"
   },
   {
    "ticker": "000933.SZ",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "铝价高位震荡，量化未充分反映下游地产需求持续疲软的拖累。"
+   "ai_note": "云南产区电力供应不稳，一体化优势受枯水期侵蚀"
   },
   {
    "ticker": "601600.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "央企市值管理预期提供底部支撑，基本面与量化模型匹配度较好。"
+   "ai_note": "央企治理稳健但效率偏低，估值已合理反映"
   },
   {
    "ticker": "601001.SS",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "资产注入预期及高股息属性吸引资金，量化低估了股东回报提升潜力。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "山西煤企运营稳定，近期正动量延续"
   },
   {
    "ticker": "002532.SZ",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "自备电厂优势明显，但氧化铝价格高企挤压电解铝利润，量化未剔除。"
+   "ai_note": "新疆低电价优势明确，但铝价波动风险需关注"
   },
   {
    "ticker": "600546.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "业绩稳健且分红率高，长协煤占比提升对冲了现货价格下跌风险。"
+   "ai_note": "山西中型煤企，基本面平稳无突出催化"
   },
   {
    "ticker": "002466.SZ",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "锂价持续探底致业绩巨亏，量化模型无法识别周期底部漫长的产能出清风险。"
+   "ai_adjust": -4,
+   "ai_note": "锂价持续低迷叠加SQM收购高负债，财务风险突出"
   },
   {
    "ticker": "601101.SS",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "海外资产运营存不确定性，且国内煤价中枢下移压制估值修复空间。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "小市值煤企流动性一般，无显著风险或催化"
   },
   {
    "ticker": "600971.SS",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "矿井老化及资源接续问题凸显，量化模型难以量化长期资源枯竭风险。"
+   "ai_adjust": -2,
+   "ai_note": "市值偏小且近月跌幅较大，基本面存隐忧"
   },
   {
    "ticker": "002128.SZ",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "煤电铝一体化及新能源转型平滑了周期波动，基本面与量化得分相符。"
+   "ai_note": "大型露天煤矿成本可控，运营平稳"
   },
   {
    "ticker": "601898.SS",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "长协比例高且煤化工业务贡献增量，高股息逻辑下资金持续流入。"
+   "ai_view": "neutral",
+   "ai_adjust": 1,
+   "ai_note": "央企煤炭龙头，高股息防御属性强"
   },
   {
    "ticker": "600595.SS",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "产能转移后成本优势减弱，且公司治理与历史包袱常被量化模型忽略。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "中孚实业铝业务竞争力弱，近期大幅下挫信号不佳"
   },
   {
    "ticker": "600219.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "航空航天及汽车板高端化转型顺利，产业链完整，估值处于合理区间。"
+   "ai_note": "南山铝业产业链完整，近期走势平稳"
   },
   {
    "ticker": "002192.SZ",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "甲基卡锂矿复产进度不及预期，量化模型无法捕捉项目延期与扩产风险。"
+   "ai_adjust": -4,
+   "ai_note": "锂盐价格暴跌重创盈利，行业下行周期风险大"
   },
   {
    "ticker": "600508.SS",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "江苏本部煤炭资源逐渐枯竭，异地矿井盈利能力偏弱，长期增长受限。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "小市值煤炭股，流动性与成长性均有限"
   },
   {
    "ticker": "600490.SS",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "海外矿山地缘政治风险高，且公司历史治理问题频发，量化难以定价。"
+   "ai_adjust": -3,
+   "ai_note": "鹏欣资源历史治理争议多，海外矿产项目执行存疑"
   },
   {
    "ticker": "002379.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "标的代码与市值严重错配（实为港股中国宏桥），存在数据清洗错误风险。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "中国宏桥成本优势显著，回调后估值趋合理"
   },
   {
    "ticker": "601225.SS",
    "ai_view": "bullish",
    "ai_adjust": 3,
-   "ai_note": "核心资产盈利能力极强，新能源投资贡献增量，红利资产标杆受资金追捧。"
+   "ai_note": "陕煤动量强劲且高分红，量化分偏低未反映龙头溢价"
   },
   {
    "ticker": "601699.SS",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "喷吹煤价格受钢铁行业低迷拖累较大，量化模型对下游需求敏感度不足。"
+   "ai_adjust": 0,
+   "ai_note": "潞安环能喷吹煤细分龙头，基本面稳健"
   },
   {
    "ticker": "601899.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "铜金产量稳步增长，近期随大宗商品价格回调，长期配置价值依然显著。"
+   "ai_adjust": 1,
+   "ai_note": "紫金矿业管理优秀、铜金产量持续增长，回调提供机会"
   }
  ]
 }
