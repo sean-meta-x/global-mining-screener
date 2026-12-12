@@ -1,66 +1,66 @@
 {
- "generated_at": "2026-12-11T21:36Z",
+ "generated_at": "2026-12-12T21:36Z",
  "model": "qwen3.7-plus",
  "outlook": {
   "Gold": {
-   "multiplier": 1.05,
-   "note": "Central bank buying and rate cut expectations offset recent historical pullback."
+   "multiplier": 1.1,
+   "note": "Central bank buying and anticipated rate cuts support prices despite recent pullback."
   },
   "Silver": {
-   "multiplier": 1.1,
-   "note": "Deep discount to historical averages signals strong mean-reversion potential amid solar demand."
+   "multiplier": 1.05,
+   "note": "Strong solar panel demand offsets industrial slowdown, offering upside catch-up to gold."
   },
   "Copper": {
-   "multiplier": 1.08,
-   "note": "Structural supply deficits and energy transition demand outweigh near-term macro headwinds."
+   "multiplier": 1.05,
+   "note": "Tight concentrates and green energy transition demand offset weak Chinese property sector."
   },
   "Uranium": {
-   "multiplier": 1.15,
-   "note": "Structural primary supply deficit and renewed global nuclear build-outs support premium pricing."
+   "multiplier": 1.2,
+   "note": "Structural supply deficit and global nuclear renaissance drive strong long-term contracting."
   },
   "Lithium": {
-   "multiplier": 0.8,
-   "note": "Persistent supply glut and EV demand growth deceleration keep downward pressure on prices."
+   "multiplier": 0.85,
+   "note": "Persistent oversupply from new Australian and South American projects pressures margins."
   },
   "Nickel": {
    "multiplier": 0.85,
-   "note": "Continued surge in Indonesian supply outpaces battery and stainless steel demand growth."
+   "note": "Surging Indonesian NPI and MHP supply continues to overwhelm battery and stainless demand."
   },
   "Zinc": {
-   "multiplier": 1.05,
-   "note": "Tight concentrate markets and smelter treatment charge collapses support refined metal prices."
+   "multiplier": 1.0,
+   "note": "Mine supply constraints balance weak galvanized steel demand, resulting in a neutral outlook."
   },
   "Iron Ore": {
-   "multiplier": 0.95,
-   "note": "Weak Chinese steel margins and property sector headwinds cap upside despite steady seaborne supply."
+   "multiplier": 0.9,
+   "note": "Chinese steel production caps and property sector weakness weigh on seaborne demand."
   },
   "Coal": {
-   "multiplier": 0.9,
-   "note": "High global inventories and accelerating energy transition reduce long-term thermal coal offtake."
+   "multiplier": 0.95,
+   "note": "Adequate global inventories and renewable energy substitution limit upside despite Asian demand."
   },
   "Rare Earths": {
-   "multiplier": 0.85,
-   "note": "Weak EV motor demand and abundant Chinese supply keep light and heavy rare earth prices depressed."
+   "multiplier": 1.05,
+   "note": "Geopolitical supply risks and export controls offset by slowing EV motor demand."
   },
   "Manganese": {
    "multiplier": 1.0,
-   "note": "Balanced supply from South Africa and Gabon meets steady stainless steel and battery grade demand."
+   "note": "Steady steel production supports demand, balancing ample South African and Gabonese supply."
   },
   "PGM": {
-   "multiplier": 1.05,
-   "note": "Deep mine shaft declines in South Africa constrain supply while auto catalyst demand remains resilient."
+   "multiplier": 0.95,
+   "note": "Structural decline in internal combustion engine sales pressures long-term catalyst demand."
   },
   "Potash": {
-   "multiplier": 0.95,
-   "note": "Normalizing global supply chains and high farmer application rates ease previous geopolitical premiums."
+   "multiplier": 1.05,
+   "note": "Geopolitical supply disruptions and steady global agricultural application rates support pricing."
   },
   "Aluminum": {
    "multiplier": 1.1,
-   "note": "Smelter curtailments in China and Europe limit primary supply growth amid steady automotive demand."
+   "note": "Tight alumina supply and capped Chinese smelter capacity support primary metal prices."
   },
   "Diversified": {
    "multiplier": 1.05,
-   "note": "Balanced exposure to bulk and battery metals provides resilient cash flows and attractive dividend yields."
+   "note": "Broad commodity basket provides downside protection while retaining upside exposure to copper."
   }
  }
 }
