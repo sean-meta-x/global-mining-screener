@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:09Z",
+ "generated_at": "2026-12-12T22:09Z",
  "model": "qwen3.7-plus",
  "market": "id",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "TINS.JK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "国有锡企量化83分却月跌14%，无消息解释，警惕治理或隐性利空"
+   "ai_note": "国企治理风险，高分与近期跌幅背离明显"
   },
   {
    "ticker": "IFSH.JK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "镍矿商量化79分月涨7.5%，走势与评分匹配，暂无明显异常"
+   "ai_adjust": -1,
+   "ai_note": "小市值镍企，出口许可及合规风险"
   },
   {
    "ticker": "KKGI.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型煤企量化76分月涨14.8%动量强，但无明确催化来源"
+   "ai_note": "近期涨幅领先，无明显治理或运营风险"
   },
   {
    "ticker": "AADI.JK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "Adaro新分拆上市实体，锁定期减持及结构不确定性压制估值"
+   "ai_adjust": -3,
+   "ai_note": "新上市分拆公司，历史数据不足，估值锚缺失"
   },
   {
    "ticker": "MBAP.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型煤企量化74分月涨1.4%，走势平稳无显著风险或催化"
+   "ai_note": "中小型煤企，流动性一般，无突出风险"
   },
   {
    "ticker": "MCOL.JK",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "大型煤企量化仅70分月零涨幅，表现逊于同行，缺乏亮点"
+   "ai_adjust": 0,
+   "ai_note": "运行平稳，缺乏催化剂，维持中性"
   },
   {
    "ticker": "BSSR.JK",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "大型煤企历史治理争议，量化70分月跌3.6%，治理折价持续"
+   "ai_note": "关联交易历史较多，治理结构存疑"
   },
   {
    "ticker": "HRUM.JK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "向镍铝转型执行风险高，量化70分月跌5.8%，市场信心不足"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "向镍业务转型中，执行风险需关注"
   },
   {
    "ticker": "PTBA.JK",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "国有煤企量化70分月跌5.3%，SOE治理效率偏低制约估值"
+   "ai_note": "国企身份，分红政策存政府干预风险"
   },
   {
    "ticker": "SMGA.JK",
-   "ai_view": "red_flag",
-   "ai_adjust": -4,
-   "ai_note": "镍矿小盘股月跌逾10%无消息解释，警惕潜在稀释或经营问题"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "极小市值，流动性差，近期跌幅较大"
   },
   {
    "ticker": "GEMS.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型煤企量化68分月涨2.6%，走势平稳暂无明显催化或风险"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "存在关联交易及治理结构隐忧"
   },
   {
    "ticker": "ADRO.JK",
-   "ai_view": "caution",
+   "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "更名Alamtri推进战略转型，月跌3.7%转型期存不确定性"
+   "ai_note": "更名转型中，多元化战略执行待观察"
   },
   {
    "ticker": "NCKL.JK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "大型镍企量化仅67分月跌1.4%，镍价承压下市场情绪偏弱"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "镍供应过剩压价，扩产期负债率高企"
   },
   {
    "ticker": "DKFT.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "镍矿商量化67分月涨1.4%，无显著催化或风险信号"
+   "ai_note": "镍业务稳步扩张，近期表现相对平稳"
   },
   {
    "ticker": "DWGL.JK",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "小型煤企零涨幅量化66分，流动性或市场关注度不足"
+   "ai_note": "小型煤企，能见度低，流动性有限"
   },
   {
    "ticker": "ITMG.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "万浦集团旗下煤企量化66分偏低，月涨3.5%估值或具支撑"
+   "ai_note": "高股息标的，治理相对规范，无明显风险"
   },
   {
    "ticker": "NICL.JK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "锡矿商月跌14.3%量化66分，无消息释疑，警惕稀释或运营风险"
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "无消息暴跌逾14%，疑有未披露利空或稀释"
   },
   {
    "ticker": "ANTM.JK",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "国企镍矿巨头量化63分月跌3.2%，SOE治理效率长期存忧"
+   "ai_note": "国企，政府指令性项目或拖累股东回报"
   },
   {
    "ticker": "INDY.JK",
    "ai_view": "red_flag",
-   "ai_adjust": -4,
-   "ai_note": "月暴跌18.5%为全榜之最且无消息解释，高度警惕潜在重大风险"
+   "ai_adjust": -5,
+   "ai_note": "一月暴跌18.5%，转型战略存重大不确定性"
   },
   {
    "ticker": "TOBA.JK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "中型煤企量化61分最弱月跌2.2%，基本面动能不足"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "量化评分最低，新能源转型执行风险大"
   }
  ]
 }
