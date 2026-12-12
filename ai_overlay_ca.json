@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-11T22:47Z",
+ "generated_at": "2026-12-12T22:46Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
   {
    "ticker": "VIO.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微型勘探股无新闻且暴跌，疑为量化未识别的流动性陷阱或拉高出货。"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "微型金矿勘探商一月跌33%零新闻，量化分与市价严重背离，疑有稀释"
   },
   {
    "ticker": "LIFT.V",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "锂矿勘探处于行业寒冬，微盘股缺乏基本面支撑，暴跌反映资金出逃。"
+   "ai_adjust": -4,
+   "ai_note": "锂矿勘探商名称疑似炒作，一月跌27%无消息，高分与走势矛盾"
   },
   {
    "ticker": "MMY.V",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "老牌小型金矿生产商，业绩平稳但历史上有过治理瑕疵，需防范尾部风险。"
+   "ai_note": "小型金矿生产商表现平淡无催化，历史运营问题未解，维持中性观察"
   },
   {
    "ticker": "MJS.V",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "小型金矿生产商流动性较差，近期回调明显，需警惕隐性稀释或运营瓶颈。"
+   "ai_note": "小型金矿生产商持续下滑，堆浸运营存隐患，无新闻佐证基本面"
   },
   {
    "ticker": "THX.V",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "塞古拉金矿投产带来稳定现金流，基本面扎实，量化评分相对合理。"
+   "ai_note": "正规中型金矿生产商，科特迪瓦矿山运营稳定，无异常信号"
   },
   {
    "ticker": "SBI.TO",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "巴西小型金矿生产商，运营相对稳定，但规模较小且近期随金价回调。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "巴西矿区环保许可风险高，股价持续下滑无公告解释，需警惕"
   },
   {
    "ticker": "STGO.TO",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "蒙古国金矿生产商，虽有产量增长，但需警惕当地地缘政治与社区许可风险。"
+   "ai_adjust": -4,
+   "ai_note": "蒙古政治许可风险高企，一月跌19%无公告，或隐含运营问题"
   },
   {
    "ticker": "YMC.CN",
    "ai_view": "red_flag",
-   "ai_adjust": -10,
-   "ai_note": "毫无新闻且单月暴跌近四成，典型的僵尸勘探股，量化模型严重误判。"
+   "ai_adjust": -8,
+   "ai_note": "CSE微型壳股名称泛化，一月暴跌39%零消息，高度疑似促销标的"
   },
   {
    "ticker": "V.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "铀矿微盘勘探股，无实质利好且遭资金抛弃，存在极高的稀释与退市风险。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "微型铀矿商一月跌24%无新闻，铀板块走强却逆势下跌存疑"
   },
   {
    "ticker": "STUD.V",
    "ai_view": "red_flag",
-   "ai_adjust": -9,
-   "ai_note": "名称与行业分类错位，单月暴跌且无新闻，属典型的高风险垃圾微盘股。"
+   "ai_adjust": -8,
+   "ai_note": "名称铀矿却归类金矿，市值仅千万，一月跌33%信息混乱疑炒作"
   },
   {
    "ticker": "IBAT.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "电池金属微盘勘探股，在金属熊市中毫无抗跌性，量化高分属数据幻觉。"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "微型勘探商名称促销化严重，一月跌33%零消息，稀释风险大"
   },
   {
    "ticker": "IPT.V",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "墨西哥银矿生产商，近期面临当地社区与环保许可压力，运营存在不确定性。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "墨西哥小型银矿商，政策风险上升但跌幅可控，暂无重大异常"
   },
   {
    "ticker": "CEXY.CN",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "铜矿微盘勘探股，无新闻且大幅下挫，流动性枯竭，量化模型失效。"
+   "ai_adjust": -7,
+   "ai_note": "CSE微型铜矿商名称泛化，一月跌17%无消息，壳股特征明显"
   },
   {
    "ticker": "AFM.V",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "刚果金锡矿生产商，现金流虽好但地缘政治风险极高，需下调估值溢价。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "正规锡矿中型生产商，刚果金风险已定价，波动在合理范围"
   },
   {
    "ticker": "APM.TO",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "玻利维亚金矿生产商，当地政策与社区关系风险突出，量化低估了主权风险。"
+   "ai_adjust": -2,
+   "ai_note": "玻利维亚金矿商政治风险较高，但为已知实体，小幅下跌可接受"
   },
   {
    "ticker": "LAB.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "微盘金矿勘探股，单月跌幅达两成且无消息面支撑，谨防内幕交易或资金盘。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "纽芬兰微型金矿商市值仅千万，一月跌20%无新闻，疑有稀释"
   },
   {
    "ticker": "IRV.CN",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "唯一微涨的微盘勘探股，但缺乏实质基本面改善，逆势上涨多为资金炒作。"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "CSE微型股无新闻却逆势涨11%，高度疑似促销拉升需警惕"
   },
   {
    "ticker": "JUGR.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "微盘金矿勘探股，无新闻且持续阴跌，流动性极差，量化高分缺乏逻辑。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "卑诗省小型金矿商一月跌16%无消息，典型微矿商沉寂状态"
   },
   {
    "ticker": "FVI.TO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "大型银金矿生产商，近期管理层变动及并购带来整合风险，但底盘相对稳固。"
+   "ai_note": "正规中型银金矿生产商市值36亿，股价波动属正常市场行为"
   },
   {
-   "ticker": "MANU.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "名称与行业分类再次错位，微盘铀矿股无实质进展，量化评分存在严重盲区。"
+   "ticker": "LAC.TO",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "锂矿开发商受板块拖累大跌30%，Thacker Pass融资压力值得关注"
   }
  ]
 }
