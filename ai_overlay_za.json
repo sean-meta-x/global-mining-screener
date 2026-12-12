@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:04Z",
+ "generated_at": "2026-12-12T22:04Z",
  "model": "qwen3.7-plus",
  "market": "za",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "MRF.JO",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "流动性极差且依赖大股东，量化高分存在失真风险。"
+   "ai_note": "小盘铬矿股流动性差，治理历史存疑，量化高分或失真"
   },
   {
    "ticker": "KIO.JO",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "南非铁路物流瓶颈严重制约铁矿石出口与产量兑现。"
+   "ai_note": "Transnet物流瓶颈制约产量，中国需求疲软压制铁矿价格"
   },
   {
    "ticker": "APH.JO",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "刚果金矿区面临严重的物流瓶颈与地缘政治管辖风险。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "刚果金地缘风险被低估，但锡价强劲支撑基本面"
   },
   {
    "ticker": "THA.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "津巴布韦面临恶性通胀与电力短缺，资产安全性存疑。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "PGM价格走弱叠加运营挑战，月跌近13%需警惕"
   },
   {
    "ticker": "IMP.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "铂族金属价格持续低迷，高成本矿山面临现金流压力。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "PGM板块承压但运营稳健，相对抗跌表现中性"
   },
   {
    "ticker": "SSW.JO",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "历史上有频繁稀释股权记录，且深部开采成本居高不下。"
-  },
-  {
-   "ticker": "SLG.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -10,
-   "ai_note": "市值极小且单月暴跌超30%，存在严重的流动性与退市风险。"
+   "ai_adjust": -3,
+   "ai_note": "多元化战略执行存疑，劳工及运营风险持续拖累"
   },
   {
    "ticker": "JBL.JO",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "公司结构复杂且常有过度营销嫌疑，需警惕估值泡沫。"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "微型股暴跌17%，公司历来有过度宣传及资本配置劣迹"
   },
   {
    "ticker": "ARI.JO",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "管理层优秀但受累于铂族金属周期下行，基本面尚可。"
+   "ai_adjust": -2,
+   "ai_note": "管理层稳健但PGM敞口拖累，板块逆风下估值合理"
   },
   {
    "ticker": "PAN.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "尾矿项目执行良好，但南非金矿整体面临品位下降挑战。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "金价强势仍下跌6%，或存在隐性成本压力或安全隐患"
   },
   {
    "ticker": "EXX.JO",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "煤炭业务受ESG融资限制，且受困于南非铁路运力不足。"
+   "ai_adjust": 1,
+   "ai_note": "煤炭现金流强劲但ESG逆风，正收益反映短期韧性"
   },
   {
    "ticker": "HAR.JO",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "产量增长依赖并购，南非深部矿井的通胀与罢工风险犹存。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "高成本矿企金价强势仍跌，历史频繁稀释性收购"
   },
   {
    "ticker": "TGA.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "虽短期分红高，但煤炭资产长期面临搁浅资产与ESG风险。"
-  },
-  {
-   "ticker": "GFI.JO",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "全球资产组合分散了风险，但南非本土矿山成本压力较大。"
+   "ai_adjust": 1,
+   "ai_note": "纯煤炭标的ESG压力大，但短期现金流支撑股价"
   },
   {
    "ticker": "VAL.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "作为低品位资产剥离标的，在铂价下行期极易陷入现金流失血。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "新拆分上市缺乏独立运营记录，PGM逆风下前景不明"
+  },
+  {
+   "ticker": "GFI.JO",
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "金价强势叠加优秀运营执行力，月涨11%动能充足"
   },
   {
    "ticker": "ANG.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "成功转型为全球化矿企，但近期股价回调反映金价高位震荡。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "金价大涨却逆势跌8%，加纳等矿区运营问题持续"
   },
   {
    "ticker": "NPH.JO",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "属于行业内低成本生产商，但难以完全对冲铂族金属价格暴跌。"
-  },
-  {
-   "ticker": "EPS.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -10,
-   "ai_note": "极小市值股票单月暴涨48%，高度疑似资金操纵或流动性陷阱。"
+   "ai_adjust": 1,
+   "ai_note": "PGM板块中运营较优者，逆势上涨显示管理质量"
   },
   {
    "ticker": "DRD.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "尾矿回收成本优势明显，但利润空间受限于金价波动与电费。"
+   "ai_note": "地表尾矿项目风险低但增长有限，股价平稳符合预期"
+  },
+  {
+   "ticker": "EPS.JO",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "微型股月暴涨48%无任何新闻，高度疑似炒作操纵"
   },
   {
    "ticker": "ORN.JO",
    "ai_view": "red_flag",
-   "ai_adjust": -10,
-   "ai_note": "勘探阶段公司单月暴跌且无消息，极可能遭遇钻探失败或融资断裂。"
+   "ai_adjust": -7,
+   "ai_note": "勘探公司暴跌33%无公告，极可能钻探失败或融资困难"
+  },
+  {
+   "ticker": "BHG.JO",
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "BHP或从JSE退市造成不确定性，铜价走弱施压估值"
   }
  ]
 }
