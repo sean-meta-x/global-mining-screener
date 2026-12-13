@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-12T22:46Z",
+ "generated_at": "2026-12-13T22:47Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
   {
    "ticker": "VIO.V",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型金矿勘探商一月跌33%零新闻，量化分与市价严重背离，疑有稀释"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "微型金矿股缺乏新闻且大跌，流动性极差或已沦为僵尸股。"
   },
   {
    "ticker": "LIFT.V",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "锂矿勘探商名称疑似炒作，一月跌27%无消息，高分与走势矛盾"
+   "ai_adjust": -5,
+   "ai_note": "锂矿勘探股无新闻且持续下跌，需警惕融资稀释风险。"
   },
   {
    "ticker": "MMY.V",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "小型金矿生产商表现平淡无催化，历史运营问题未解，维持中性观察"
+   "ai_view": "red_flag",
+   "ai_adjust": -10,
+   "ai_note": "Monument长期缺乏实质性运营与新闻，面临严重流动性与退市风险。"
   },
   {
    "ticker": "MJS.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小型金矿生产商持续下滑，堆浸运营存隐患，无新闻佐证基本面"
+   "ai_adjust": -4,
+   "ai_note": "微型金矿股无新闻支撑，下跌中需防范隐性稀释或项目停滞。"
   },
   {
    "ticker": "THX.V",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "正规中型金矿生产商，科特迪瓦矿山运营稳定，无异常信号"
+   "ai_note": "中型黄金生产商基本面尚可，近期回调属正常市场波动。"
   },
   {
    "ticker": "SBI.TO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "巴西矿区环保许可风险高，股价持续下滑无公告解释，需警惕"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "Serabi为成熟黄金生产商，无重大负面新闻，估值相对合理。"
   },
   {
    "ticker": "STGO.TO",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "蒙古政治许可风险高企，一月跌19%无公告，或隐含运营问题"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "Steppe Gold为正常生产矿企，近期下跌主要受金价波动影响。"
   },
   {
    "ticker": "YMC.CN",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "CSE微型壳股名称泛化，一月暴跌39%零消息，高度疑似促销标的"
+   "ai_adjust": -9,
+   "ai_note": "CSE微型股无新闻且暴跌超38%，极大概率为缺乏流动性的僵尸股。"
   },
   {
    "ticker": "V.V",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "微型铀矿商一月跌24%无新闻，铀板块走强却逆势下跌存疑"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "铀矿微型勘探股毫无消息且大跌，需警惕资金链断裂或项目失败。"
   },
   {
    "ticker": "STUD.V",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "名称铀矿却归类金矿，市值仅千万，一月跌33%信息混乱疑炒作"
+   "ai_adjust": -9,
+   "ai_note": "市值仅千万且暴跌三分之一，无新闻支撑的微型股多为炒作后的一地鸡毛。"
   },
   {
    "ticker": "IBAT.V",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型勘探商名称促销化严重，一月跌33%零消息，稀释风险大"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "电池金属微型股无新闻且大跌，流动性枯竭与融资稀释风险极高。"
   },
   {
    "ticker": "IPT.V",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "墨西哥小型银矿商，政策风险上升但跌幅可控，暂无重大异常"
+   "ai_view": "caution",
+   "ai_adjust": -6,
+   "ai_note": "Impact Silver长期受困于运营与流动性问题，需警惕潜在债务或稀释。"
   },
   {
    "ticker": "CEXY.CN",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "CSE微型铜矿商名称泛化，一月跌17%无消息，壳股特征明显"
+   "ai_adjust": -9,
+   "ai_note": "CSE微型铜矿股无新闻且大跌，典型的炒作退潮后流动性丧失。"
   },
   {
    "ticker": "AFM.V",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "正规锡矿中型生产商，刚果金风险已定价，波动在合理范围"
-  },
-  {
-   "ticker": "APM.TO",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "玻利维亚金矿商政治风险较高，但为已知实体，小幅下跌可接受"
+   "ai_note": "Alphamin为锡矿中型生产商，基本面扎实，近期下跌属行业正常调整。"
   },
   {
    "ticker": "LAB.V",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "纽芬兰微型金矿商市值仅千万，一月跌20%无新闻，疑有稀释"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "市值仅千万且无新闻，微型勘探股在下跌中极易遭遇融资困难。"
+  },
+  {
+   "ticker": "APM.TO",
+   "ai_view": "red_flag",
+   "ai_adjust": -10,
+   "ai_note": "Andean Precious曾面临严重财务与治理危机，退市与合规风险极高。"
   },
   {
    "ticker": "IRV.CN",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "CSE微型股无新闻却逆势涨11%，高度疑似促销拉升需警惕"
+   "ai_adjust": -7,
+   "ai_note": "CSE微型股逆势上涨却无新闻支撑，极大概率为庄家拉高出货的Promotion。"
   },
   {
    "ticker": "JUGR.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "卑诗省小型金矿商一月跌16%无消息，典型微矿商沉寂状态"
+   "ai_adjust": -5,
+   "ai_note": "微型金矿勘探股无新闻且下跌，需防范钻井失败或后续融资稀释。"
   },
   {
    "ticker": "FVI.TO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "正规中型银金矿生产商市值36亿，股价波动属正常市场行为"
+   "ai_note": "Fortuna为大型银金矿商，基本面稳健，短期回调无需过度悲观。"
   },
   {
-   "ticker": "LAC.TO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "锂矿开发商受板块拖累大跌30%，Thacker Pass融资压力值得关注"
+   "ticker": "MANU.V",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "微型铀矿股无新闻且下跌，市值过小极易受流动性枯竭与稀释打击。"
   }
  ]
 }
