@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-12T22:04Z",
+ "generated_at": "2026-12-13T22:03Z",
  "model": "qwen3.7-plus",
  "market": "za",
  "items": [
   {
    "ticker": "MRF.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小盘铬矿股流动性差，治理历史存疑，量化高分或失真"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "铬矿小盘股流动性差，量化高分需警惕南非ESG与治理风险。"
   },
   {
    "ticker": "KIO.JO",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "Transnet物流瓶颈制约产量，中国需求疲软压制铁矿价格"
+   "ai_adjust": 0,
+   "ai_note": "铁矿巨头基本面稳健，但受中国需求及铁矿石价格波动影响。"
   },
   {
    "ticker": "APH.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "刚果金地缘风险被低估，但锡价强劲支撑基本面"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "刚果(金)高品位锡矿盈利好，但地缘政治与政策风险极高。"
   },
   {
    "ticker": "THA.JO",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "PGM价格走弱叠加运营挑战，月跌近13%需警惕"
+   "ai_note": "铂族金属价格暴跌导致业绩承压，量化模型可能未充分反映。"
   },
   {
    "ticker": "IMP.JO",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "PGM板块承压但运营稳健，相对抗跌表现中性"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "同样受累于铂钯价格低迷，且南非深部开采成本居高不下。"
   },
   {
    "ticker": "SSW.JO",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "多元化战略执行存疑，劳工及运营风险持续拖累"
+   "ai_adjust": -4,
+   "ai_note": "深部矿井成本高昂且面临劳工与ESG风险，铂族业务拖累大。"
   },
   {
    "ticker": "JBL.JO",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "微型股暴跌17%，公司历来有过度宣传及资本配置劣迹"
+   "ai_adjust": -6,
+   "ai_note": "尾矿项目结构复杂，公司常有促销嫌疑，需警惕股权稀释风险。"
   },
   {
    "ticker": "ARI.JO",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "管理层稳健但PGM敞口拖累，板块逆风下估值合理"
+   "ai_adjust": 0,
+   "ai_note": "管理层运营能力强，但铂族金属敞口较大，整体表现中性。"
   },
   {
    "ticker": "PAN.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "金价强势仍下跌6%，或存在隐性成本压力或安全隐患"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "黄金资产质地优良，管理层稳健，具备一定抗风险与增长能力。"
   },
   {
    "ticker": "EXX.JO",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "煤炭现金流强劲但ESG逆风，正收益反映短期韧性"
+   "ai_adjust": 0,
+   "ai_note": "煤炭业务现金流强劲，但长期面临能源转型与ESG撤资风险。"
   },
   {
    "ticker": "HAR.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "高成本矿企金价强势仍跌，历史频繁稀释性收购"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "黄金价格提供支撑，但深部开采成本偏高，业绩弹性受限。"
   },
   {
    "ticker": "TGA.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "纯煤炭标的ESG压力大，但短期现金流支撑股价"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "纯煤炭资产面临极大的ESG与转型风险，高股息难掩长期隐患。"
   },
   {
    "ticker": "VAL.JO",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "新拆分上市缺乏独立运营记录，PGM逆风下前景不明"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "铂族金属标的流动性存疑，需警惕小盘股常见的稀释与治理问题。"
   },
   {
    "ticker": "GFI.JO",
    "ai_view": "bullish",
    "ai_adjust": 3,
-   "ai_note": "金价强势叠加优秀运营执行力，月涨11%动能充足"
+   "ai_note": "黄金业务势头强劲，海外资产贡献增加，具备明显的上涨催化。"
   },
   {
    "ticker": "ANG.JO",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "金价大涨却逆势跌8%，加纳等矿区运营问题持续"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "黄金巨头资产优质，但近期股价表现落后于同行，需等待催化。"
   },
   {
    "ticker": "NPH.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "PGM板块中运营较优者，逆势上涨显示管理质量"
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "南非成本最低的铂族矿商，浅部开采优势明显，基本面最优选。"
   },
   {
    "ticker": "DRD.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "地表尾矿项目风险低但增长有限，股价平稳符合预期"
-  },
-  {
-   "ticker": "EPS.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微型股月暴涨48%无任何新闻，高度疑似炒作操纵"
+   "ai_note": "地表尾矿回收项目利润率较低，缺乏高弹性，表现中规中矩。"
   },
   {
    "ticker": "ORN.JO",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "勘探公司暴跌33%无公告，极可能钻探失败或融资困难"
+   "ai_adjust": -8,
+   "ai_note": "铜矿勘探阶段，股价大跌或暗示钻探不及预期或融资困难。"
   },
   {
    "ticker": "BHG.JO",
    "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "全球矿业巨头，流动性极佳，受南非单一市场风险影响较小。"
+  },
+  {
+   "ticker": "S32.JO",
+   "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "BHP或从JSE退市造成不确定性，铜价走弱施压估值"
+   "ai_note": "锰矿业务易受极端天气影响，近期产量波动导致量化评分下降。"
   }
  ]
 }
