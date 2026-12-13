@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T22:00Z",
+ "generated_at": "2026-12-13T21:59Z",
  "model": "qwen3.7-plus",
  "market": "uk",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "THX.L",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "塞内加尔金矿运营稳定，无重大风险信号"
+   "ai_note": "科特迪瓦Seguela金矿运营稳定，无重大风险信号"
   },
   {
    "ticker": "SRB.L",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "巴西小型金矿商，历史治理存疑且近期跌幅异常"
+   "ai_note": "巴西矿区许可风险犹存，小市值流动性堪忧"
   },
   {
    "ticker": "POW.L",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型镍矿勘探商，无收入高稀释风险，量化评分虚高"
+   "ai_adjust": -4,
+   "ai_note": "微型镍矿勘探商，融资稀释风险高，镍价低迷"
   },
   {
    "ticker": "ZIOC.L",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "铁矿项目长期停滞，反复融资稀释，涨幅可疑或有炒作"
+   "ai_adjust": -8,
+   "ai_note": "刚果铁矿项目停滞十余年，典型僵尸项目"
   },
   {
    "ticker": "SLP.L",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "南非PGM生产商，铂族金属价格疲软拖累业绩"
+   "ai_note": "南非PGM尾矿商，铂族金属价格疲软，电力风险"
   },
   {
    "ticker": "CMCL.L",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "津巴布韦运营，地缘政治与治理风险量化未充分反映"
+   "ai_note": "津巴布韦政治风险高，Blanket矿运营存不确定性"
   },
   {
    "ticker": "CAML.L",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "铜矿基本面稳健，近期跌幅或与金属价格波动有关"
+   "ai_note": "北马其顿铜矿运营正常，回调幅度尚可接受"
   },
   {
    "ticker": "RSG.L",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "马里矿区存在安全风险，但整体运营尚可"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "马里地缘政治风险显著，Syama矿安全存隐患"
   },
   {
    "ticker": "ATYM.L",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "西班牙铜矿运营良好，无新闻跌幅属正常波动"
+   "ai_note": "西班牙Riotinto铜矿运营稳健，司法管辖区优良"
   },
   {
-   "ticker": "KAV.L",
+   "ticker": "AAZ.L",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "微型镍勘探商单月暴跌25%无公告，疑似钻探失败或稀释"
-  },
-  {
-   "ticker": "EDV.L",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型金矿商，西非运营风险已部分反映在估值中"
+   "ai_adjust": -6,
+   "ai_note": "阿塞拜疆合同纠纷频发，治理风险突出"
   },
   {
    "ticker": "JLP.L",
    "ai_view": "red_flag",
    "ai_adjust": -7,
-   "ai_note": "小型PGM商暴跌22%，历史有推广炒作和治理问题"
+   "ai_note": "暴跌逾两成，历史稀释严重，治理存疑"
   },
   {
-   "ticker": "PAF.L",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "南非金矿商运营稳定，跌幅反映行业整体走势"
+   "ticker": "EDV.L",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "萨赫勒地区暴露风险，但大型矿企抗风险力强"
   },
   {
    "ticker": "ALTN.L",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "哈萨克斯坦金矿商，治理与地缘风险被量化低估"
+   "ai_note": "哈萨克斯坦政策风险上升，股价跌幅明显"
+  },
+  {
+   "ticker": "PAF.L",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "南非金矿管理相对稳健，回调属行业正常波动"
   },
   {
    "ticker": "GGP.L",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "Havieron项目仍处开发阶段，涨幅缺乏基本面支撑"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "可能涉及并购事项，需关注交易进展"
   },
   {
    "ticker": "HOC.L",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "秘鲁阿根廷金矿运营正常，跌幅在合理范围内"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "秘鲁社区与政治风险持续，运营环境承压"
   },
   {
    "ticker": "THS.L",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "南非PGM商治理记录不佳，关联交易频繁需警惕"
-  },
-  {
-   "ticker": "AAZ.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "阿塞拜疆金矿商治理问题严重，审计师曾辞职"
+   "ai_note": "南非PGM生产商，铂价低迷叠加电力短缺"
   },
   {
    "ticker": "KEFI.L",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "埃塞俄比亚开发项目，政治风险高且面临稀释"
+   "ai_adjust": -3,
+   "ai_note": "埃塞俄比亚项目延期风险高，小型开发商资金紧"
   },
   {
    "ticker": "TGA.L",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "南非煤炭商面临ESG逆风，涨幅或为短期反弹"
+   "ai_adjust": 0,
+   "ai_note": "南非煤炭盈利尚可，但ESG逆风长期存在"
+  },
+  {
+   "ticker": "KOD.L",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "锂价崩盘叠加西非高风险，微型勘探商前景堪忧"
   }
  ]
 }
