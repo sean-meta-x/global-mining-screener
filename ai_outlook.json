@@ -1,66 +1,66 @@
 {
- "generated_at": "2026-12-12T21:36Z",
+ "generated_at": "2026-12-13T21:36Z",
  "model": "qwen3.7-plus",
  "outlook": {
   "Gold": {
    "multiplier": 1.1,
-   "note": "Central bank buying and anticipated rate cuts support prices despite recent pullback."
+   "note": "Central bank accumulation and anticipated rate cuts"
   },
   "Silver": {
-   "multiplier": 1.05,
-   "note": "Strong solar panel demand offsets industrial slowdown, offering upside catch-up to gold."
+   "multiplier": 1.15,
+   "note": "Robust solar demand and monetary premium recovery"
   },
   "Copper": {
    "multiplier": 1.05,
-   "note": "Tight concentrates and green energy transition demand offset weak Chinese property sector."
+   "note": "Tight concentrate market offsets near-term macro softness"
   },
   "Uranium": {
-   "multiplier": 1.2,
-   "note": "Structural supply deficit and global nuclear renaissance drive strong long-term contracting."
+   "multiplier": 1.25,
+   "note": "Structural supply deficit amid global nuclear restarts"
   },
   "Lithium": {
-   "multiplier": 0.85,
-   "note": "Persistent oversupply from new Australian and South American projects pressures margins."
+   "multiplier": 0.8,
+   "note": "Near-term oversupply and moderating EV demand growth"
   },
   "Nickel": {
    "multiplier": 0.85,
-   "note": "Surging Indonesian NPI and MHP supply continues to overwhelm battery and stainless demand."
+   "note": "Indonesian supply surge outpacing battery sector demand"
   },
   "Zinc": {
-   "multiplier": 1.0,
-   "note": "Mine supply constraints balance weak galvanized steel demand, resulting in a neutral outlook."
+   "multiplier": 1.1,
+   "note": "Severe mine supply constraints and smelter bottlenecks"
   },
   "Iron Ore": {
-   "multiplier": 0.9,
-   "note": "Chinese steel production caps and property sector weakness weigh on seaborne demand."
+   "multiplier": 0.85,
+   "note": "Persistent weakness in Chinese property sector steel demand"
   },
   "Coal": {
-   "multiplier": 0.95,
-   "note": "Adequate global inventories and renewable energy substitution limit upside despite Asian demand."
+   "multiplier": 0.9,
+   "note": "Peaking thermal demand and ample seaborne supply availability"
   },
   "Rare Earths": {
    "multiplier": 1.05,
-   "note": "Geopolitical supply risks and export controls offset by slowing EV motor demand."
+   "note": "Strategic export controls offsetting weak EV motor demand"
   },
   "Manganese": {
-   "multiplier": 1.0,
-   "note": "Steady steel production supports demand, balancing ample South African and Gabonese supply."
+   "multiplier": 0.95,
+   "note": "Soft steel production offset by South African logistics bottlenecks"
   },
   "PGM": {
-   "multiplier": 0.95,
-   "note": "Structural decline in internal combustion engine sales pressures long-term catalyst demand."
+   "multiplier": 0.9,
+   "note": "Weak global auto manufacturing and elevated recycling volumes"
   },
   "Potash": {
-   "multiplier": 1.05,
-   "note": "Geopolitical supply disruptions and steady global agricultural application rates support pricing."
+   "multiplier": 0.95,
+   "note": "Normalizing global supply chains easing previous premium pricing"
   },
   "Aluminum": {
-   "multiplier": 1.1,
-   "note": "Tight alumina supply and capped Chinese smelter capacity support primary metal prices."
+   "multiplier": 1.15,
+   "note": "Strict Chinese capacity caps and strong renewable sector demand"
   },
   "Diversified": {
    "multiplier": 1.05,
-   "note": "Broad commodity basket provides downside protection while retaining upside exposure to copper."
+   "note": "Balanced exposure to precious metals offsets base metal cyclicality"
   }
  }
 }
