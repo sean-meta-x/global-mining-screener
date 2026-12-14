@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-13T22:07Z",
+ "generated_at": "2026-12-14T22:08Z",
  "model": "qwen3.7-plus",
  "market": "id",
  "items": [
   {
    "ticker": "TINS.JK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "量化高分与一月跌幅14%严重背离，印尼锡矿走私治理风险被忽视"
+   "ai_adjust": -3,
+   "ai_note": "国有锡企，股价大跌18%无消息解释，需警惕政策干预与治理风险"
   },
   {
    "ticker": "IFSH.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "小市值镍企，动量尚可但下游化政策执行存不确定性"
+   "ai_note": "镍矿小盘股，走势平稳无明显催化剂或风险信号"
   },
   {
    "ticker": "KKGI.JK",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "月涨近15%动量强劲，但煤炭长期需求逻辑未改善"
-  },
-  {
-   "ticker": "AADI.JK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "从ADRO分拆上市的新实体，独立运营历史和治理结构尚未验证"
+   "ai_adjust": 0,
+   "ai_note": "中型煤企小幅上涨，无 headlines 支撑，维持中性"
   },
   {
    "ticker": "MBAP.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型煤企表现平稳，无显著催化或风险信号"
+   "ai_note": "中型煤企波动温和，无异常信号"
+  },
+  {
+   "ticker": "AADI.JK",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "从ADRO拆分新上市，业务结构与治理尚待验证，存在折价风险"
+  },
+  {
+   "ticker": "PTBA.JK",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "国有煤矿，跌幅7%叠加治理与分红政策不确定性"
   },
   {
    "ticker": "MCOL.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "大市值煤炭股横盘整理，缺乏明确方向"
+   "ai_note": "大型煤企走势平稳，无显著风险或催化剂"
   },
   {
    "ticker": "HRUM.JK",
    "ai_view": "caution",
-   "ai_adjust": -1,
-   "ai_note": "煤炭主业承压叠加镍业务转型，资本开支压力上升"
-  },
-  {
-   "ticker": "PTBA.JK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "国企煤炭龙头，分红稳定但煤价下行周期估值受限"
+   "ai_adjust": -3,
+   "ai_note": "跌幅11%无公开原因，需排查运营或治理层面隐忧"
   },
   {
    "ticker": "BSSR.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "家族控股煤企，治理溢价有限但经营稳健"
+   "ai_note": "大型煤企跌幅温和，无异常信号"
   },
   {
    "ticker": "SMGA.JK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小市值镍企月跌逾10%，流动性差且镍价低迷冲击大"
+   "ai_adjust": -4,
+   "ai_note": "镍矿小盘股暴跌15%，流动性差且无消息，警惕基本面恶化"
   },
   {
    "ticker": "GEMS.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "大型煤炭生产商，走势平稳无明显异常"
+   "ai_note": "大型煤企走势持平，无显著事件驱动"
   },
   {
    "ticker": "ADRO.JK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "剥离煤炭资产后转型绿色能源，战略执行风险高"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "更名转型中，铝业务多元化尚早期，治理复杂度上升"
   },
   {
    "ticker": "NCKL.JK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "Trimegah集团关联交易频繁，治理折价风险持续存在"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "镍价承压，大盘镍企跌幅6%属板块联动，暂无个股风险"
   },
   {
    "ticker": "DKFT.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中小型镍生产商，无突出亮点或明显风险"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "镍矿中盘股跌近9%，无消息解释，需关注矿权与产能风险"
   },
   {
    "ticker": "DWGL.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "小型煤炭企业，横盘运行缺乏催化"
+   "ai_note": "小型煤企微涨，无显著信号"
   },
   {
    "ticker": "ITMG.JK",
    "ai_view": "neutral",
    "ai_adjust": 1,
-   "ai_note": "Banpu旗下高分红煤企，月涨3.5%具防御价值"
+   "ai_note": "Banpu旗下，逆势上涨2.4%，管理层执行力较强"
   },
   {
    "ticker": "NICL.JK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "锡企月跌14%且无利好支撑，行业逆风下小企承压明显"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "锡矿股暴跌21%无任何公告，高度疑似内幕信息或流动性危机"
   },
   {
    "ticker": "ANTM.JK",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "国企镍龙头受政府干预风险大，镍价疲软拖累业绩"
+   "ai_note": "国有镍企，政策与治理风险长期存在，矿权分配不透明"
   },
   {
    "ticker": "INDY.JK",
    "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "月暴跌18.5%，跨界投资数字资产引发治理与资金挪用疑虑"
+   "ai_adjust": -7,
+   "ai_note": "单月暴跌24%且零公告，可能存在未披露的重大利空或治理问题"
   },
   {
    "ticker": "TOBA.JK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "煤炭加电力双主业，转型可再生能源进展缓慢"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "中型煤企跌8%，能源转型叙事下估值承压，需关注现金流"
   }
  ]
 }
