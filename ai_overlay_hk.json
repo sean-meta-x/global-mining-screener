@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T22:13Z",
+ "generated_at": "2026-12-14T22:14Z",
  "model": "qwen3.7-plus",
  "market": "hk",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "1712.HK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "澳洲金矿生产商，运营稳定，无明显治理或稀释风险。"
+   "ai_note": "澳洲金矿基本面稳健，量化高分合理，无明显隐藏风险。"
   },
   {
    "ticker": "2489.HK",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "新上市金矿企，治理透明度及运营历史较短需观察。"
+   "ai_note": "次新股叠加海外矿山，流动性与地缘风险需小幅折价。"
   },
   {
    "ticker": "0621.HK",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "勘探阶段无收入，高度依赖融资，稀释风险极大。"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "南非金矿项目长期停滞，典型仙股特征，量化高分失真。"
   },
   {
    "ticker": "1229.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "市值仅七千七百万，流动性极差，壳股特征明显。"
-  },
-  {
-   "ticker": "1303.HK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小市值煤炭股，治理质量及业务持续性存疑。"
+   "ai_adjust": -10,
+   "ai_note": "市值不足八千万的极小盘仙股，流动性枯竭且存财技风险。"
   },
   {
    "ticker": "0433.HK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "历史上有治理及重组问题，钼价波动放大风险。"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "老牌壳股，基本面差且常有资本运作，量化模型易被误导。"
   },
   {
    "ticker": "9696.HK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "收购SQM后债务高企，锂价下行周期压力显著。"
-  },
-  {
-   "ticker": "2600.HK",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "央企背景稳定，但铝价周期性承压，弹性有限。"
+   "ai_adjust": -2,
+   "ai_note": "锂价处于周期底部，虽为巨头但需警惕资产负债表压力。"
   },
   {
    "ticker": "1208.HK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "秘鲁Las Bambas社区封锁风险反复，产量受扰。"
+   "ai_note": "秘鲁社区阻工是长期痛点，项目运营稳定性存疑需折价。"
+  },
+  {
+   "ticker": "2600.HK",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "大型国企铝业龙头，基本面透明，受宏观周期主导无暗雷。"
   },
   {
    "ticker": "1258.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "央企背景赞比亚铜矿，政治风险可控但弹性一般。"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "赞比亚铜矿运营优秀且分红慷慨，基本面优于量化评分。"
   },
   {
    "ticker": "3636.HK",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "新上市铜企，治理及运营历史较短，信息有限。"
+   "ai_note": "次新铜企，海外项目落地进度与产能爬坡需持续跟踪验证。"
   },
   {
    "ticker": "1378.HK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "民企铝龙头，历史财务争议及高负债需警惕。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "民营铝业巨头，高分红但受煤炭成本及铝价波动影响大。"
   },
   {
    "ticker": "1898.HK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "央企煤企估值合理，长期受能源转型压制但短期稳。"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "高股息煤炭龙头，防御属性强，近期逆势上涨显资金青睐。"
   },
   {
    "ticker": "2362.HK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "非洲镍矿运营，政治及汇率风险较高，跌幅偏大。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "非洲镍钴项目受新能源金属价格低迷拖累，短期缺乏催化。"
   },
   {
    "ticker": "2302.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "铀矿小盘股，铀价波动大，流动性一般。"
-  },
-  {
-   "ticker": "2610.HK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "与母公司关联交易频繁，独立性存疑。"
+   "ai_adjust": -3,
+   "ai_note": "铀矿概念炒作居多，实际产量与利润贡献有限，谨防预期落空。"
   },
   {
    "ticker": "1091.HK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "锰业小盘股，商品价格敏感度高，下行风险大。"
-  },
-  {
-   "ticker": "8203.HK",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "市值仅四千二百万，壳股风险极高，流动性极差。"
-  },
-  {
-   "ticker": "0975.HK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "经历过债务重组，蒙古政策及出口风险犹存。"
+   "ai_adjust": -3,
+   "ai_note": "锰价下跌叠加电池级需求不及预期，近期大跌反映基本面恶化。"
   },
   {
    "ticker": "2099.HK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "加拿大矿山许可审批存在不确定性，产量受扰。"
+   "ai_adjust": -4,
+   "ai_note": "甲玛矿此前滑坡事故影响深远，复产进度与合规成本需警惕。"
+  },
+  {
+   "ticker": "8203.HK",
+   "ai_view": "red_flag",
+   "ai_adjust": -10,
+   "ai_note": "市值不足五千万的极微盘仙股，随时面临合股供股等财技收割。"
+  },
+  {
+   "ticker": "0975.HK",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "蒙古煤炭洗选企业，受中蒙通关效率及煤价影响，基本面平稳。"
+  },
+  {
+   "ticker": "3833.HK",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "国企背景镍矿企业，经营稳健但受镍价低迷压制，缺乏弹性。"
+  },
+  {
+   "ticker": "2610.HK",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "母公司分拆上市，存在关联交易与同业竞争问题，治理存折价。"
   }
  ]
 }
