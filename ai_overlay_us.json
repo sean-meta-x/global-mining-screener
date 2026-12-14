@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-13T21:49Z",
+ "generated_at": "2026-12-14T21:50Z",
  "model": "qwen3.7-plus",
  "market": "us",
  "items": [
   {
-   "ticker": "JAGU",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "微型铀矿勘探股，无新闻无催化，暴跌近四成疑似稀释或钻探失败"
-  },
-  {
    "ticker": "IONR",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "锂矿开发商零消息流，Rhyolite Ridge项目许可与融资风险被量化模型忽略"
+   "ai_adjust": -5,
+   "ai_note": "福特撤资且BLM许可延迟，资金与审批风险被量化模型低估。"
+  },
+  {
+   "ticker": "JAGU",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "市值仅千万且暴跌，典型微盘铀矿炒作或面临严重稀释风险。"
   },
   {
    "ticker": "REA",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "一月暴跌近半且零新闻，典型勘探失败或融资稀释特征，高度可疑"
+   "ai_adjust": -7,
+   "ai_note": "缺乏实质进展的稀土勘探微盘股，量化高分疑为流动性溢价或炒作。"
   },
   {
    "ticker": "ELVR",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "标称生产商却无任何运营新闻，分类存疑，治理与资产真实性需核查"
+   "ai_adjust": -4,
+   "ai_note": "标称生产商实为勘探开发商，项目未投产且近期股价大幅回调。"
   },
   {
    "ticker": "ALOY",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "稀土开发商跌幅达45%且零催化，项目推进或融资存在重大隐患"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "股价单月暴跌超四成且无利好，暗示融资稀释或项目遇阻。"
   },
   {
    "ticker": "FNUC",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "市值仅1800万的微型铀矿勘探股，无新闻无流动性，稀释风险极高"
-  },
-  {
-   "ticker": "CMCL",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "金矿生产商跌幅温和，Blanket矿运营稳定，量化评分基本合理"
+   "ai_adjust": -8,
+   "ai_note": "极低市值铀矿勘探股，量化高分系流动性陷阱，极易遭遇定向增发。"
   },
   {
    "ticker": "FSM",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "中型银矿生产商，跌幅属板块联动，San Francisco矿运营正常"
+   "ai_adjust": 0,
+   "ai_note": "基本面稳健的中型银矿商，近期随贵金属板块正常回调，无重大瑕疵。"
+  },
+  {
+   "ticker": "CMCL",
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "津巴布韦矿区存在一定地缘与汇兑风险，量化模型未充分计价。"
   },
   {
    "ticker": "GRML",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "格陵兰PGM勘探股逆势上涨，但极地 jurisdiction 风险与融资不确定性高"
+   "ai_adjust": -5,
+   "ai_note": "格陵兰岛PGM项目面临极严苛的环保审批与社区阻力，落地难度极大。"
   },
   {
    "ticker": "BVN",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "秘鲁大型矿企跌幅超同行，社区冲突与政策风险为量化模型盲区"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "秘鲁矿区社区冲突与罢工频发，社会许可风险拖累短期产量预期。"
   },
   {
    "ticker": "LAC",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "Thacker Pass项目面临原住民诉讼与环保阻力，许可进度风险被低估"
-  },
-  {
-   "ticker": "AABB",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "公司名与业务严重不符，微型市值加暴跌，疑似壳公司或推广陷阱"
+   "ai_note": "塞卡帕斯项目面临长期诉讼与巨额资本开支，股权稀释风险极高。"
   },
   {
    "ticker": "IMPUY",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "全球最大PGM生产商之一，跌幅温和属板块调整，基本面稳健"
+   "ai_adjust": -2,
+   "ai_note": "津巴布韦宏观环境恶化及矿业政策不确定性，压制长期估值溢价。"
   },
   {
    "ticker": "NMG",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "魁北克石墨开发商融资缺口大，项目经济性在高利率环境下承压"
+   "ai_adjust": -4,
+   "ai_note": "魁北克石墨项目遭遇环保阻力及融资瓶颈，量产时间表恐再度推迟。"
   },
   {
    "ticker": "OGC",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "大型金矿生产商，多资产组合分散风险，跌幅属正常板块波动"
+   "ai_adjust": 0,
+   "ai_note": "运营稳健，虽菲律宾矿区有零星社区摩擦，但整体基本面支撑良好。"
   },
   {
-   "ticker": "SQM",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "智利锂矿巨头面临国有化政策风险与阿塔卡马盐湖环保诉讼"
-  },
-  {
-   "ticker": "ITRG",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "分类为PGM实际以金为主，Idaho项目尚处早期，跌幅暗示市场信心不足"
+   "ticker": "AABB",
+   "ai_view": "red_flag",
+   "ai_adjust": -9,
+   "ai_note": "典型微盘炒作股，历史信用不佳且面临严重稀释，量化高分纯属陷阱。"
   },
   {
    "ticker": "NB",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "NioCorp项目拖延多年，融资与技术路线反复，管理层执行力存疑"
+   "ai_note": "巨额资本开支难以落实，历史多次稀释融资，项目推进存在重大不确定性。"
+  },
+  {
+   "ticker": "ITRG",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "贵金属基本面尚可，但项目资本开支较高，短期股价承压属正常调整。"
+  },
+  {
+   "ticker": "SQM",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "智利锂矿国有化政策及与Codelco的复杂合作，压制长期盈利预期。"
   },
   {
    "ticker": "SLI",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "阿肯色DRA项目遇技术瓶颈，合作伙伴退出后独立开发风险陡增"
+   "ai_adjust": -5,
+   "ai_note": "合作伙伴退出且项目资本开支巨大，面临严峻的资金链断裂与稀释风险。"
   },
   {
    "ticker": "KGC",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型金矿商运营稳健，Great Bear收购提供增长催化，评分合理"
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "资产剥离后资产负债表大幅改善，美洲核心资产提供强劲自由现金流。"
   }
  ]
 }
