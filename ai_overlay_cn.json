@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-14T22:23Z",
+ "generated_at": "2026-12-15T22:23Z",
  "model": "qwen3.7-plus",
  "market": "cn",
  "items": [
   {
    "ticker": "000807.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "云南旱季限电频发影响电解铝产能释放，需警惕产量不及预期。"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "铝板块集体回调，量化未捕捉短期动量衰减"
   },
   {
    "ticker": "000933.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "煤电铝一体化抗风险能力强，但近期煤价承压，整体表现符合预期。"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "煤电铝多元结构复杂，治理折价未反映在评分中"
   },
   {
    "ticker": "601600.SS",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "作为老牌央企资产较重且ROE长期偏低，量化低估值模型易陷入价值陷阱。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "央企龙头跌幅可控，估值与评分基本匹配"
   },
   {
    "ticker": "601001.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "动力煤长协比例高，业绩确定性强且分红稳定，无明显治理瑕疵。"
+   "ai_note": "中型煤企走势平稳，无明显隐藏风险"
   },
   {
    "ticker": "002532.SZ",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "新疆自备电厂带来显著成本优势，产能释放顺利，基本面较为扎实。"
+   "ai_adjust": -1,
+   "ai_note": "一体化铝企回调幅度适中，暂无额外催化"
   },
   {
    "ticker": "600546.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "焦煤价格受宏观需求压制，但公司资产质量尚可，维持中性观察。"
+   "ai_note": "山西煤企波动极小，量价信号一致"
   },
   {
    "ticker": "002466.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "锂价持续低迷且前期并购遗留高财务杠杆，周期底部业绩承压明显。"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "锂价持续低迷叠加SQM收购高负债，评分严重偏高"
   },
   {
    "ticker": "600971.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "焦煤产能较小且受区域需求限制，流动性一般，无明显突发利空。"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "小市值煤企跌幅较大，流动性折价未体现"
   },
   {
    "ticker": "601101.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "老牌煤炭企业面临资源枯竭与转型压力，产能增长缺乏弹性。"
+   "ai_adjust": -1,
+   "ai_note": "中型煤企正常回调，无突出亮点或风险"
   },
   {
    "ticker": "002128.SZ",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "煤电新能源一体化转型顺利，绿电资产占比提升，具备一定成长溢价。"
+   "ai_adjust": -1,
+   "ai_note": "大市值煤企回调属板块联动，基本面未恶化"
   },
   {
    "ticker": "601898.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "央企煤炭龙头，长协煤占比高，高股息属性凸显，防御价值较好。"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "高股息央企逆势上涨，防御属性获资金青睐"
   },
   {
    "ticker": "600595.SS",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "历史财务数据存疑且资产负债率居高不下，公司治理与债务风险较大。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "历史债务重组阴影犹存，财务脆弱性被低估"
   },
   {
    "ticker": "600219.SS",
-   "ai_view": "red_flag",
-   "ai_adjust": -10,
-   "ai_note": "曾爆发巨额货币资金消失的严重治理危机，虽已重组但信誉折价长期存在。"
-  },
-  {
-   "ticker": "600508.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中煤能源旗下核心资产，生产经营稳定，但缺乏独立资本运作空间。"
-  },
-  {
-   "ticker": "002192.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "甲基卡锂矿开发进度屡不及预期，且大股东质押率偏高，需警惕炒作风险。"
-  },
-  {
-   "ticker": "600490.SS",
-   "ai_view": "red_flag",
-   "ai_adjust": -10,
-   "ai_note": "曾深陷并购标的财务造假丑闻，内控失效，公司治理存在严重历史瑕疵。"
+   "ai_adjust": 1,
+   "ai_note": "南山铝一体化产业链完整，逆势微涨显韧性"
   },
   {
    "ticker": "002379.SZ",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "铝加工业务盈利能力较弱，且集团资产注入承诺多次延期，治理信誉受损。"
+   "ai_note": "全球最大铝企曾涉会计争议，治理风险持续"
+  },
+  {
+   "ticker": "600508.SS",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "小市值能源股跌幅偏大，市场关注度不足"
+  },
+  {
+   "ticker": "002192.SZ",
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "锂行业产能过剩，融捷股份盈利承压远超模型预期"
   },
   {
    "ticker": "601225.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "业绩稳健且账面现金极其充裕，高股息防御属性强，但资本开支效率偏低。"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "高分红煤炭龙头逆势走强，长线资金持续增配"
+  },
+  {
+   "ticker": "600490.SS",
+   "ai_view": "red_flag",
+   "ai_adjust": -4,
+   "ai_note": "鹏欣资源治理争议频发，存在 promoter 嫌疑"
   },
   {
    "ticker": "601899.SS",
-   "ai_view": "neutral",
+   "ai_view": "bullish",
    "ai_adjust": 2,
-   "ai_note": "矿产金铜产量持续高增长，管理层执行力强，具备全球顶级矿企溢价。"
+   "ai_note": "紫金矿业金铜双驱，回调系短期情绪而非基本面"
   },
   {
    "ticker": "601958.SS",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "钼业龙头，资源禀赋优异，但产品结构单一，受钢铁行业周期波动影响大。"
+   "ai_adjust": 1,
+   "ai_note": "国企钼业龙头走势稳健，估值合理无额外风险"
   }
  ]
 }
