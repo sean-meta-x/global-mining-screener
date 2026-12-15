@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-14T21:59Z",
+ "generated_at": "2026-12-15T22:00Z",
  "model": "qwen3.7-plus",
  "market": "uk",
  "items": [
   {
    "ticker": "THX.L",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "塞内加尔运营稳定，量化评分合理"
+   "ai_adjust": -2,
+   "ai_note": "科特迪瓦小盘金矿商，政治风险与流动性折价未被量化模型充分反映"
   },
   {
    "ticker": "SRB.L",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "巴西小型金矿商，流动性差且跌幅显著"
+   "ai_adjust": -5,
+   "ai_note": "巴西微型盘金矿商，环境许可与社区风险高，89分严重偏高"
+  },
+  {
+   "ticker": "SLP.L",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "南非PGM生产商，电力与劳工风险叠加铂族金属价格疲软周期"
   },
   {
    "ticker": "POW.L",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型镍矿勘探商评分虚高，存炒作嫌疑"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "市值仅千万英镑的镍矿勘探公司，84分严重偏高，存在高度稀释与推广风险"
   },
   {
    "ticker": "ZIOC.L",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "刚果铁矿项目长期停滞，涨幅可疑疑似拉升"
-  },
-  {
-   "ticker": "SLP.L",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "铂族金属价格疲软拖累，无公司特有风险"
+   "ai_adjust": -9,
+   "ai_note": "赞刚果铁矿项目停滞多年，反复融资无果，近期涨幅疑为炒作"
   },
   {
    "ticker": "CMCL.L",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "津巴布韦政策风险高，资产优质但管辖堪忧"
+   "ai_note": "津巴布韦Blanket金矿运营，政策与汇兑风险突出，82分偏高"
   },
   {
    "ticker": "CAML.L",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "管理团队稳健，跌幅主因铜价波动"
+   "ai_adjust": -1,
+   "ai_note": "北马其顿铜矿商，辖区尚可但铜价下行拖累近期表现"
   },
   {
    "ticker": "RSG.L",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "马里政局不稳，西非运营面临政策变动风险"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "中型金矿商，资产分散于澳洲与西非，估值与基本面匹配"
   },
   {
    "ticker": "ATYM.L",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "西班牙运营管辖良好，跌幅系铜价回调"
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "西班牙Rio Tinto铜矿商，辖区稳定，74分低估其资产质量"
   },
   {
    "ticker": "PAF.L",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "南非深井开采风险被良好分红部分抵消"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "南非金矿商，深层采矿成本上升与辖区风险压制估值"
   },
   {
    "ticker": "ALTN.L",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "哈萨克斯坦政策风险，小盘股跌幅显著"
+   "ai_adjust": -3,
+   "ai_note": "信息透明度低，流动性差，公司治理与披露风险需警惕"
   },
   {
    "ticker": "EDV.L",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "布基纳法索安全及矿业法风险突出"
+   "ai_view": "bullish",
+   "ai_adjust": 4,
+   "ai_note": "西非最大金矿商，84亿市值仅72分严重低估，资产组合优质"
   },
   {
    "ticker": "JLP.L",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "小盘铂族金属商有稀释历史，运营存隐忧"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "市值不足五千万的南非PGM加工商，流动性极差，稀释风险高"
   },
   {
    "ticker": "AAZ.L",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "阿塞拜疆治理争议及政府纠纷风险"
-  },
-  {
-   "ticker": "GGP.L",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "Havieron项目执行风险，开发阶段不确定性高"
-  },
-  {
-   "ticker": "HOC.L",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "秘鲁阿根廷运营稳健，跌幅系金价回调"
-  },
-  {
-   "ticker": "THS.L",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "铂族金属板块整体走弱，无公司层面利空"
+   "ai_adjust": -4,
+   "ai_note": "阿塞拜疆金矿商，公司治理与关联交易历史存疑，辖区风险被低估"
   },
   {
    "ticker": "WSBN.L",
    "ai_view": "red_flag",
-   "ai_adjust": -10,
-   "ai_note": "微型勘探股月涨172%极度可疑，典型拉高出货"
+   "ai_adjust": -8,
+   "ai_note": "微型盘勘探股一月暴涨140%，无实质利好支撑，典型推广拉高特征"
+  },
+  {
+   "ticker": "GGP.L",
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "37亿市值与Newmont合资Havieron金矿，72分低估其战略价值"
   },
   {
    "ticker": "KEFI.L",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "埃塞俄比亚管辖风险，历史上有融资稀释问题"
+   "ai_note": "埃塞俄比亚勘探商，辖区风险高且无收入，资金消耗快"
+  },
+  {
+   "ticker": "HOC.L",
+   "ai_view": "neutral",
+   "ai_adjust": 2,
+   "ai_note": "21亿市值秘鲁金矿商，71分偏低，资产质量与辖区尚可"
+  },
+  {
+   "ticker": "THS.L",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "南非PGM生产商，铂族金属弱势与南非运营风险叠加"
   },
   {
    "ticker": "VALT.L",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型铂族金属生产商，表现平稳无异常"
+   "ai_view": "bullish",
+   "ai_adjust": 5,
+   "ai_note": "130亿市值PGM巨头仅71分，模型严重低估其规模与行业地位"
   }
  ]
 }
