@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-14T21:50Z",
+ "generated_at": "2026-12-15T21:51Z",
  "model": "qwen3.7-plus",
  "market": "us",
  "items": [
   {
-   "ticker": "IONR",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "福特撤资且BLM许可延迟，资金与审批风险被量化模型低估。"
-  },
-  {
    "ticker": "JAGU",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "市值仅千万且暴跌，典型微盘铀矿炒作或面临严重稀释风险。"
+   "ai_note": "微型铀矿勘探股，无新闻却暴跌32%，高度疑似稀释或钻探失败"
+  },
+  {
+   "ticker": "IONR",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "ioneer锂项目开发屡遭延迟，Rhyolite Ridge许可与融资风险长期未解"
   },
   {
    "ticker": "REA",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "缺乏实质进展的稀土勘探微盘股，量化高分疑为流动性溢价或炒作。"
+   "ai_adjust": -8,
+   "ai_note": "稀土勘探股一月暴跌近45%且零新闻，疑似稀释或 assay 不及预期"
   },
   {
    "ticker": "ELVR",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "标称生产商实为勘探开发商，项目未投产且近期股价大幅回调。"
+   "ai_note": "被标注为锂生产商但市场知名度极低，分类存疑，需核实实际产能"
   },
   {
    "ticker": "ALOY",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "股价单月暴跌超四成且无利好，暗示融资稀释或项目遇阻。"
+   "ai_note": "稀土开发商月跌近39%无消息，名称具推广色彩，基本面支撑不足"
   },
   {
    "ticker": "FNUC",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "极低市值铀矿勘探股，量化高分系流动性陷阱，极易遭遇定向增发。"
+   "ai_note": "微型铀矿勘探股市值仅1400万，暴跌42%无公告，典型壳公司特征"
+  },
+  {
+   "ticker": "CMCL",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "津巴布韦金矿生产商，治理争议与司法管辖区风险长期压制估值"
   },
   {
    "ticker": "FSM",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "基本面稳健的中型银矿商，近期随贵金属板块正常回调，无重大瑕疵。"
-  },
-  {
-   "ticker": "CMCL",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "津巴布韦矿区存在一定地缘与汇兑风险，量化模型未充分计价。"
+   "ai_note": "正规中型银矿生产商，拉美多国产能稳定，跌幅属正常市场波动"
   },
   {
    "ticker": "GRML",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "格陵兰岛PGM项目面临极严苛的环保审批与社区阻力，落地难度极大。"
+   "ai_adjust": -3,
+   "ai_note": "格陵兰PGM勘探股逆势上涨11%却无任何新闻，疑似人为拉抬推广"
   },
   {
    "ticker": "BVN",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "秘鲁矿区社区冲突与罢工频发，社会许可风险拖累短期产量预期。"
+   "ai_adjust": -1,
+   "ai_note": "实为金银生产商而非PGM，分类有误；秘鲁大型矿企，运营基本正常"
+  },
+  {
+   "ticker": "NKOSF",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "微型金矿勘探股暴涨32%无任何消息支撑，市值仅1300万，典型炒作"
   },
   {
    "ticker": "LAC",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "塞卡帕斯项目面临长期诉讼与巨额资本开支，股权稀释风险极高。"
+   "ai_note": "Thacker Pass项目遭环保与原住民强烈反对，融资环境因锂价低迷恶化"
   },
   {
    "ticker": "IMPUY",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "津巴布韦宏观环境恶化及矿业政策不确定性，压制长期估值溢价。"
+   "ai_adjust": 0,
+   "ai_note": "南非大型PGM正规生产商，市值89亿，跌幅温和，属行业正常波动"
   },
   {
    "ticker": "NMG",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "魁北克石墨项目遭遇环保阻力及融资瓶颈，量产时间表恐再度推迟。"
+   "ai_adjust": -3,
+   "ai_note": "加拿大石墨开发商，Matawinie项目许可与资金落实仍存重大不确定性"
+  },
+  {
+   "ticker": "AABB",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "\"亚洲宽带\"公司竟标注为黄金生产商，名称极度可疑，典型借壳推广标的"
   },
   {
    "ticker": "OGC",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "运营稳健，虽菲律宾矿区有零星社区摩擦，但整体基本面支撑良好。"
+   "ai_note": "大洋洲正规大型金矿商，新西兰澳洲多地运营，跌幅属正常市场波动"
   },
   {
-   "ticker": "AABB",
-   "ai_view": "red_flag",
-   "ai_adjust": -9,
-   "ai_note": "典型微盘炒作股，历史信用不佳且面临严重稀释，量化高分纯属陷阱。"
+   "ticker": "ITRG",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "被错误归类为PGM生产商，实为金银勘探开发商，项目仍处早期阶段"
   },
   {
    "ticker": "NB",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "巨额资本开支难以落实，历史多次稀释融资，项目推进存在重大不确定性。"
-  },
-  {
-   "ticker": "ITRG",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "贵金属基本面尚可，但项目资本开支较高，短期股价承压属正常调整。"
-  },
-  {
-   "ticker": "SQM",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "智利锂矿国有化政策及与Codelco的复杂合作，压制长期盈利预期。"
+   "ai_adjust": -4,
+   "ai_note": "铌钪开发商多年未能投产，融资反复受阻，项目经济可行性仍存疑"
   },
   {
    "ticker": "SLI",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "合作伙伴退出且项目资本开支巨大，面临严峻的资金链断裂与稀释风险。"
+   "ai_adjust": -4,
+   "ai_note": "DLE技术开发商，合作伙伴关系生变且锂价低迷，项目推进面临资金压力"
   },
   {
-   "ticker": "KGC",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "资产剥离后资产负债表大幅改善，美洲核心资产提供强劲自由现金流。"
+   "ticker": "SQM",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "智利大型锂矿正规生产商，国有化政策风险已知悉，跌幅反映锂价走弱"
   }
  ]
 }
