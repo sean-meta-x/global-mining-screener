@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-15T22:00Z",
+ "generated_at": "2026-12-16T22:00Z",
  "model": "qwen3.7-plus",
  "market": "uk",
  "items": [
   {
    "ticker": "THX.L",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "科特迪瓦小盘金矿商，政治风险与流动性折价未被量化模型充分反映"
+   "ai_adjust": 0,
+   "ai_note": "科特迪瓦存在一定地缘风险，基本面稳健但需防范政策变动。"
   },
   {
    "ticker": "SRB.L",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "巴西微型盘金矿商，环境许可与社区风险高，89分严重偏高"
+   "ai_adjust": -3,
+   "ai_note": "巴西矿区面临稀释风险且体量较小，高品位难以掩盖融资压力。"
   },
   {
    "ticker": "SLP.L",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "南非PGM生产商，电力与劳工风险叠加铂族金属价格疲软周期"
+   "ai_note": "南非PGM价格暴跌叠加电力危机，传统量化模型低估了行业逆风。"
   },
   {
    "ticker": "POW.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "市值仅千万英镑的镍矿勘探公司，84分严重偏高，存在高度稀释与推广风险"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "微型镍矿勘探商持续消耗现金且无实质进展，存在较高融资稀释风险。"
   },
   {
    "ticker": "ZIOC.L",
    "ai_view": "red_flag",
-   "ai_adjust": -9,
-   "ai_note": "赞刚果铁矿项目停滞多年，反复融资无果，近期涨幅疑为炒作"
+   "ai_adjust": -8,
+   "ai_note": "刚果(布)铁矿项目停滞十余年，融资与执行风险极高，属典型价值陷阱。"
   },
   {
    "ticker": "CMCL.L",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "津巴布韦Blanket金矿运营，政策与汇兑风险突出，82分偏高"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "津巴布韦外汇管制与政策风险致命，量化模型无法定价该国主权风险。"
   },
   {
    "ticker": "CAML.L",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "北马其顿铜矿商，辖区尚可但铜价下行拖累近期表现"
+   "ai_adjust": 0,
+   "ai_note": "巴尔干地区运营相对稳定，近期回调属正常市场波动，基本面良好。"
   },
   {
    "ticker": "RSG.L",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "马里军政府修改矿业法且安全局势恶化，核心资产面临实质性运营威胁。"
+  },
+  {
+   "ticker": "ALTN.L",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中型金矿商，资产分散于澳洲与西非，估值与基本面匹配"
+   "ai_adjust": -1,
+   "ai_note": "哈萨克斯坦政策环境尚可，近期下跌主要受金价波动影响，风险可控。"
+  },
+  {
+   "ticker": "AAZ.L",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "阿塞拜疆项目存在严重公司治理与关联交易隐患，曾受做空机构质疑。"
   },
   {
    "ticker": "ATYM.L",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "西班牙Rio Tinto铜矿商，辖区稳定，74分低估其资产质量"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "西班牙Riotinto铜矿运营稳健，司法管辖区风险低，估值合理。"
   },
   {
    "ticker": "PAF.L",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "南非金矿商，深层采矿成本上升与辖区风险压制估值"
-  },
-  {
-   "ticker": "ALTN.L",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "信息透明度低，流动性差，公司治理与披露风险需警惕"
+   "ai_note": "南非深部金矿面临成本上升与电力短缺双重挤压，利润空间受侵蚀。"
   },
   {
    "ticker": "EDV.L",
-   "ai_view": "bullish",
-   "ai_adjust": 4,
-   "ai_note": "西非最大金矿商，84亿市值仅72分严重低估，资产组合优质"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "布基纳法索矿区频发安全事件且面临军政府勒索，核心资产风险极高。"
   },
   {
    "ticker": "JLP.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "市值不足五千万的南非PGM加工商，流动性极差，稀释风险高"
-  },
-  {
-   "ticker": "AAZ.L",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "阿塞拜疆金矿商，公司治理与关联交易历史存疑，辖区风险被低估"
+   "ai_note": "微型PGM生产商在南非恶劣环境下生存艰难，历史上有频繁稀释记录。"
+  },
+  {
+   "ticker": "VALT.L",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "南非PGM行业正处于深度周期底部，产量巨头亦难逃利润大幅缩水。"
   },
   {
    "ticker": "WSBN.L",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微型盘勘探股一月暴涨140%，无实质利好支撑，典型推广拉高特征"
-  },
-  {
-   "ticker": "GGP.L",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "37亿市值与Newmont合资Havieron金矿，72分低估其战略价值"
-  },
-  {
-   "ticker": "KEFI.L",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "埃塞俄比亚勘探商，辖区风险高且无收入，资金消耗快"
+   "ai_adjust": -6,
+   "ai_note": "微型勘探股短期暴涨162%却无实质利好，极大概率是拉高出货或准备稀释。"
   },
   {
    "ticker": "HOC.L",
    "ai_view": "neutral",
-   "ai_adjust": 2,
-   "ai_note": "21亿市值秘鲁金矿商，71分偏低，资产质量与辖区尚可"
+   "ai_adjust": -1,
+   "ai_note": "秘鲁与阿根廷存在一定社区与通胀干扰，但资产质量尚可，整体中性。"
   },
   {
    "ticker": "THS.L",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "南非PGM生产商，铂族金属弱势与南非运营风险叠加"
+   "ai_note": "同样受制于南非PGM价格低迷与电力危机，量化评分未能反映行业寒冬。"
   },
   {
-   "ticker": "VALT.L",
-   "ai_view": "bullish",
-   "ai_adjust": 5,
-   "ai_note": "130亿市值PGM巨头仅71分，模型严重低估其规模与行业地位"
+   "ticker": "GGP.L",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "澳洲Havieron项目有纽蒙特背书，司法管辖区安全，等待后续催化。"
+  },
+  {
+   "ticker": "KEFI.L",
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "埃塞俄比亚宏观环境恶劣且外汇极度短缺，项目融资与开发面临死局。"
   }
  ]
 }
