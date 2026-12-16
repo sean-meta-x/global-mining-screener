@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-15T22:23Z",
+ "generated_at": "2026-12-16T22:23Z",
  "model": "qwen3.7-plus",
  "market": "cn",
  "items": [
   {
    "ticker": "000807.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "铝板块集体回调，量化未捕捉短期动量衰减"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "云南旱季限电风险压制铝企利润，量化未捕捉能源约束"
   },
   {
    "ticker": "000933.SZ",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "煤电铝多元结构复杂，治理折价未反映在评分中"
+   "ai_note": "铝价走弱叠加煤电成本波动，短期跌幅超量化预期"
   },
   {
    "ticker": "601600.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "央企龙头跌幅可控，估值与评分基本匹配"
-  },
-  {
-   "ticker": "601001.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中型煤企走势平稳，无明显隐藏风险"
+   "ai_note": "大型央企铝企，走势平稳无明显异常"
   },
   {
    "ticker": "002532.SZ",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "一体化铝企回调幅度适中，暂无额外催化"
+   "ai_note": "新疆电力成本优势与政策风险并存，表现中规中矩"
+  },
+  {
+   "ticker": "601001.SS",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "煤炭板块短期动量较强，但政策限价风险犹存"
   },
   {
    "ticker": "600546.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "山西煤企波动极小，量价信号一致"
+   "ai_note": "山西煤企走势平稳，无显著治理或经营风险信号"
   },
   {
    "ticker": "002466.SZ",
-   "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "锂价持续低迷叠加SQM收购高负债，评分严重偏高"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "锂价暴跌周期中历史债务包袱沉重，量化评分虚高"
   },
   {
    "ticker": "600971.SS",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "小市值煤企跌幅较大，流动性折价未体现"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "小市值煤企，流动性和关注度有限，无特殊风险"
   },
   {
    "ticker": "601101.SS",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "中型煤企正常回调，无突出亮点或风险"
+   "ai_adjust": 0,
+   "ai_note": "短期正收益但无明确催化，维持中性"
   },
   {
    "ticker": "002128.SZ",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "大市值煤企回调属板块联动，基本面未恶化"
-  },
-  {
-   "ticker": "601898.SS",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "高股息央企逆势上涨，防御属性获资金青睐"
+   "ai_adjust": 0,
+   "ai_note": "大市值煤企回调幅度正常，无额外风险信号"
   },
   {
    "ticker": "600595.SS",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "历史债务重组阴影犹存，财务脆弱性被低估"
+   "ai_note": "中孚铝业历史财务压力大，跌幅领先暗示基本面隐忧"
+  },
+  {
+   "ticker": "601898.SS",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "大型央企煤炭，走势稳健，高股息支撑"
   },
   {
    "ticker": "600219.SS",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "南山铝一体化产业链完整，逆势微涨显韧性"
+   "ai_adjust": 0,
+   "ai_note": "南山铝业走势平稳，一体化布局提供缓冲"
   },
   {
    "ticker": "002379.SZ",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "全球最大铝企曾涉会计争议，治理风险持续"
+   "ai_adjust": -2,
+   "ai_note": "宏桥曾遭做空机构质疑，治理溢价持续承压"
   },
   {
    "ticker": "600508.SS",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "小市值能源股跌幅偏大，市场关注度不足"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "小市值煤企，无显著异常信号"
   },
   {
    "ticker": "002192.SZ",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "锂行业产能过剩，融捷股份盈利承压远超模型预期"
-  },
-  {
-   "ticker": "601225.SS",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "高分红煤炭龙头逆势走强，长线资金持续增配"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "锂行业产能过剩价格崩塌，融捷产能释放面临逆风"
   },
   {
    "ticker": "600490.SS",
-   "ai_view": "red_flag",
-   "ai_adjust": -4,
-   "ai_note": "鹏欣资源治理争议频发，存在 promoter 嫌疑"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "鹏欣矿业历史上有监管处罚和治理争议，需警惕"
+  },
+  {
+   "ticker": "601225.SS",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "陕煤大市值稳健，短期正收益属板块正常波动"
   },
   {
    "ticker": "601899.SS",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "紫金矿业金铜双驱，回调系短期情绪而非基本面"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "金价强势但股价逆势下跌，暗示运营或治理层面有隐忧"
   },
   {
    "ticker": "601958.SS",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "国企钼业龙头走势稳健，估值合理无额外风险"
+   "ai_adjust": 0,
+   "ai_note": "金堆城钼业走势平稳，无显著风险信号"
   }
  ]
 }
