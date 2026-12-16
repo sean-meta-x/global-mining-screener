@@ -1,127 +1,121 @@
 {
- "generated_at": "2026-12-15T21:51Z",
+ "generated_at": "2026-12-16T21:50Z",
  "model": "qwen3.7-plus",
  "market": "us",
  "items": [
   {
-   "ticker": "JAGU",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微型铀矿勘探股，无新闻却暴跌32%，高度疑似稀释或钻探失败"
-  },
-  {
    "ticker": "IONR",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "ioneer锂项目开发屡遭延迟，Rhyolite Ridge许可与融资风险长期未解"
+   "ai_note": "离子矿开发面临许可延迟与成本超支，警惕股权稀释风险。"
+  },
+  {
+   "ticker": "JAGU",
+   "ai_view": "caution",
+   "ai_adjust": -6,
+   "ai_note": "微型铀矿勘探股，流动性差且极易发生股权稀释。"
   },
   {
    "ticker": "REA",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "稀土勘探股一月暴跌近45%且零新闻，疑似稀释或 assay 不及预期"
-  },
-  {
-   "ticker": "ELVR",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "被标注为锂生产商但市场知名度极低，分类存疑，需核实实际产能"
-  },
-  {
-   "ticker": "ALOY",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "稀土开发商月跌近39%无消息，名称具推广色彩，基本面支撑不足"
+   "ai_adjust": -6,
+   "ai_note": "稀土勘探微型股，缺乏实质性催化剂，稀释风险极高。"
   },
   {
    "ticker": "FNUC",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微型铀矿勘探股市值仅1400万，暴跌42%无公告，典型壳公司特征"
+   "ai_view": "caution",
+   "ai_adjust": -6,
+   "ai_note": "微型铀矿勘探股，市值过低，高度依赖融资且易被稀释。"
   },
   {
    "ticker": "CMCL",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "津巴布韦金矿生产商，治理争议与司法管辖区风险长期压制估值"
+   "ai_adjust": -4,
+   "ai_note": "津巴布韦矿区存在地缘政治与政策风险，影响长期估值。"
   },
   {
    "ticker": "FSM",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "正规中型银矿生产商，拉美多国产能稳定，跌幅属正常市场波动"
+   "ai_note": "银矿中型生产商表现稳健，但银价滞后拖累短期表现。"
+  },
+  {
+   "ticker": "ELVR",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "锂矿项目面临资金与许可双重压力，基本面支撑较弱。"
   },
   {
    "ticker": "GRML",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "格陵兰PGM勘探股逆势上涨11%却无任何新闻，疑似人为拉抬推广"
+   "ai_adjust": -7,
+   "ai_note": "格陵兰岛采矿面临极高的环保审批与政治干预风险。"
   },
   {
    "ticker": "BVN",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "实为金银生产商而非PGM，分类有误；秘鲁大型矿企，运营基本正常"
-  },
-  {
-   "ticker": "NKOSF",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微型金矿勘探股暴涨32%无任何消息支撑，市值仅1300万，典型炒作"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "秘鲁矿区频发社区抗议与政策风险，推高运营成本。"
   },
   {
    "ticker": "LAC",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "Thacker Pass项目遭环保与原住民强烈反对，融资环境因锂价低迷恶化"
+   "ai_adjust": -6,
+   "ai_note": "大型锂矿开发面临巨额资本开支，股权稀释风险极高。"
   },
   {
    "ticker": "IMPUY",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "南非大型PGM正规生产商，市值89亿，跌幅温和，属行业正常波动"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "津巴布韦铂族金属矿面临政策不确定性及价格疲软。"
   },
   {
    "ticker": "NMG",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "加拿大石墨开发商，Matawinie项目许可与资金落实仍存重大不确定性"
+   "ai_adjust": -5,
+   "ai_note": "石墨开发项目遭遇环保阻力与资金缺口，推进困难。"
   },
   {
    "ticker": "AABB",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "\"亚洲宽带\"公司竟标注为黄金生产商，名称极度可疑，典型借壳推广标的"
-  },
-  {
-   "ticker": "OGC",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大洋洲正规大型金矿商，新西兰澳洲多地运营，跌幅属正常市场波动"
-  },
-  {
-   "ticker": "ITRG",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "被错误归类为PGM生产商，实为金银勘探开发商，项目仍处早期阶段"
+   "ai_adjust": -10,
+   "ai_note": "典型的OTC粉单市场仙股，治理极差且充满炒作风险。"
   },
   {
    "ticker": "NB",
    "ai_view": "caution",
+   "ai_adjust": -7,
+   "ai_note": "稀土项目面临漫长审批与巨大资金缺口，历史多炒作。"
+  },
+  {
+   "ticker": "OGC",
+   "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "铌钪开发商多年未能投产，融资反复受阻，项目经济可行性仍存疑"
+   "ai_note": "菲律宾矿区面临社区关系与许可证续期的重大风险。"
+  },
+  {
+   "ticker": "ITRG",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "正处于向生产商转型的关键期，面临较大的融资压力。"
   },
   {
    "ticker": "SLI",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "DLE技术开发商，合作伙伴关系生变且锂价低迷，项目推进面临资金压力"
+   "ai_adjust": -5,
+   "ai_note": "锂矿提取项目资本开支巨大，面临严峻的融资稀释风险。"
   },
   {
    "ticker": "SQM",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "智利锂矿国有化政策及家族治理问题压制长期估值。"
+  },
+  {
+   "ticker": "KGC",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "智利大型锂矿正规生产商，国有化政策风险已知悉，跌幅反映锂价走弱"
+   "ai_adjust": 0,
+   "ai_note": "黄金巨头基本面扎实，但近期并购与扩产已充分定价。"
   }
  ]
 }
