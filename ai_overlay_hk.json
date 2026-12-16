@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-15T22:14Z",
+ "generated_at": "2026-12-16T22:14Z",
  "model": "qwen3.7-plus",
  "market": "hk",
  "items": [
   {
    "ticker": "1712.HK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "澳洲黄金生产商，运营稳定但市值偏小流动性有限。"
+   "ai_adjust": -2,
+   "ai_note": "小盘黄金股流动性一般，需警惕治理折价。"
   },
   {
    "ticker": "2489.HK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "塔吉克斯坦运营面临地缘政治与政策不确定性风险。"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "次新股缺乏历史数据，需防范解禁期抛压。"
+  },
+  {
+   "ticker": "0621.HK",
+   "ai_view": "red_flag",
+   "ai_adjust": -10,
+   "ai_note": "长期亏损且频繁稀释，南非项目存重大治理风险。"
   },
   {
    "ticker": "1229.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "市值极小，历史上存在治理问题和股价操纵嫌疑。"
-  },
-  {
-   "ticker": "0621.HK",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "仍处勘探阶段无产出，南非矿业环境恶劣且历史表现差。"
+   "ai_adjust": -10,
+   "ai_note": "市值极小且流动性枯竭，存在壳股与老千股嫌疑。"
   },
   {
    "ticker": "0433.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "曾遭审计师辞任及财务重述，公司治理存重大隐患。"
+   "ai_adjust": -10,
+   "ai_note": "历史上有过长期停牌与严重治理问题，量化高分为陷阱。"
   },
   {
    "ticker": "9696.HK",
    "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "锂价大跌叠加高负债，SQM投资收益大幅缩水。"
+  },
+  {
+   "ticker": "1208.HK",
+   "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "锂价暴跌叠加巨额债务负担，资产负债表持续承压。"
+   "ai_note": "Las Bambas矿山频发社区封路，地缘与运营风险高。"
   },
   {
    "ticker": "2600.HK",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "国企铝业龙头，铝价周期性下行但基本面尚属稳健。"
-  },
-  {
-   "ticker": "1208.HK",
-   "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "秘鲁Las Bambas矿山社区冲突与封路风险持续存在。"
+   "ai_note": "国企铝企盈利能力偏弱，资本回报率长期低下。"
   },
   {
    "ticker": "1258.HK",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "国企背景铜矿商，非洲运营存在一定国别风险。"
+   "ai_note": "赞比亚资产优质但受国企体制及债务拖累。"
   },
   {
    "ticker": "3636.HK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "刚果金运营国别风险高，市值偏小且信息透明度不足。"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "刚上市不久，缺乏长期业绩验证与流动性。"
   },
   {
    "ticker": "1378.HK",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "全球最大铝企，曾遭做空但已恢复，负债水平仍偏高。"
+   "ai_adjust": -2,
+   "ai_note": "高杠杆与煤电一体化带来ESG及财务成本压力。"
   },
   {
    "ticker": "1898.HK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "国企煤炭龙头，现金流稳定但行业面临长期结构性压力。"
+   "ai_note": "高股息提供安全垫，但长期面临煤炭退出风险。"
   },
   {
    "ticker": "2362.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "镍价波动剧烈，市值偏小但为正规大型生产商。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "印尼镍产能过剩导致价格暴跌，利润空间受挤压。"
   },
   {
    "ticker": "2302.HK",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "缺乏实体矿山，高度依赖母公司铀矿贸易注入。"
+  },
+  {
+   "ticker": "2610.HK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "铀矿生产商，核能复苏预期存在但兑现时间不确定。"
+   "ai_adjust": -2,
+   "ai_note": "受母公司债务问题牵连，且自身流动性较差。"
   },
   {
    "ticker": "1091.HK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "锰业运营面临挑战，股价大幅跑输且治理记录存疑。"
+   "ai_note": "锰价低迷且历史资本配置效率低下，缺乏催化剂。"
   },
   {
    "ticker": "2099.HK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "加拿大矿山运营问题频出，水处理及成本压力上升。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "资产质量尚可，但受限于国企背景与估值折价。"
   },
   {
    "ticker": "8203.HK",
    "ai_view": "red_flag",
    "ai_adjust": -10,
-   "ai_note": "曾因虚假交易被证监会处罚，属典型问题壳股。"
-  },
-  {
-   "ticker": "0975.HK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "蒙古国别风险高，虽经历债务重组但经营根基不稳。"
+   "ai_note": "微盘股且曾有财务报告疑点，流动性极差。"
   },
   {
    "ticker": "0276.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "市值极小，治理记录差且频繁摊薄股东权益。"
+   "ai_adjust": -10,
+   "ai_note": "典型微盘壳股，基本面极差且存在严重流动性风险。"
   },
   {
-   "ticker": "3833.HK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "镍矿生产商近期涨幅较大，需警惕投机炒作风险。"
+   "ticker": "0975.HK",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "债务重组后仍高杠杆，易受中蒙边境通关延迟影响。"
   }
  ]
 }
