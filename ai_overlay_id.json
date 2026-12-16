@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-15T22:09Z",
+ "generated_at": "2026-12-16T22:09Z",
  "model": "qwen3.7-plus",
  "market": "id",
  "items": [
   {
    "ticker": "TINS.JK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "量化高分但月跌近15%，锡价波动或治理风险被忽视"
+   "ai_adjust": -3,
+   "ai_note": "国企锡企，1月跌15.6%远超量化预期，存治理与锡价下行风险"
   },
   {
    "ticker": "IFSH.JK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "小市值镍企表现平稳，无明显异常信号"
+   "ai_adjust": -1,
+   "ai_note": "小市值镍企，印尼镍供应过剩压力下流动性与稀释风险需警惕"
   },
   {
    "ticker": "KKGI.JK",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "月涨7.9%动量强劲，中型煤企获资金青睐"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "中型煤企动量正向，但无新闻覆盖信息透明度不足"
   },
   {
    "ticker": "MBAP.JK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "小幅回调属正常波动，无突出风险或催化"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "中型煤企跑输量化评分，无新闻解释下跌原因，存隐性风险"
   },
   {
    "ticker": "AADI.JK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "Adaro新分拆上市，治理结构及估值尚待验证"
+   "ai_adjust": -2,
+   "ai_note": "Adaro新拆分上市实体，治理结构待验证，上市历史短风险偏高"
   },
   {
    "ticker": "PTBA.JK",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "国企煤企月跌7.5%，分红政策或存不确定性"
+   "ai_note": "国有煤企，治理效率与分红政策受政府干预，长期估值承压"
   },
   {
    "ticker": "DKFT.JK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "镍板块整体承压，个股无独立催化"
-  },
-  {
-   "ticker": "HRUM.JK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "中型煤企跟随板块走弱，暂无额外风险"
-  },
-  {
-   "ticker": "MCOL.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型煤企横盘整理，量价表现中规中矩"
-  },
-  {
-   "ticker": "BSSR.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "跌幅有限，基本面未现明显恶化迹象"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "镍企面临印尼供应过剩，中小市值抗风险能力弱"
   },
   {
    "ticker": "SMGA.JK",
    "ai_view": "red_flag",
    "ai_adjust": -5,
-   "ai_note": "小市值镍企月暴跌15%，流动性及 promoters 风险高"
+   "ai_note": "1月暴跌18.8%且市值极小，流动性差、信息不透明，高度警惕"
+  },
+  {
+   "ticker": "HRUM.JK",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "煤企转型镍业务，双线作战执行风险高，估值承压"
+  },
+  {
+   "ticker": "MCOL.JK",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "大型煤企表现平稳，但缺乏新闻催化剂，维持中性"
+  },
+  {
+   "ticker": "BSSR.JK",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "大型煤企走势平稳，无重大负面信号，但缺乏上行催化"
+  },
+  {
+   "ticker": "ADRO.JK",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "刚更名Alamtri推进绿色转型，战略执行不确定性压制估值"
   },
   {
    "ticker": "GEMS.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "大型煤企表现平稳，无突出利好或利空"
-  },
-  {
-   "ticker": "ADRO.JK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "分拆AADI后市值缩水，短期估值重构中"
+   "ai_note": "大型煤企表现平稳，无突出风险亦无催化，中性对待"
   },
   {
    "ticker": "NCKL.JK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "镍价低迷拖累大型镍企，暂无独立催化"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "镍 major 受印尼过剩压制，1月负收益，行业逆风明显"
   },
   {
    "ticker": "DWGL.JK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "小市值煤企波动有限，信息透明度偏低"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "小型煤企跑输量化评分，市值偏小，治理与流动性风险并存"
   },
   {
    "ticker": "ITMG.JK",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "逆势上涨2.7%，高股息煤企获防御性资金流入"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "Banpu旗下大型煤企，动量正向，基本面相对稳健"
   },
   {
    "ticker": "NICL.JK",
    "ai_view": "red_flag",
    "ai_adjust": -4,
-   "ai_note": "锡企月跌15%，小市值叠加品种波动风险大"
+   "ai_note": "锡企1月暴跌12.2%，小市值低流动性，无新闻解释异常走势"
   },
   {
    "ticker": "ANTM.JK",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "国企镍企量化分偏低，政策干预风险需警惕"
+   "ai_note": "国有镍企，治理效率低下叠加镍价下行，量化评分虚高"
   },
   {
    "ticker": "INDY.JK",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "月暴跌24%且无新闻，或存未披露重大利空"
+   "ai_adjust": -6,
+   "ai_note": "1月暴跌22%为全场最差，转型绿色能源烧钱，基本面恶化信号"
   },
   {
    "ticker": "TOBA.JK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "中型煤企跌幅较大，转型新能源进展不明"
+   "ai_adjust": -3,
+   "ai_note": "煤企转型新能源，1月跌9.3%，战略摇摆致估值折价"
   }
  ]
 }
