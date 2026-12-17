@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-16T22:49Z",
+ "generated_at": "2026-12-17T22:48Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
   {
    "ticker": "VIO.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微盘勘探商无新闻且下跌，警惕流动性枯竭或隐性增发。"
+   "ai_adjust": -5,
+   "ai_note": "无新闻且价格暴跌，警惕流动性枯竭或隐性稀释。"
   },
   {
    "ticker": "LIFT.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "锂矿勘探股暴跌且无消息，极可能是融资稀释或项目受挫。"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "锂矿板块低迷且无消息面支撑，量化高分或为滞后指标。"
   },
   {
    "ticker": "MMY.V",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "小型金矿生产商走势平稳，缺乏新闻但基本面尚可。"
+   "ai_adjust": -2,
+   "ai_note": "虽近期上涨但历史治理存疑，缺乏新闻验证上涨逻辑。"
+  },
+  {
+   "ticker": "MJS.V",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "股价停滞且无新闻，微型矿企面临隐性运营或资金风险。"
   },
   {
    "ticker": "THX.V",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型金矿生产商表现稳健，无重大负面消息，维持中性。"
-  },
-  {
-   "ticker": "MJS.V",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "小型生产商阴跌且无公告，需防范运营瓶颈或隐性成本超支。"
+   "ai_note": "塞古拉金矿运营平稳，但缺乏新催化剂支撑估值。"
   },
   {
    "ticker": "SBI.TO",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "金矿生产商近期跌幅较大且无新闻，需关注矿区运营或品位问题。"
+   "ai_note": "股价回调且无新闻，警惕巴西矿区运营或成本超支风险。"
   },
   {
    "ticker": "OC.V",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "市值极小且零成交零新闻，典型的僵尸股或面临退市风险。"
+   "ai_adjust": -8,
+   "ai_note": "市值极小且毫无动静，典型的高风险壳公司或 promoter 标的。"
   },
   {
    "ticker": "STGO.TO",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "蒙古金矿生产商大幅下挫且无公告，警惕地缘风险或产量不及预期。"
+   "ai_adjust": -4,
+   "ai_note": "蒙古国矿产政策风险高，无消息的暴跌需警惕隐性利空。"
   },
   {
    "ticker": "YMC.CN",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微盘勘探股暴跌超三成且无消息，大概率为私募配售或钻探失败。"
+   "ai_adjust": -7,
+   "ai_note": "CSE微型金矿无消息暴跌，极大概率为炒作后的一地鸡毛。"
   },
   {
    "ticker": "V.V",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "铀矿勘探股小幅回调，无新闻支撑，暂作中性观察。"
-  },
-  {
-   "ticker": "IBAT.V",
    "ai_view": "red_flag",
    "ai_adjust": -9,
-   "ai_note": "暴跌四成且毫无音讯，极大概率遭遇恶意做空或重大利空未披露。"
+   "ai_note": "无新闻暴涨超三成，典型的小盘铀矿拉高出货盘。"
   },
   {
    "ticker": "STUD.V",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "标注为金矿实为铀矿，暴跌且无新闻，信披混乱且流动性极差。"
+   "ai_adjust": -8,
+   "ai_note": "市值仅千万且暴跌两成，无新闻掩护下极可能已暗中融资。"
+  },
+  {
+   "ticker": "IBAT.V",
+   "ai_view": "red_flag",
+   "ai_adjust": -10,
+   "ai_note": "单月暴跌四成且零新闻，必然存在未公告的融资或项目失败。"
   },
   {
    "ticker": "IPT.V",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "小型银矿生产商小幅上涨，无异常新闻，维持中性评级。"
-  },
-  {
-   "ticker": "CEXY.CN",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "铜矿微盘股大跌且无公告，警惕资金链断裂或勘探权失效。"
+   "ai_adjust": -1,
+   "ai_note": "墨西哥银矿运营平稳，但缺乏新闻导致量化评分可能虚高。"
   },
   {
    "ticker": "UTWO.V",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "铀矿微盘股逆势上涨却无新闻，疑似庄家控盘或炒作拉升。"
+   "ai_note": "铀矿微型探险企业股价阴跌，需防范流动性缺失与稀释。"
   },
   {
-   "ticker": "AFM.V",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "锡矿中型生产商走势正常，无新闻属常态，基本面稳健。"
+   "ticker": "CEXY.CN",
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "铜矿微型标的阴跌且无新闻，警惕早期勘探失败或资金断裂。"
   },
   {
    "ticker": "IRV.CN",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "微盘股无新闻却大涨，典型的缺乏流动性的庄股拉升特征。"
+   "ai_adjust": -8,
+   "ai_note": "无消息暴涨两成，CSE微型金矿极大概率为庄家对倒拉升。"
+  },
+  {
+   "ticker": "AFM.V",
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "刚果金地缘风险较高，虽为正规中型矿企仍需下调预期。"
+  },
+  {
+   "ticker": "SAM.TO",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "市值异常偏低且无消息暴涨，需警惕历史遗留的治理问题。"
   },
   {
    "ticker": "APM.TO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中型金矿生产商小幅回调，无重大利空，维持中性观察。"
-  },
-  {
-   "ticker": "JUGR.V",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "金矿勘探股窄幅震荡且无新闻，流动性一般，暂作中性处理。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "玻利维亚政治与社区风险高，无新闻的平稳掩盖了潜在隐患。"
   },
   {
    "ticker": "FVI.TO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型银金矿生产商表现平稳，无新闻属正常，基本面良好。"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "基本面扎实的大型银金矿企，量化评分合理且具备防御价值。"
   }
  ]
 }
