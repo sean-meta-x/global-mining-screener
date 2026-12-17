@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T22:00Z",
+ "generated_at": "2026-12-17T22:00Z",
  "model": "qwen3.7-plus",
  "market": "uk",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "THX.L",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "科特迪瓦存在一定地缘风险，基本面稳健但需防范政策变动。"
+   "ai_note": "量化高分但无新闻驱动，需关注塞拉利昂运营稳定性及分红持续性"
   },
   {
    "ticker": "SRB.L",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "巴西矿区面临稀释风险且体量较小，高品位难以掩盖融资压力。"
+   "ai_note": "高量化分伴随显著回调，巴西Palito矿区品位波动及流动性风险需警惕"
   },
   {
    "ticker": "SLP.L",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "南非PGM价格暴跌叠加电力危机，传统量化模型低估了行业逆风。"
+   "ai_note": "南非PGM行业面临电价成本上升及铂族金属价格疲软双重压力"
   },
   {
    "ticker": "POW.L",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型镍矿勘探商持续消耗现金且无实质进展，存在较高融资稀释风险。"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "微型市值勘探公司，量化高分可能源于技术面噪音，基本面支撑薄弱"
   },
   {
    "ticker": "ZIOC.L",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "刚果(布)铁矿项目停滞十余年，融资与执行风险极高，属典型价值陷阱。"
+   "ai_adjust": -7,
+   "ai_note": "刚果共和国铁矿长期停滞项目，近期反弹缺乏实质进展支撑，谨防炒作"
   },
   {
    "ticker": "CMCL.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "津巴布韦外汇管制与政策风险致命，量化模型无法定价该国主权风险。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "津巴布韦运营面临汇率及政策风险，但估值偏低提供一定安全边际"
   },
   {
    "ticker": "CAML.L",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "巴尔干地区运营相对稳定，近期回调属正常市场波动，基本面良好。"
+   "ai_adjust": -2,
+   "ai_note": "哈萨克斯坦铜矿运营稳定但面临该国资源民族主义政策潜在风险"
   },
   {
    "ticker": "RSG.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "马里军政府修改矿业法且安全局势恶化，核心资产面临实质性运营威胁。"
-  },
-  {
-   "ticker": "ALTN.L",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "哈萨克斯坦政策环境尚可，近期下跌主要受金价波动影响，风险可控。"
-  },
-  {
-   "ticker": "AAZ.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "阿塞拜疆项目存在严重公司治理与关联交易隐患，曾受做空机构质疑。"
+   "ai_adjust": 0,
+   "ai_note": "中型金矿商运营多元化，但西非地区政治风险及成本通胀需持续监控"
   },
   {
    "ticker": "ATYM.L",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "西班牙Riotinto铜矿运营稳健，司法管辖区风险低，估值合理。"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "西班牙运营环境优良，铜矿现金流稳健，估值合理具备防御属性"
+  },
+  {
+   "ticker": "ALTN.L",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "土耳其地缘政治风险较高，单一资产运营需关注许可证及社区关系"
+  },
+  {
+   "ticker": "AAZ.L",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "阿塞拜疆运营面临国家合作伙伴关系复杂性，治理透明度存疑"
   },
   {
    "ticker": "PAF.L",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "南非深部金矿面临成本上升与电力短缺双重挤压，利润空间受侵蚀。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "南非金矿运营商成本管控良好，但行业结构性挑战限制上行空间"
   },
   {
    "ticker": "EDV.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "布基纳法索矿区频发安全事件且面临军政府勒索，核心资产风险极高。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "西非大型金矿商资产组合优质，但近期回调反映市场对金价高位分歧"
   },
   {
    "ticker": "JLP.L",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "微型PGM生产商在南非恶劣环境下生存艰难，历史上有频繁稀释记录。"
+   "ai_adjust": -3,
+   "ai_note": "南非PGM运营商受累于电力短缺及铂价低迷，利润率持续承压"
   },
   {
-   "ticker": "VALT.L",
+   "ticker": "KEFI.L",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "南非PGM行业正处于深度周期底部，产量巨头亦难逃利润大幅缩水。"
+   "ai_note": "埃塞俄比亚及土耳其双勘探项目推进缓慢，资金消耗快于预期"
   },
   {
    "ticker": "WSBN.L",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "微型勘探股短期暴涨162%却无实质利好，极大概率是拉高出货或准备稀释。"
+   "ai_adjust": -5,
+   "ai_note": "月度暴涨160%缺乏基本面支撑，微型市值勘探股谨防流动性陷阱"
   },
   {
    "ticker": "HOC.L",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "秘鲁与阿根廷存在一定社区与通胀干扰，但资产质量尚可，整体中性。"
+   "ai_note": "秘鲁银金矿运营受社区抗议干扰，产量恢复进度存在不确定性"
   },
   {
    "ticker": "THS.L",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "同样受制于南非PGM价格低迷与电力危机，量化评分未能反映行业寒冬。"
+   "ai_note": "南非PGM生产商面临电价飙升及铂族金属价格下行双重挤压"
   },
   {
    "ticker": "GGP.L",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "澳洲Havieron项目有纽蒙特背书，司法管辖区安全，等待后续催化。"
+   "ai_note": "Haviery项目投产预期支撑股价，但需关注实际产能爬坡进度"
   },
   {
-   "ticker": "KEFI.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "埃塞俄比亚宏观环境恶劣且外汇极度短缺，项目融资与开发面临死局。"
+   "ticker": "VALT.L",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "俄罗斯铂钯资产受地缘政治制裁影响，流动性及估值折价显著"
   }
  ]
 }
