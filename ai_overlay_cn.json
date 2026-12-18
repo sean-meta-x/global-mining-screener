@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-17T22:25Z",
+ "generated_at": "2026-12-18T22:24Z",
  "model": "qwen3.7-plus",
  "market": "cn",
  "items": [
   {
    "ticker": "000807.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "量化高分但月跌近9%，铝价承压与电力成本上升风险未被模型捕捉"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "云南限电风险常态化，一体化成本优势稳固。"
   },
   {
    "ticker": "000933.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "高分伴随显著回调，电解铝产能受限政策风险需警惕"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "新疆及云南产能释放，高分红属性提供安全边际。"
   },
   {
    "ticker": "601600.SS",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "大盘央企表现平稳，但氧化铝进口依赖与治理效率仍是隐忧"
+   "ai_adjust": 0,
+   "ai_note": "央企背景，铝土矿自给率提升，但业绩弹性受限。"
   },
   {
    "ticker": "002532.SZ",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "新疆产能扩张面临能耗双控约束，量化模型未计入政策风险"
+   "ai_adjust": 0,
+   "ai_note": "新疆煤炭及电解铝一体化成本极低，基本面扎实。"
   },
   {
    "ticker": "601001.SS",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "月涨逾10%后估值偏高，焦煤价格见顶回落风险加大"
+   "ai_note": "短期涨幅过大存在获利盘兑现压力，煤价中枢下移。"
   },
   {
    "ticker": "600546.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "走势稳健但无明确催化剂，维持中性观察"
+   "ai_note": "高股息标的，但需警惕煤炭价格波动对利润的侵蚀。"
   },
   {
    "ticker": "002466.SZ",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "锂价持续低迷，海外矿山减值与债务压力模型难以量化"
+   "ai_note": "锂价低迷且背负巨额债务，SQM投资收益存不确定性。"
   },
   {
    "ticker": "600971.SS",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小市值流动性差，月跌6.4%叠加煤矿安监趋严风险"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "地方国企，业绩稳健但缺乏显著的成长催化剂。"
   },
   {
    "ticker": "002128.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "大市值却持续走弱，露天煤业环保审批与复垦成本被低估"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "煤电铝一体化，新能源转型提供一定估值溢价。"
   },
   {
    "ticker": "601101.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "短期反弹但缺乏基本面催化，中性对待"
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "曾有财务造假及信披违规前科，公司治理存在瑕疵。"
   },
   {
    "ticker": "601898.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "央企龙头稳健但增长乏力，煤价中枢下移压制弹性"
+   "ai_note": "央企煤炭龙头，长协煤比例高，业绩确定性强。"
   },
   {
    "ticker": "600595.SS",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "中孚实业历史治理瑕疵多，资产负债率高企且月跌明显"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "盈利能力在铝企中偏弱，历史债务包袱仍需消化。"
   },
   {
    "ticker": "600219.SS",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "南山铝产业链完整但月线零收益，航空板需求复苏尚不确定"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "汽车及航空铝板带箔高端化转型顺利，溢价提升。"
   },
   {
    "ticker": "002379.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "中国宏桥私有化后回A估值偏高，海外几内亚铝土矿地缘风险大"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "产能规模大，但需关注海外氧化铝供应链及地缘风险。"
   },
   {
    "ticker": "600508.SS",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小市值上海能源资源接续不足，矿区衰老风险模型未体现"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "中煤旗下，业绩平稳，缺乏高弹性催化。"
   },
   {
    "ticker": "002192.SZ",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "锂电板块整体承压，融捷资源品位下降与扩产不及预期"
+   "ai_note": "锂矿周期底部，优质矿山亦受累于碳酸锂价格暴跌。"
   },
   {
    "ticker": "600490.SS",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "鹏欣资源海外铜钴矿运营不稳，刚果金政策变动风险"
+   "ai_view": "red_flag",
+   "ai_adjust": -4,
+   "ai_note": "海外矿产并购屡遭争议，公司治理与合规风险较高。"
   },
   {
    "ticker": "601225.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "陕煤长协比例高分红稳，但煤价下行周期弹性有限"
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "承诺高比例分红，长协煤占比高，具备极强防御属性。"
   },
   {
    "ticker": "601899.SS",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "紫金矿产金铜产量增长确定，但估值已充分反映"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "产量增长快，但海外地缘政治及社区环保风险频发。"
   },
   {
    "ticker": "000983.SZ",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "西山煤电量化分最低，焦煤需求受钢铁去产能拖累"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "焦煤资源优质，但受宏观地产需求疲软拖累。"
   }
  ]
 }
