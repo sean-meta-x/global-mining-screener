@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-17T22:17Z",
+ "generated_at": "2026-12-18T22:16Z",
  "model": "qwen3.7-plus",
  "market": "hk",
  "items": [
   {
    "ticker": "1712.HK",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "金价强势利好小型金矿商，估值合理无重大治理隐患"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "澳洲金矿生产商运营稳定，无明显异常信号"
   },
   {
    "ticker": "2489.HK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "次新黄金股乌兹别克运营，地缘与许可风险需持续观察"
-  },
-  {
-   "ticker": "0621.HK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "勘探阶段南非金矿，无产量无 headlines，流动性与治理存疑"
+   "ai_adjust": -3,
+   "ai_note": "2024年新上市，基石投资者锁股期届满存抛压风险"
   },
   {
    "ticker": "1229.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "市值不足8000万港元，微盘煤炭股流动性极差，治理风险极高"
+   "ai_adjust": -7,
+   "ai_note": "市值不足8000万，微型煤炭股流动性极差且治理存疑"
   },
   {
    "ticker": "0433.HK",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "北方矿业历史上有停牌及治理争议，钼价疲软加剧下行风险"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "历史治理问题频发，内蒙矿区曾涉违规及诉讼"
   },
   {
    "ticker": "9696.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "锂价持续低迷，高负债并购SQM后遗症未消，盈利承压明显"
+   "ai_adjust": -4,
+   "ai_note": "收购SQM遗留高额债务，资产负债表仍承压"
   },
   {
    "ticker": "1208.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "Las Bambas社区堵路频发，铜价虽强但运营中断风险不容忽视"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "秘鲁Las Bambas矿区社区封锁频发，停产风险持续"
   },
   {
    "ticker": "2600.HK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "国企铝业龙头，铝价受供给过剩压制，利润率弹性有限"
+   "ai_note": "央企铝龙头，行业产能过剩但政策支持稳定"
   },
   {
    "ticker": "1258.HK",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "非洲铜矿低成本运营，铜价高位叠加产量增长，估值偏低"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "央企铜矿平台，赞比亚运营平稳无重大风险"
+  },
+  {
+   "ticker": "0621.HK",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "勘探阶段公司持续烧钱，南非项目推进缓慢"
   },
   {
    "ticker": "3636.HK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "月跌近10%且市值偏小，铜 producer 但信息透明度不足"
+   "ai_note": "铜价走强下仍跌近7%，基本面或弱于量化评分"
   },
   {
    "ticker": "1378.HK",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "全球最大民营铝企，分红慷慨但碳排压力与产能天花板并存"
+   "ai_adjust": 0,
+   "ai_note": "全球最大民营铝企，负债率偏高但现金流改善"
   },
   {
    "ticker": "1898.HK",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "月涨7.3%，高股息央企煤炭龙头，煤价韧性支撑现金流"
-  },
-  {
-   "ticker": "2362.HK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "印尼镍供应激增压制镍价，公司成本优势面临行业逆风考验"
+   "ai_view": "neutral",
+   "ai_adjust": 1,
+   "ai_note": "央企煤炭龙头分红稳定，量化评分略保守"
   },
   {
    "ticker": "2302.HK",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "铀矿受益于全球核电复苏，长协铀价上行周期催化明确"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "铀矿概念炒作后回落，实际产量贡献有限"
+  },
+  {
+   "ticker": "2099.HK",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "中国黄金集团旗下，金矿资产质量尚可"
+  },
+  {
+   "ticker": "2362.HK",
+   "ai_view": "neutral",
+   "ai_adjust": 1,
+   "ai_note": "镍价反弹带动月涨16%，印尼产能释放为催化剂"
   },
   {
    "ticker": "1091.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "月跌16%领跌，锰价低迷叠加小市值，下行风险显著放大"
+   "ai_adjust": -7,
+   "ai_note": "月跌近20%异常，南非锰矿运营或遇重大困难"
   },
   {
-   "ticker": "2099.HK",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "中金旗下黄金生产商，金价强势期产量稳定，估值仍有空间"
+   "ticker": "0975.HK",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "蒙古煤炭出口中国顺畅，但历史债务仍需关注"
   },
   {
    "ticker": "8203.HK",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "市值不足5000万港元，微盘煤炭股存在壳股嫌疑，流动性陷阱"
+   "ai_note": "市值不足5000万，曾涉财务造假及停牌历史"
+  },
+  {
+   "ticker": "3833.HK",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "月涨23%疑为游资炒作，新疆企业存制裁风险"
   },
   {
    "ticker": "0276.HK",
    "ai_view": "red_flag",
    "ai_adjust": -7,
-   "ai_note": "蒙古能源长期治理争议，市值不足1亿港元，基本面高度不透明"
-  },
-  {
-   "ticker": "0975.HK",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "月涨13.7%领涨，蒙古焦煤出口强劲，估值仍低于同行"
-  },
-  {
-   "ticker": "3833.HK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "月涨近10%但镍行业逆风，短期反弹需观察持续性"
+   "ai_note": "市值仅9000万，蒙古煤矿治理差且长期边缘化"
   }
  ]
 }
