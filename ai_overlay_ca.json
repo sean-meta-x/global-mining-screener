@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:48Z",
+ "generated_at": "2026-12-18T22:49Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "VIO.V",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "无新闻且价格暴跌，警惕流动性枯竭或隐性稀释。"
+   "ai_note": "微盘金矿勘探商，流动性极差且存在高稀释风险。"
   },
   {
    "ticker": "LIFT.V",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "锂矿板块低迷且无消息面支撑，量化高分或为滞后指标。"
+   "ai_adjust": -4,
+   "ai_note": "锂矿勘探遇冷，微盘股面临严重资金消耗与稀释。"
   },
   {
    "ticker": "MMY.V",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "虽近期上涨但历史治理存疑，缺乏新闻验证上涨逻辑。"
+   "ai_note": "虽有产量但历史运营存瑕疵，需警惕管理层风险。"
   },
   {
    "ticker": "MJS.V",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "股价停滞且无新闻，微型矿企面临隐性运营或资金风险。"
+   "ai_note": "量化误判其为生产商，实为早期勘探且流动性差。"
   },
   {
    "ticker": "THX.V",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "塞古拉金矿运营平稳，但缺乏新催化剂支撑估值。"
+   "ai_adjust": -1,
+   "ai_note": "塞内加尔矿业法修订带来潜在政策与税务风险。"
   },
   {
    "ticker": "SBI.TO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "股价回调且无新闻，警惕巴西矿区运营或成本超支风险。"
-  },
-  {
-   "ticker": "OC.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "市值极小且毫无动静，典型的高风险壳公司或 promoter 标的。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "巴西高成本金矿，面临当地环保与运营合规压力。"
   },
   {
    "ticker": "STGO.TO",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "蒙古国矿产政策风险高，无消息的暴跌需警惕隐性利空。"
+   "ai_adjust": -2,
+   "ai_note": "蒙古国政策风险较高，且公司历史融资记录不佳。"
   },
   {
    "ticker": "YMC.CN",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "CSE微型金矿无消息暴跌，极大概率为炒作后的一地鸡毛。"
-  },
-  {
-   "ticker": "V.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -9,
-   "ai_note": "无新闻暴涨超三成，典型的小盘铀矿拉高出货盘。"
-  },
-  {
-   "ticker": "STUD.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "市值仅千万且暴跌两成，无新闻掩护下极可能已暗中融资。"
+   "ai_adjust": -6,
+   "ai_note": "典型微盘壳公司，无实质进展，纯资金盘炒作风险。"
   },
   {
    "ticker": "IBAT.V",
    "ai_view": "red_flag",
    "ai_adjust": -10,
-   "ai_note": "单月暴跌四成且零新闻，必然存在未公告的融资或项目失败。"
+   "ai_note": "单月暴跌半数，极大概率遭遇钻探失败或恶意稀释。"
+  },
+  {
+   "ticker": "V.V",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "铀矿概念炒作，微盘股流动性溢价高，缺乏实质。"
   },
   {
    "ticker": "IPT.V",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "墨西哥银矿运营平稳，但缺乏新闻导致量化评分可能虚高。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "墨西哥矿业法趋严，银矿生产商面临政策不确定性。"
   },
   {
    "ticker": "UTWO.V",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "铀矿微型探险企业股价阴跌，需防范流动性缺失与稀释。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "微盘铀矿勘探商，依赖市场情绪，基本面支撑薄弱。"
   },
   {
    "ticker": "CEXY.CN",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "铜矿微型标的阴跌且无新闻，警惕早期勘探失败或资金断裂。"
-  },
-  {
-   "ticker": "IRV.CN",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "无消息暴涨两成，CSE微型金矿极大概率为庄家对倒拉升。"
+   "ai_adjust": -4,
+   "ai_note": "微盘铜矿勘探商，缺乏核心资产与资金，稀释风险大。"
   },
   {
    "ticker": "AFM.V",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "刚果金地缘风险较高，虽为正规中型矿企仍需下调预期。"
+   "ai_adjust": 0,
+   "ai_note": "卢旺达锡矿生产商，受限于单一国家地缘与政策风险。"
   },
   {
-   "ticker": "SAM.TO",
+   "ticker": "IRV.CN",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "市值异常偏低且无消息暴涨，需警惕历史遗留的治理问题。"
+   "ai_adjust": -3,
+   "ai_note": "短期暴涨的微型勘探股，疑似游资炒作，回调风险大。"
   },
   {
    "ticker": "APM.TO",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "玻利维亚矿业政策极度恶劣，存在资产被没收风险。"
+  },
+  {
+   "ticker": "LAB.V",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "金矿勘探股随板块回调，微盘股抗风险能力极弱。"
+  },
+  {
+   "ticker": "SAM.TO",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "墨西哥生产商，虽近期反弹但长期受困于当地政策。"
+  },
+  {
+   "ticker": "TK.V",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "玻利维亚政治与社区风险高，无新闻的平稳掩盖了潜在隐患。"
+   "ai_note": "勘探股大幅回调，微盘股面临资金链断裂与稀释风险。"
   },
   {
    "ticker": "FVI.TO",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "基本面扎实的大型银金矿企，量化评分合理且具备防御价值。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "大型银金矿商基本面稳健，但需关注多国地缘风险。"
   }
  ]
 }
