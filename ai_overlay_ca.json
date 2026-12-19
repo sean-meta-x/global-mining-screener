@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:49Z",
+ "generated_at": "2026-12-19T22:45Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "VIO.V",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "微盘金矿勘探商，流动性极差且存在高稀释风险。"
+   "ai_note": "微型金矿勘探商，量化高分但无新闻且持续下跌，疑似流动性陷阱"
   },
   {
    "ticker": "LIFT.V",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "锂矿勘探遇冷，微盘股面临严重资金消耗与稀释。"
+   "ai_note": "锂矿勘探小盘股，高分低走无消息面支撑，警惕炒作退潮"
   },
   {
    "ticker": "MMY.V",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "虽有产量但历史运营存瑕疵，需警惕管理层风险。"
+   "ai_adjust": 0,
+   "ai_note": "中型金矿生产商，涨幅合理，暂无明显异常"
+  },
+  {
+   "ticker": "THX.V",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "较大市值金矿生产商，走势平稳，基本面尚可"
   },
   {
    "ticker": "MJS.V",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "量化误判其为生产商，实为早期勘探且流动性差。"
-  },
-  {
-   "ticker": "THX.V",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "塞内加尔矿业法修订带来潜在政策与税务风险。"
+   "ai_note": "生产商却零涨幅且无任何新闻，运营或治理存疑"
   },
   {
    "ticker": "SBI.TO",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "巴西高成本金矿，面临当地环保与运营合规压力。"
+   "ai_adjust": -2,
+   "ai_note": "金矿生产商小幅回调，无重大利空，暂中性观察"
   },
   {
    "ticker": "STGO.TO",
-   "ai_view": "caution",
+   "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "蒙古国政策风险较高，且公司历史融资记录不佳。"
+   "ai_note": "蒙古金矿生产商，温和回调无异常 headline"
   },
   {
    "ticker": "YMC.CN",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "典型微盘壳公司，无实质进展，纯资金盘炒作风险。"
+   "ai_adjust": -7,
+   "ai_note": "微型勘探股暴跌19%且零新闻，高度疑似失败钻探或融资稀释"
   },
   {
    "ticker": "IBAT.V",
    "ai_view": "red_flag",
-   "ai_adjust": -10,
-   "ai_note": "单月暴跌半数，极大概率遭遇钻探失败或恶意稀释。"
+   "ai_adjust": -9,
+   "ai_note": "一月腰斩无公告，典型勘探失败或反向拆分前兆，极高风险"
   },
   {
    "ticker": "V.V",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "铀矿概念炒作，微盘股流动性溢价高，缺乏实质。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "微型铀矿勘探股涨19%却无任何新闻，疑似庄家拉升出货"
   },
   {
    "ticker": "IPT.V",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "墨西哥矿业法趋严，银矿生产商面临政策不确定性。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "银矿生产商横盘，无催化剂，中性对待"
   },
   {
    "ticker": "UTWO.V",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "微盘铀矿勘探商，依赖市场情绪，基本面支撑薄弱。"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "微型铀矿股市值仅千万，无新闻且阴跌，流动性极差"
   },
   {
    "ticker": "CEXY.CN",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "微盘铜矿勘探商，缺乏核心资产与资金，稀释风险大。"
+   "ai_note": "微型铜矿勘探商，无消息面持续走弱，谨慎回避"
   },
   {
    "ticker": "AFM.V",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "卢旺达锡矿生产商，受限于单一国家地缘与政策风险。"
+   "ai_note": "中型锡矿生产商，市值大走势稳，量化评分合理"
   },
   {
    "ticker": "IRV.CN",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "短期暴涨的微型勘探股，疑似游资炒作，回调风险大。"
-  },
-  {
-   "ticker": "APM.TO",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "玻利维亚矿业政策极度恶劣，存在资产被没收风险。"
-  },
-  {
-   "ticker": "LAB.V",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "金矿勘探股随板块回调，微盘股抗风险能力极弱。"
+   "ai_adjust": -4,
+   "ai_note": "微型金矿股涨20%零新闻，高度疑似人为拉抬"
   },
   {
    "ticker": "SAM.TO",
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "生产商市值仅2800万却暴涨26%无公告，治理风险极高"
+  },
+  {
+   "ticker": "APM.TO",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "墨西哥生产商，虽近期反弹但长期受困于当地政策。"
+   "ai_adjust": 0,
+   "ai_note": "大型金矿生产商，涨幅温和，无异常信号"
+  },
+  {
+   "ticker": "FTUR.V",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "微型股暴跌32%零新闻，典型勘探失败或资金链断裂"
+  },
+  {
+   "ticker": "LAB.V",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "微型金矿勘探股零成交无消息，流动性堪忧"
   },
   {
    "ticker": "TK.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "勘探股大幅回调，微盘股面临资金链断裂与稀释风险。"
-  },
-  {
-   "ticker": "FVI.TO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型银金矿商基本面稳健，但需关注多国地缘风险。"
+   "ai_adjust": -5,
+   "ai_note": "小盘勘探股跌20%无公告，或遇钻探失利或稀释融资"
   }
  ]
 }
