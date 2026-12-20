@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:49Z",
+ "generated_at": "2026-12-20T21:50Z",
  "model": "qwen3.7-plus",
  "market": "us",
  "items": [
@@ -7,121 +7,115 @@
    "ticker": "IONR",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "环保审批受阻且融资困难，项目延期风险高。"
+   "ai_note": "福特退出致融资存疑，Rhyolite Ridge许可与资金风险被低估。"
   },
   {
    "ticker": "REA",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "微型稀土勘探股，资产质量存疑且易遭炒作。"
-  },
-  {
-   "ticker": "ALOY",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "稀土开发资金消耗大，近期大跌或暗示融资受阻。"
+   "ai_note": "极小市值勘探公司，量化高分多源于技术面，基本面与流动性风险大。"
   },
   {
    "ticker": "FNUC",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "市值极小且近期大跌，高度警惕壳公司炒作与稀释风险。"
+   "ai_adjust": -6,
+   "ai_note": "市值仅千万美元的铀矿勘探商，极易受资金链断裂与定向增发稀释影响。"
   },
   {
    "ticker": "CMCL",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "津巴布韦国家风险溢价被低估，但高股息提供支撑。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "核心资产位于津巴布韦，面临较高的地缘政治与外汇管制等治理风险。"
   },
   {
    "ticker": "FSM",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "银矿基本面稳健，估值合理，无明显量化模型外的风险。"
+   "ai_note": "中型银矿商基本面稳健，量化与基本面匹配，无明显隐藏风险或催化剂。"
   },
   {
    "ticker": "ELVR",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "锂价低迷期生产商利润承压，需警惕成本超支风险。"
+   "ai_adjust": -4,
+   "ai_note": "标榜为锂生产商但市值偏小且近期大跌，需警惕资产质量与流动性陷阱。"
   },
   {
    "ticker": "NKOSF",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "微型金矿勘探股短期暴涨，极大概率面临增发稀释风险。"
+   "ai_adjust": -5,
+   "ai_note": "极小市值金矿勘探商单月暴涨，缺乏实质利好支撑，存在炒作与拉高出货嫌疑。"
   },
   {
    "ticker": "BVN",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "秘鲁社区抗议及政策风险常态化，压制长期估值。"
+   "ai_adjust": -1,
+   "ai_note": "秘鲁大型矿企受当地社区抗议与政策扰动影响，治理与运营风险略高于同行。"
   },
   {
    "ticker": "GRML",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "格陵兰环保政策严苛，微型勘探股暴涨多为资金炒作。"
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "格陵兰小市值PGM勘探商短期暴涨，多受概念炒作驱动，缺乏实质性项目支撑。"
   },
   {
    "ticker": "LAC",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "塞拉帕斯项目深陷环保诉讼与原住民抗议，融资存疑。"
-  },
-  {
-   "ticker": "AABB",
-   "ai_view": "red_flag",
-   "ai_adjust": -9,
-   "ai_note": "典型微盘改名炒作股，基本面极差，存在严重治理风险。"
+   "ai_note": "桑斯帕斯项目面临巨额债务与DOE贷款不确定性，福特退出加剧了资金链风险。"
   },
   {
    "ticker": "OGC",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "大型金矿商运营稳定，无显著量化模型未捕捉的负面因素。"
+   "ai_note": "全球化布局分散了单一国家风险，基本面扎实，量化评分合理反映其现状。"
+  },
+  {
+   "ticker": "AABB",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "典型OTC微盘股，长期存在频繁增发稀释、反向拆股及治理不透明等严重问题。"
   },
   {
    "ticker": "IMPUY",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "南非电力危机与铂族金属价格低迷仍是长期隐患。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "南非电力危机与铂族金属价格低迷双重打击，短期盈利预期与现金流承压。"
   },
   {
    "ticker": "NMG",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "魁北克石墨项目面临环保审查及资金到位延迟风险。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "虽矿区管辖权优良，但天然石墨市场供过于求，短期需求疲软压制估值。"
   },
   {
    "ticker": "ITRG",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "项目处于开发向生产过渡期，资本开支压力不容忽视。"
+   "ai_note": "中小型矿商资产质量尚可，但规模效应不足，抗周期波动能力弱于大型同行。"
   },
   {
    "ticker": "SQM",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "智利锂矿国有化协议虽落地，但长期利润空间受挤压。"
+   "ai_adjust": -3,
+   "ai_note": "智利国企合作与内部治理争议带来不确定性，叠加锂价下行，压制长期估值。"
   },
   {
    "ticker": "NB",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "长期融资困难且项目推进缓慢，资金链断裂风险较高。"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "长期停留在开发阶段，频繁融资稀释股东权益，项目商业化落地能力存疑。"
   },
   {
    "ticker": "SLI",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "核心合作方退出后项目推进受阻，面临较大资金缺口。"
+   "ai_note": "DLE技术规模化应用仍存不确定性，高昂资本开支与融资压力拖累短期表现。"
   },
   {
    "ticker": "KGC",
    "ai_view": "bullish",
    "ai_adjust": 2,
-   "ai_note": "资产组合优化后基本面改善，具备被低估的上涨潜力。"
+   "ai_note": "管理层资本配置能力强，资产组合持续优化，具备被市场低估的稳健增长潜力。"
   }
  ]
 }
