@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T22:45Z",
+ "generated_at": "2026-12-20T22:45Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "VIO.V",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "微型金矿勘探商，量化高分但无新闻且持续下跌，疑似流动性陷阱"
+   "ai_note": "微型金矿勘探商无新闻支撑高分，存数据异常或炒作风险"
   },
   {
    "ticker": "LIFT.V",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "锂矿勘探小盘股，高分低走无消息面支撑，警惕炒作退潮"
+   "ai_adjust": -5,
+   "ai_note": "锂矿下行周期中量化高分存疑，缺乏新闻验证基本面"
   },
   {
    "ticker": "MMY.V",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型金矿生产商，涨幅合理，暂无明显异常"
+   "ai_note": "黄金生产商表现稳健，无重大异常信号"
+  },
+  {
+   "ticker": "MJS.V",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "小型黄金生产商平稳运行，无明显风险信号"
   },
   {
    "ticker": "THX.V",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "较大市值金矿生产商，走势平稳，基本面尚可"
-  },
-  {
-   "ticker": "MJS.V",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "生产商却零涨幅且无任何新闻，运营或治理存疑"
+   "ai_note": "中型黄金生产商基本面扎实，运行正常无异常"
   },
   {
    "ticker": "SBI.TO",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "金矿生产商小幅回调，无重大利空，暂中性观察"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "小型生产商回报转负且无新闻，需警惕运营或治理风险"
   },
   {
    "ticker": "STGO.TO",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "蒙古金矿生产商，温和回调无异常 headline"
+   "ai_adjust": 0,
+   "ai_note": "中型黄金生产商运行平稳，暂无异常信号"
   },
   {
    "ticker": "YMC.CN",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "微型勘探股暴跌19%且零新闻，高度疑似失败钻探或融资稀释"
+   "ai_adjust": -8,
+   "ai_note": "微型勘探商暴跌19%无新闻，高度疑似稀释或钻探失败"
   },
   {
    "ticker": "IBAT.V",
    "ai_view": "red_flag",
-   "ai_adjust": -9,
-   "ai_note": "一月腰斩无公告，典型勘探失败或反向拆分前兆，极高风险"
+   "ai_adjust": -10,
+   "ai_note": "暴跌50%且市值极低，极可能已融资稀释或项目失败"
   },
   {
    "ticker": "V.V",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "微型铀矿勘探股涨19%却无任何新闻，疑似庄家拉升出货"
+   "ai_adjust": -5,
+   "ai_note": "微型铀矿勘探商暴涨无新闻支撑，存炒作嫌疑"
   },
   {
    "ticker": "IPT.V",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "银矿生产商横盘，无催化剂，中性对待"
+   "ai_adjust": 0,
+   "ai_note": "小型白银生产商运行平稳，无明显异常"
   },
   {
    "ticker": "UTWO.V",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "微型铀矿股市值仅千万，无新闻且阴跌，流动性极差"
+   "ai_note": "微型铀矿勘探商市值过低，流动性及持续经营风险高"
   },
   {
    "ticker": "CEXY.CN",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "微型铜矿勘探商，无消息面持续走弱，谨慎回避"
+   "ai_adjust": -5,
+   "ai_note": "微型铜矿勘探商回报为负且无新闻，缺乏基本面支撑"
   },
   {
    "ticker": "AFM.V",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型锡矿生产商，市值大走势稳，量化评分合理"
+   "ai_note": "中型锡生产商市值大且回报正向，基本面稳健"
   },
   {
    "ticker": "IRV.CN",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "微型金矿股涨20%零新闻，高度疑似人为拉抬"
+   "ai_adjust": -5,
+   "ai_note": "微型勘探商暴涨20%无任何新闻，高度疑似promotional"
   },
   {
    "ticker": "SAM.TO",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "生产商市值仅2800万却暴涨26%无公告，治理风险极高"
+   "ai_adjust": -8,
+   "ai_note": "市值仅2800万却标注为生产商且暴涨26%，极度可疑"
   },
   {
    "ticker": "APM.TO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "大型金矿生产商，涨幅温和，无异常信号"
+   "ai_note": "中型黄金生产商运行正常，无重大风险信号"
   },
   {
    "ticker": "FTUR.V",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "微型股暴跌32%零新闻，典型勘探失败或资金链断裂"
+   "ai_note": "暴跌32%且市值极低，名称与业务不符存治理疑虑"
   },
   {
    "ticker": "LAB.V",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "微型金矿勘探股零成交无消息，流动性堪忧"
+   "ai_note": "微型勘探商市值过低，流动性及持续经营风险偏高"
   },
   {
    "ticker": "TK.V",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "小盘勘探股跌20%无公告，或遇钻探失利或稀释融资"
+   "ai_note": "回报大幅下跌20%且无新闻解释，存钻探失败可能"
   }
  ]
 }
