@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-18T22:06Z",
+ "generated_at": "2026-12-20T22:05Z",
  "model": "qwen3.7-plus",
  "market": "za",
  "items": [
   {
    "ticker": "MRF.JO",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "现金流紧张且高度依赖格伦嘉能可，运营韧性存疑。"
+   "ai_adjust": -5,
+   "ai_note": "小市值铬矿商现金流脆弱，高负债风险被量化忽略。"
   },
   {
    "ticker": "KIO.JO",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "德兰士瓦物流瓶颈与铁路运力受限是量化模型盲区。"
+   "ai_note": "昆巴受限于铁路运力瓶颈，量化未计入物流折价风险。"
   },
   {
    "ticker": "APH.JO",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "刚果金矿区面临严峻的地缘政治与社区许可风险。"
+   "ai_adjust": -5,
+   "ai_note": "刚果(金)矿区面临地缘与物流风险，量化未计入。"
   },
   {
    "ticker": "IMP.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "铂族金属价格持续低迷，高成本矿山盈利承压。"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "铂族金属价格疲软且深井开采成本高，需下调预期。"
   },
   {
    "ticker": "THA.JO",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "虽有一定铬矿对冲，但铂族金属敞口仍拖累估值。"
+   "ai_adjust": 0,
+   "ai_note": "铬矿业务提供一定对冲，但铂族金属低迷拖累整体。"
   },
   {
    "ticker": "SSW.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "历史稀释严重且美国铂族业务持续失血，资本配置堪忧。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "美国项目资本开支大且深井债务高企，财务杠杆高。"
   },
   {
    "ticker": "PAN.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "深部金矿运营稳健，但缺乏显著超预期催化剂。"
+   "ai_note": "南非深井金矿运营稳定，但面临长期品位下降风险。"
   },
   {
    "ticker": "JBL.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "历史上有过度宣传与频繁融资稀释记录，需警惕治理风险。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "小市值尾矿回收商存在执行风险与激进营销嫌疑。"
   },
   {
    "ticker": "ARI.JO",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "管理层优秀，但铂族金属资产在当前周期下缺乏弹性。"
+   "ai_note": "业务多元但铂族金属敞口大，受累于行业整体低迷。"
   },
   {
    "ticker": "EXX.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "煤炭资产现金流虽好，但ESG限制导致长期融资成本攀升。"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "煤炭资产面临ESG撤资压力，长期估值受压。"
   },
   {
    "ticker": "HAR.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "黄金对冲属性良好，但全维持成本偏高削弱了利润弹性。"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "隐藏谷铜金矿贡献稳定，资产组合优化显现成效。"
   },
   {
    "ticker": "GFI.JO",
    "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "全球资产组合分散了南非系统性风险，黄金上行期受益。"
+   "ai_adjust": 3,
+   "ai_note": "萨拉德Norte投产带来产量增长，资产质量优异。"
   },
   {
    "ticker": "VAL.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "作为新分拆上市的铂族矿企，需警惕解禁期抛压与流动性风险。"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "新整合的铂族金属巨头面临深井成本与工会压力。"
   },
   {
    "ticker": "ANG.JO",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "全球化布局有效对冲单一国家风险，产量增长路径清晰。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "全球化布局分散风险，但并购整合与高成本需关注。"
   },
   {
    "ticker": "TGA.JO",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "纯动力煤标的面临极大的ESG折价与终端价值归零风险。"
+   "ai_adjust": -5,
+   "ai_note": "纯动力煤资产面临终端需求萎缩与ESG融资困难。"
   },
   {
    "ticker": "DRD.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "尾矿回收业务模式稳健，但成长空间与利润率天花板明显。"
+   "ai_note": "尾矿回收成本低，但受限于水资源许可与有限寿命。"
   },
   {
    "ticker": "NPH.JO",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "虽为低成本高效矿企，但铂族金属价格暴跌使其难逃周期。"
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "管理层优秀且开采成本低，是铂族金属中的防御优选。"
   },
   {
    "ticker": "BHG.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "全球矿业巨头基本面扎实，但体量庞大导致股价弹性不足。"
+   "ai_note": "作为二次上市标的，受母公司基本面主导，无独立催化。"
   },
   {
    "ticker": "ORN.JO",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "处于开发阶段的铜矿项目面临极高的资金缺口与审批风险。"
+   "ai_note": "早期铜矿开发商面临严峻的融资稀释与环评许可风险。"
   },
   {
    "ticker": "S32.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "锰矿冶炼厂火灾事故导致长期停产，运营中断风险被低估。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "剥离非核心资产后聚焦优质项目，但受大宗商品周期影响。"
   }
  ]
 }
