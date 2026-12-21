@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-20T22:45Z",
+ "generated_at": "2026-12-21T22:48Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
   {
    "ticker": "VIO.V",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型金矿勘探商无新闻支撑高分，存数据异常或炒作风险"
+   "ai_adjust": -3,
+   "ai_note": "微型金矿勘探股，无新闻支撑高分，存在隐性稀释风险"
   },
   {
    "ticker": "LIFT.V",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "锂矿下行周期中量化高分存疑，缺乏新闻验证基本面"
+   "ai_adjust": -2,
+   "ai_note": "锂矿勘探板块持续低迷，量价背离暗示模型未捕捉行业逆风"
   },
   {
    "ticker": "MMY.V",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "黄金生产商表现稳健，无重大异常信号"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "Monument历史上有治理与运营问题，产量增长存疑"
   },
   {
    "ticker": "MJS.V",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "小型黄金生产商平稳运行，无明显风险信号"
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "小市值生产商近期暴涨却无任何新闻，典型推广拉高特征"
   },
   {
    "ticker": "THX.V",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型黄金生产商基本面扎实，运行正常无异常"
+   "ai_note": "西非合规中型金矿生产商，基本面与评分匹配"
   },
   {
    "ticker": "SBI.TO",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小型生产商回报转负且无新闻，需警惕运营或治理风险"
+   "ai_adjust": -1,
+   "ai_note": "巴西矿区运营风险及许可不确定性未被量化模型反映"
   },
   {
    "ticker": "STGO.TO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中型黄金生产商运行平稳，暂无异常信号"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "蒙古国政策与管辖风险较高，模型未充分定价"
   },
   {
    "ticker": "YMC.CN",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微型勘探商暴跌19%无新闻，高度疑似稀释或钻探失败"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "微型勘探股无实质进展，高分可能源于技术面噪音"
   },
   {
    "ticker": "IBAT.V",
    "ai_view": "red_flag",
-   "ai_adjust": -10,
-   "ai_note": "暴跌50%且市值极低，极可能已融资稀释或项目失败"
+   "ai_adjust": -5,
+   "ai_note": "一月暴跌27%且无任何新闻，高度疑似融资稀释或项目失败"
   },
   {
    "ticker": "V.V",
-   "ai_view": "caution",
+   "ai_view": "red_flag",
    "ai_adjust": -5,
-   "ai_note": "微型铀矿勘探商暴涨无新闻支撑，存炒作嫌疑"
+   "ai_note": "微型铀矿股月涨37%却零新闻，典型庄家拉高出货模式"
   },
   {
    "ticker": "IPT.V",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "小型白银生产商运行平稳，无明显异常"
+   "ai_view": "caution",
+   "ai_adjust": -1,
+   "ai_note": "墨西哥银矿生产商面临社区与环保许可持续压力"
   },
   {
    "ticker": "UTWO.V",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型铀矿勘探商市值过低，流动性及持续经营风险高"
+   "ai_adjust": -3,
+   "ai_note": "市值仅千万的微型铀矿勘探股，流动性极差存稀释风险"
   },
   {
    "ticker": "CEXY.CN",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型铜矿勘探商回报为负且无新闻，缺乏基本面支撑"
+   "ai_adjust": -2,
+   "ai_note": "微型铜矿勘探股零涨幅零新闻，缺乏实质催化剂"
   },
   {
    "ticker": "AFM.V",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中型锡生产商市值大且回报正向，基本面稳健"
+   "ai_adjust": 1,
+   "ai_note": "刚果(金)Bisie锡矿为合规中型生产商，基本面扎实"
   },
   {
    "ticker": "IRV.CN",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型勘探商暴涨20%无任何新闻，高度疑似promotional"
-  },
-  {
-   "ticker": "SAM.TO",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "市值仅2800万却标注为生产商且暴涨26%，极度可疑"
-  },
-  {
-   "ticker": "APM.TO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中型黄金生产商运行正常，无重大风险信号"
-  },
-  {
-   "ticker": "FTUR.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "暴跌32%且市值极低，名称与业务不符存治理疑虑"
+   "ai_adjust": -3,
+   "ai_note": "微型金矿勘探股持续下跌且无新闻，可能存在未披露问题"
   },
   {
    "ticker": "LAB.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型勘探商市值过低，流动性及持续经营风险偏高"
+   "ai_adjust": -2,
+   "ai_note": "微型勘探股零成交波动，高分或为技术面假信号"
   },
   {
-   "ticker": "TK.V",
-   "ai_view": "caution",
+   "ticker": "MANU.V",
+   "ai_view": "red_flag",
    "ai_adjust": -5,
-   "ai_note": "回报大幅下跌20%且无新闻解释，存钻探失败可能"
+   "ai_note": "名称含铀却归类为金矿勘探，月涨22%无新闻，推广嫌疑极大"
+  },
+  {
+   "ticker": "SAM.TO",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "Starcore债务负担重且墨西哥矿山运营成本高，涨幅不可持续"
+  },
+  {
+   "ticker": "APM.TO",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "玻利维亚管辖风险叠加历史治理争议，模型未充分反映"
+  },
+  {
+   "ticker": "FTUR.V",
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "名称暗示铀燃料却归类金矿勘探，月跌18%零新闻，高度可疑"
   }
  ]
 }
