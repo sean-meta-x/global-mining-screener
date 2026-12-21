@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-20T22:05Z",
+ "generated_at": "2026-12-21T22:03Z",
  "model": "qwen3.7-plus",
  "market": "za",
  "items": [
   {
    "ticker": "MRF.JO",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "小市值铬矿商现金流脆弱，高负债风险被量化忽略。"
+   "ai_adjust": -3,
+   "ai_note": "流动性差且存在治理风险，高量化得分需警惕。"
   },
   {
    "ticker": "KIO.JO",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "昆巴受限于铁路运力瓶颈，量化未计入物流折价风险。"
+   "ai_note": "受南非物流瓶颈及中国需求疲软拖累，估值承压。"
   },
   {
    "ticker": "APH.JO",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "刚果(金)矿区面临地缘与物流风险，量化未计入。"
-  },
-  {
-   "ticker": "IMP.JO",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "铂族金属价格疲软且深井开采成本高，需下调预期。"
+   "ai_adjust": -1,
+   "ai_note": "刚果金地缘政治风险及锡价波动是主要隐患。"
   },
   {
    "ticker": "THA.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "铬矿业务提供一定对冲，但铂族金属低迷拖累整体。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "铂族金属价格低迷且成本较高，盈利弹性受限。"
   },
   {
    "ticker": "SSW.JO",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "美国项目资本开支大且深井债务高企，财务杠杆高。"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "历史频繁稀释且债务高企，铂族金属敞口拖累严重。"
   },
   {
    "ticker": "PAN.JO",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "南非深井金矿运营稳定，但面临长期品位下降风险。"
+   "ai_adjust": -2,
+   "ai_note": "南非深部金矿面临较高安全合规与ESG风险。"
   },
   {
    "ticker": "JBL.JO",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "小市值尾矿回收商存在执行风险与激进营销嫌疑。"
+   "ai_note": "市值过小且项目冶金复杂，存在过度营销嫌疑。"
+  },
+  {
+   "ticker": "IMP.JO",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "铂族金属价格持续走弱，利润空间受严重挤压。"
   },
   {
    "ticker": "ARI.JO",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "业务多元但铂族金属敞口大，受累于行业整体低迷。"
+   "ai_adjust": -1,
+   "ai_note": "管理层资本配置能力强，但铂族金属业务拖累整体。"
   },
   {
    "ticker": "EXX.JO",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "煤炭资产面临ESG撤资压力，长期估值受压。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "动力煤面临长期能源转型与ESG撤资风险。"
   },
   {
    "ticker": "HAR.JO",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "隐藏谷铜金矿贡献稳定，资产组合优化显现成效。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "受益于金价上涨，但地表产能瓶颈限制产量增长。"
   },
   {
    "ticker": "GFI.JO",
    "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "萨拉德Norte投产带来产量增长，资产质量优异。"
+   "ai_adjust": 2,
+   "ai_note": "全球资产组合优质，金价上行周期具备强催化剂。"
   },
   {
    "ticker": "VAL.JO",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "新整合的铂族金属巨头面临深井成本与工会压力。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "刚分拆的纯铂族金属标的，在当前价格周期承压。"
   },
   {
    "ticker": "ANG.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "全球化布局分散风险，但并购整合与高成本需关注。"
+   "ai_note": "金价强势支撑业绩，但全维持成本偏高削弱弹性。"
   },
   {
    "ticker": "TGA.JO",
-   "ai_view": "caution",
+   "ai_view": "red_flag",
    "ai_adjust": -5,
-   "ai_note": "纯动力煤资产面临终端需求萎缩与ESG融资困难。"
+   "ai_note": "纯动力煤资产面临极端ESG风险与长期需求萎缩。"
   },
   {
    "ticker": "DRD.JO",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "尾矿回收成本低，但受限于水资源许可与有限寿命。"
+   "ai_adjust": -1,
+   "ai_note": "尾矿回收成本低，但品位下降限制长期产量增长。"
   },
   {
    "ticker": "NPH.JO",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "管理层优秀且开采成本低，是铂族金属中的防御优选。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "机械化开采成本优势显著，但仍受累于铂价低迷。"
+  },
+  {
+   "ticker": "EPS.JO",
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "流动性极差且面临资金链断裂风险，属高危标的。"
+  },
+  {
+   "ticker": "ORN.JO",
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "处于开发阶段，面临严重的资金缺口与执行风险。"
   },
   {
    "ticker": "BHG.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "作为二次上市标的，受母公司基本面主导，无独立催化。"
-  },
-  {
-   "ticker": "ORN.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "早期铜矿开发商面临严峻的融资稀释与环评许可风险。"
-  },
-  {
-   "ticker": "S32.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "剥离非核心资产后聚焦优质项目，但受大宗商品周期影响。"
+   "ai_note": "全球矿业巨头，量化得分低主要因大盘股波动率低。"
   }
  ]
 }
