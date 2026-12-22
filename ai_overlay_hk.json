@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:13Z",
+ "generated_at": "2026-12-22T22:13Z",
  "model": "qwen3.7-plus",
  "market": "hk",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "1712.HK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "澳洲金矿稳定产出，金价顺风但规模偏小，无显著额外风险。"
+   "ai_note": "澳洲小型金矿商，流动性一般但运营稳定，无明显异常"
   },
   {
    "ticker": "2489.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "2023年新上市，运营记录短，治理透明度有待验证。"
+   "ai_adjust": -2,
+   "ai_note": "次新股月涨16.5%需警惕短期炒作，上市时间短历史数据不足"
   },
   {
    "ticker": "1229.HK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "市值不足8000万的微型煤炭股，流动性差且行业结构性下行。"
+   "ai_adjust": -3,
+   "ai_note": "市值仅7800万属微型股，流动性极差且治理风险较高"
   },
   {
    "ticker": "1303.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小市值煤炭生产商，月跌逾10%，行业逆风叠加流动性风险。"
+   "ai_adjust": -2,
+   "ai_note": "小型煤炭股市值偏低，月跌5%叠加行业下行压力需警惕"
   },
   {
    "ticker": "0433.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "曾遭做空机构质疑财务造假，治理风险极高，历史劣迹明显。"
+   "ai_adjust": -5,
+   "ai_note": "北方矿业有长期治理劣迹与配股稀释历史，月涨16%疑为炒作"
   },
   {
    "ticker": "9696.HK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "收购SQM背负巨额债务，锂价大幅回落令资产负债表承压。"
+   "ai_adjust": -2,
+   "ai_note": "天齐收购SQM背负巨额债务，锂价低迷下财务压力显著"
   },
   {
    "ticker": "1208.HK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "Las Bambas矿反复遭社区封路阻断，许可与社会风险持续。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "五矿资源Las Bambas矿社区冲突频发，运营中断风险持续"
   },
   {
    "ticker": "2600.HK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "央企铝业龙头，盈利受铝价周期波动，无突出额外风险。"
+   "ai_note": "中铝为央企大型铝企，基本面稳健但周期性强无额外催化"
   },
   {
    "ticker": "1258.HK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "赞比亚铜矿运营正常，铜价支撑盈利，治理结构尚可。"
-  },
-  {
-   "ticker": "1378.HK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "全球最大民营铝企，负债率偏高，需关注债务滚动风险。"
+   "ai_note": "中国有色矿业为央企铜矿平台，赞比亚运营稳定无重大瑕疵"
   },
   {
    "ticker": "3636.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "小市值铜生产商，月跌6.6%，流动性一般但无重大负面。"
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "金浔资源月暴跌20.8%极为异常，可能存在未披露的重大利空"
   },
   {
    "ticker": "0621.HK",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "纯勘探阶段金矿公司，南非资产进展缓慢，无收入支撑。"
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "坛金矿业为长期仙股级勘探公司，频繁配股稀释且有 promoter 嫌疑"
+  },
+  {
+   "ticker": "1378.HK",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "中国宏桥为民营铝龙头，成本控制优秀，估值合理无重大风险"
   },
   {
    "ticker": "1898.HK",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "央企煤炭龙头，高股息但行业长期面临能源转型压力。"
+   "ai_adjust": 0,
+   "ai_note": "中煤能源为央企煤炭龙头，月涨10.7%属板块轮动正常表现"
   },
   {
    "ticker": "2099.HK",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "金价高位利好矿产金产出，母公司中国黄金集团背景稳健。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "中金国际为央企黄金平台，运营稳定估值合理无明显隐患"
   },
   {
    "ticker": "1029.HK",
-   "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "铁矿位于俄罗斯远东，地缘制裁风险极高，出口受限严重。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "铁货市值不足6亿且主营在俄罗斯，地缘与治理风险叠加"
   },
   {
    "ticker": "2302.HK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中核集团旗下铀矿平台，铀价回暖但体量小、催化有限。"
+   "ai_adjust": -1,
+   "ai_note": "中核国际为铀矿小盘股，流动性偏低但央企背景提供一定支撑"
   },
   {
    "ticker": "2362.HK",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "镍价月内强势反弹驱动股价涨19%，基本面与动量共振。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "金川国际为镍矿主力平台，印尼项目推进中基本面尚可"
   },
   {
    "ticker": "1091.HK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "月跌近18%，锰价走弱叠加产能过剩，基本面恶化明显。"
+   "ai_adjust": -3,
+   "ai_note": "南方锰业月跌17.6%跌幅异常，锰价疲软叠加小市值风险放大"
+  },
+  {
+   "ticker": "3833.HK",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "新鑫矿业月涨14.8%但市值偏小，需警惕镍价反弹后的回落风险"
   },
   {
    "ticker": "8203.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "GEM板微型煤炭股，市值不足5000万，流动性与治理堪忧。"
-  },
-  {
-   "ticker": "0975.HK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "月涨22%但高负债叠加蒙古地缘风险，对华出口依赖度极高。"
+   "ai_adjust": -5,
+   "ai_note": "凯顺市值仅4500万属壳股级别，煤炭资产质量存疑且流动性极差"
   }
  ]
 }
