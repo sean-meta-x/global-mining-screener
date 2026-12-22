@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:00Z",
+ "generated_at": "2026-12-22T21:59Z",
  "model": "qwen3.7-plus",
  "market": "uk",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "SRB.L",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "小盘巴西金矿，流动性差且管辖权风险被量化模型忽略"
+   "ai_note": "小盘金矿商跑输评分，存在稀释风险"
   },
   {
    "ticker": "THX.L",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "多国运营但管辖权集中度风险未被充分反映"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "评分与动量共振，巴西塞内加尔双资产稳健"
   },
   {
    "ticker": "SLP.L",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "铂族金属价格持续走弱，南非运营风险显著"
+   "ai_adjust": -3,
+   "ai_note": "PGM价格疲软叠加南非运营风险，大幅跑输"
   },
   {
    "ticker": "POW.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微型镍矿勘探公司，量化评分严重偏高"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "千万级市值镍矿勘探商，稀释风险极高"
   },
   {
    "ticker": "ZIOC.L",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "刚果长期停滞铁矿项目，微型市值风险极高"
+   "ai_adjust": -8,
+   "ai_note": "刚果铁矿项目多年未投产，典型推广标的"
   },
   {
    "ticker": "CMCL.L",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "津巴布韦运营，管辖权和治理风险被严重低估"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "津巴布韦管辖权风险需折价"
   },
   {
    "ticker": "CAML.L",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "巴尔干地区运营存在适度管辖权风险"
+   "ai_adjust": 0,
+   "ai_note": "保加利亚铜矿商表现平稳"
   },
   {
    "ticker": "RSG.L",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中型金矿商表现与评分基本匹配"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "中型金矿商动量强劲"
   },
   {
    "ticker": "AAZ.L",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "阿塞拜疆运营，治理和仲裁风险突出"
-  },
-  {
-   "ticker": "ALTN.L",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "哈萨克斯坦金矿，管辖权风险适中"
-  },
-  {
-   "ticker": "ATYM.L",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "西班牙优质管辖权，铜矿基本面扎实"
+   "ai_adjust": -3,
+   "ai_note": "阿塞拜疆治理风险叠加跑输"
   },
   {
    "ticker": "PAF.L",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "南非金矿面临电力和劳工运营风险"
-  },
-  {
-   "ticker": "EDV.L",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "西非大型金矿商，管理良好但存在政治风险"
+   "ai_note": "南非风险已部分反映在估值中"
+  },
+  {
+   "ticker": "ATYM.L",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "西班牙铜矿商管辖权风险低"
+  },
+  {
+   "ticker": "ALTN.L",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "俄罗斯及独联体管辖权与制裁风险"
   },
   {
    "ticker": "JLP.L",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "微型铂族金属公司，有稀释历史且南非风险大"
+   "ai_note": "微型PGM矿商叠加南非运营风险"
+  },
+  {
+   "ticker": "KAV.L",
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "微型镍勘探商暴跌近三成，或钻探失利"
+  },
+  {
+   "ticker": "EDV.L",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "大型金矿商表现中规中矩"
   },
   {
    "ticker": "WSBN.L",
    "ai_view": "red_flag",
-   "ai_adjust": -9,
-   "ai_note": "月涨160%微型勘探股，高度疑似炒作拉升"
+   "ai_adjust": -8,
+   "ai_note": "微型勘探商一月暴涨165%，典型拉高出货"
+  },
+  {
+   "ticker": "HOC.L",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "拉美管辖权风险小幅折价"
   },
   {
    "ticker": "THS.L",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "南非铂族金属生产商，价格与运营双重压力"
+   "ai_adjust": -2,
+   "ai_note": "PGM疲软叠加南非风险"
   },
   {
    "ticker": "GGP.L",
-   "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "可能存在并购催化剂推动近期强势表现"
-  },
-  {
-   "ticker": "HOC.L",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "秘鲁社区冲突风险对金矿运营构成威胁"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "强劲动量或受并购催化"
   },
   {
    "ticker": "KEFI.L",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "埃塞俄比亚勘探公司，管辖权风险高且涨幅异常"
-  },
-  {
-   "ticker": "VALT.L",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "大型铂族金属生产商面临行业逆风"
+   "ai_adjust": -2,
+   "ai_note": "埃塞俄比亚管辖权风险及勘探期稀释"
   }
  ]
 }
