@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:08Z",
+ "generated_at": "2026-12-22T22:08Z",
  "model": "qwen3.7-plus",
  "market": "id",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "TINS.JK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "国企锡矿龙头但出口政策风险高，近一月跌幅明显"
+   "ai_note": "锡矿非法开采打击及出口政策存不确定性，治理风险压制估值。"
   },
   {
    "ticker": "IFSH.JK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "小市值镍矿商月跌13.5%无消息面，流动性风险大"
+   "ai_adjust": -4,
+   "ai_note": "小市值镍矿企流动性差且存在拉高出货嫌疑，需警惕promoter风险。"
   },
   {
    "ticker": "KKGI.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "煤炭中盘股月涨13%动量好，但无新闻验证基本面"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "关联交易频繁且历史治理记录不佳，量化模型难以定价其隐性治理折价。"
   },
   {
    "ticker": "MBAP.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "BSSR旗下煤炭中盘，表现平稳无异常信号"
+   "ai_note": "基本面扎实且管理层稳健，但受限于煤炭长期需求预期，维持中性。"
   },
   {
    "ticker": "AADI.JK",
-   "ai_view": "caution",
+   "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "从ADRO新分拆上市，资产质量和治理尚待验证"
+   "ai_note": "刚从Adaro分拆上市，业务独立性与初期资本开支压力仍需观察。"
+  },
+  {
+   "ticker": "DKFT.JK",
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "市值过小且镍价低迷，项目投产延期与资金链断裂风险显著增加。"
   },
   {
    "ticker": "PTBA.JK",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "国企煤炭大盘股，分红稳定但治理效率一般"
-  },
-  {
-   "ticker": "DKFT.JK",
-   "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "镍矿中盘股，板块承压但个股表现平稳"
+   "ai_note": "国企背景分红稳定，但缺乏产量增长催化剂，ESG压力限制估值上限。"
   },
   {
    "ticker": "SMGA.JK",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "小市值镍矿月暴跌24%无任何公告，疑似稀释或经营暴雷"
+   "ai_note": "极小市值镍企，存在严重的股权稀释与庄家操纵风险，基本面无法支撑。"
   },
   {
    "ticker": "MCOL.JK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "煤炭大盘股，月跌3.9%属正常波动范围"
+   "ai_adjust": -1,
+   "ai_note": "煤炭物流业务现金流尚可，但高杠杆扩张在煤价下行周期易引发流动性危机。"
   },
   {
    "ticker": "HRUM.JK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "煤炭转镍概念中盘，月跌7.6%转型成效存疑"
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "Salim集团背书治理优良，煤炭现金牛稳健且镍项目逐步贡献利润。"
   },
   {
    "ticker": "BSSR.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "家族控股煤炭企业，治理一般但经营稳定"
+   "ai_note": "管理层优秀且成本控制极佳，但单一煤炭资产缺乏第二增长曲线。"
   },
   {
    "ticker": "GEMS.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "煤炭大盘股月涨4.6%，基本面与动量匹配"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "激进并购导致债务高企，且大股东股权质押比例较高，存在平仓隐患。"
   },
   {
    "ticker": "ADRO.JK",
    "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "月涨12.3%动量强劲，分拆后聚焦核心资产"
-  },
-  {
-   "ticker": "NCKL.JK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "镍矿大盘股月跌5.5%，镍价低迷拖累明显"
+   "ai_adjust": 4,
+   "ai_note": "剥离煤炭聚焦绿色铝与新能源，治理透明，战略转型催化剂明确。"
   },
   {
    "ticker": "DWGL.JK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小市值煤炭商流动性差，无新闻覆盖风险高"
+   "ai_adjust": -4,
+   "ai_note": "典型的小市值煤炭壳公司，缺乏实质性产能扩张，易受游资炒作。"
+  },
+  {
+   "ticker": "NCKL.JK",
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "镍产能扩张激进导致资本开支巨大，短期自由现金流承压且镍价低迷。"
   },
   {
    "ticker": "ITMG.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "万浦系煤炭大盘，分红稳定估值合理"
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "班楚集团控股治理规范，高股息率提供极强安全边际，下行风险有限。"
   },
   {
    "ticker": "NICL.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "锡矿中盘股表现平稳，无异常信号"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "镍矿项目进度不及预期，且面临印尼政策变动及环保审批延误风险。"
   },
   {
    "ticker": "ANTM.JK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "国企镍矿龙头但量化分仅63，治理与效率拖累"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "国企治理痼疾难除，前任高管涉锡矿腐败案余波未平，存在重大合规风险。"
   },
   {
    "ticker": "INDY.JK",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "煤炭转绿色能源概念，月跌5%转型期不确定性"
+   "ai_note": "绿色转型尚处早期，传统煤炭业务萎缩拖累整体盈利，估值重塑需时日。"
   },
   {
    "ticker": "TOBA.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "煤炭中盘小市值，表现平稳无突出信号"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "复杂的公司架构与高负债率掩盖了真实盈利能力，向新能源转型存疑。"
   }
  ]
 }
