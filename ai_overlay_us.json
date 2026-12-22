@@ -1,121 +1,127 @@
 {
- "generated_at": "2026-12-21T21:50Z",
+ "generated_at": "2026-12-22T21:50Z",
  "model": "qwen3.7-plus",
  "market": "us",
  "items": [
   {
-   "ticker": "JAGU",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型铀矿股流动性差且无消息，警惕低流动性扭曲量化得分。"
-  },
-  {
    "ticker": "IONR",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "锂矿开发商，核心项目面临许可审批与资金延迟风险。"
+   "ai_adjust": -5,
+   "ai_note": "锂项目环评受阻，许可延期风险压制估值。"
+  },
+  {
+   "ticker": "JAGU",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "微型铀矿勘探股，流动性差且极易稀释。"
   },
   {
    "ticker": "REA",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "稀土勘探股缺乏实质性进展与新闻，基本面支撑不足。"
-  },
-  {
-   "ticker": "FNUC",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型铀矿股市值过小，极易受股权稀释和流动性枯竭影响。"
+   "ai_view": "red_flag",
+   "ai_adjust": -9,
+   "ai_note": "典型炒作型微盘稀土股，治理堪忧且有合股劣迹。"
   },
   {
    "ticker": "CMCL",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "津巴布韦金矿生产商，高股息但面临较高的地缘政治风险。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "津巴布韦矿区地缘风险高，且公司历史治理存疑。"
+  },
+  {
+   "ticker": "FNUC",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "极小市值铀矿壳公司，缺乏实质资产与流动性。"
   },
   {
    "ticker": "FSM",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型银矿商基本面稳健但成本偏高，维持中性评级。"
+   "ai_note": "中型银矿商基本面尚可，但需关注海外矿区运营风险。"
   },
   {
    "ticker": "ELVR",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "锂矿生产商若处早期阶段规模较小，需关注实际现金流。"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "小型锂开发商，资金链脆弱且面临项目融资难题。"
   },
   {
    "ticker": "GRML",
+   "ai_view": "caution",
+   "ai_adjust": -6,
+   "ai_note": "格陵兰采矿基建极差且环保审批严苛，暴涨多为炒作。"
+  },
+  {
+   "ticker": "NKOSF",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "格陵兰PGM勘探股无新闻暴涨疑似炒作，且当地基建极差。"
+   "ai_note": "极小市值金矿勘探股，暴涨缺乏实质基本面支撑。"
   },
   {
    "ticker": "BVN",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "秘鲁大型矿企虽为行业巨头，但面临当地社区与政策风险。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "秘鲁社区抗议与环保阻力频发，严重影响正常生产。"
+  },
+  {
+   "ticker": "CLRSF",
+   "ai_view": "red_flag",
+   "ai_adjust": -10,
+   "ai_note": "暴跌近半大概率因钻探失败或恶性稀释，需规避。"
   },
   {
    "ticker": "LAC",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "锂矿开发商核心项目资金充裕，但受锂价暴跌拖累。"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "塞卡帕斯项目面临原住民诉讼与许可延期风险。"
   },
   {
-   "ticker": "AABB",
-   "ai_view": "red_flag",
-   "ai_adjust": -10,
-   "ai_note": "知名仙股治理存疑且极具炒作性质，量化高分纯属失真。"
-  },
-  {
-   "ticker": "IMPUY",
+   "ticker": "ALOY",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "南非PGM巨头受当地电力与运营问题拖累，下调预期。"
+   "ai_adjust": -2,
+   "ai_note": "稀土开发资金需求大，需警惕宏观政策与融资风险。"
   },
   {
    "ticker": "NMG",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "石墨开发商项目面临融资与许可双重阻碍，进展缓慢。"
+   "ai_adjust": -6,
+   "ai_note": "魁北克石墨项目遭环保组织强烈抵制，推进受阻。"
   },
   {
    "ticker": "OGC",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "黄金生产商资产组合优质且运营稳定，维持中性偏多。"
+   "ai_adjust": -2,
+   "ai_note": "菲律宾矿区社区关系与牌照续期存在长期隐患。"
   },
   {
-   "ticker": "NB",
+   "ticker": "IMPUY",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "稀土开发商核心项目屡遭延期，融资与执行风险极高。"
+   "ai_note": "南非铂族金属成本高企且价格低迷，盈利承压严重。"
+  },
+  {
+   "ticker": "AABB",
+   "ai_view": "red_flag",
+   "ai_adjust": -9,
+   "ai_note": "典型仙股炒作特征，公司治理极差且缺乏实质金矿。"
   },
   {
    "ticker": "ITRG",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "贵金属生产商资产质量尚可，需关注后续资本开支。"
+   "ai_note": "资产质量尚可，但需关注美洲矿区地缘与通胀成本。"
   },
   {
    "ticker": "SLI",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "锂矿开发商受累于锂市场低迷，短期缺乏价格催化剂。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "提锂项目进度不及预期，合作方变动增加不确定性。"
   },
   {
    "ticker": "SQM",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "智利锂业巨头资源极佳，但面临国有化政策阴影。"
-  },
-  {
-   "ticker": "KGC",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "黄金巨头出售不良资产轻装上阵，产量增长预期明确。"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "智利锂资源国有化风险及公司治理争议压制长期估值。"
   }
  ]
 }
