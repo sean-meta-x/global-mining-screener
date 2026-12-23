@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:08Z",
+ "generated_at": "2026-12-23T22:08Z",
  "model": "qwen3.7-plus",
  "market": "id",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "TINS.JK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "锡矿非法开采打击及出口政策存不确定性，治理风险压制估值。"
+   "ai_note": "国企背景存出口许可及治理效率隐患，锡价波动加剧风险。"
   },
   {
    "ticker": "IFSH.JK",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "小市值镍矿企流动性差且存在拉高出货嫌疑，需警惕promoter风险。"
+   "ai_note": "镍产能过剩压制利润，中小市值抗风险能力较弱。"
   },
   {
    "ticker": "KKGI.JK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "关联交易频繁且历史治理记录不佳，量化模型难以定价其隐性治理折价。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "短期动量良好，但煤炭长期面临ESG及需求见顶压力。"
   },
   {
    "ticker": "MBAP.JK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "基本面扎实且管理层稳健，但受限于煤炭长期需求预期，维持中性。"
+   "ai_adjust": -1,
+   "ai_note": "中型煤企缺乏规模优势，业绩受煤价波动影响较大。"
   },
   {
    "ticker": "AADI.JK",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "刚从Adaro分拆上市，业务独立性与初期资本开支压力仍需观察。"
-  },
-  {
-   "ticker": "DKFT.JK",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "市值过小且镍价低迷，项目投产延期与资金链断裂风险显著增加。"
+   "ai_note": "刚从ADRO剥离的纯煤炭资产，需关注独立后的流动性与估值重塑。"
   },
   {
    "ticker": "PTBA.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "国企背景分红稳定，但缺乏产量增长催化剂，ESG压力限制估值上限。"
+   "ai_note": "国企煤炭龙头分红稳定，但长期受能源转型政策压制。"
+  },
+  {
+   "ticker": "DKFT.JK",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "镍价低迷期表现平庸，缺乏明确的新增产能催化剂。"
   },
   {
    "ticker": "SMGA.JK",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "极小市值镍企，存在严重的股权稀释与庄家操纵风险，基本面无法支撑。"
+   "ai_adjust": -6,
+   "ai_note": "单月大跌15%，镍板块弱势叠加小市值流动性风险。"
+  },
+  {
+   "ticker": "HRUM.JK",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "煤炭向镍转型资本开支大，短期拖累现金流与盈利。"
   },
   {
    "ticker": "MCOL.JK",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "煤炭物流业务现金流尚可，但高杠杆扩张在煤价下行周期易引发流动性危机。"
-  },
-  {
-   "ticker": "HRUM.JK",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "Salim集团背书治理优良，煤炭现金牛稳健且镍项目逐步贡献利润。"
+   "ai_adjust": 0,
+   "ai_note": "大型煤企基本面稳健，但缺乏超额收益的催化剂。"
   },
   {
    "ticker": "BSSR.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "管理层优秀且成本控制极佳，但单一煤炭资产缺乏第二增长曲线。"
+   "ai_note": "管理层优秀且成本控制佳，但受制于煤炭行业整体估值。"
   },
   {
    "ticker": "GEMS.JK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "激进并购导致债务高企，且大股东股权质押比例较高，存在平仓隐患。"
+   "ai_adjust": -2,
+   "ai_note": "历史上有过治理瑕疵，需警惕高负债下的财务风险。"
   },
   {
    "ticker": "ADRO.JK",
    "ai_view": "bullish",
    "ai_adjust": 4,
-   "ai_note": "剥离煤炭聚焦绿色铝与新能源，治理透明，战略转型催化剂明确。"
+   "ai_note": "更名Alamtri并成功向铝及绿能转型，绿色溢价催化明显。"
+  },
+  {
+   "ticker": "NCKL.JK",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "镍价下行周期中成本优势减弱，利润空间受挤压。"
   },
   {
    "ticker": "DWGL.JK",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "典型的小市值煤炭壳公司，缺乏实质性产能扩张，易受游资炒作。"
-  },
-  {
-   "ticker": "NCKL.JK",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "镍产能扩张激进导致资本开支巨大，短期自由现金流承压且镍价低迷。"
+   "ai_note": "单月跌幅超10%，中小煤企在行业下行期易遭资金抛弃。"
   },
   {
    "ticker": "ITMG.JK",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "班楚集团控股治理规范，高股息率提供极强安全边际，下行风险有限。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "高股息防御属性强，但煤炭主业缺乏成长想象力。"
   },
   {
    "ticker": "NICL.JK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "镍矿项目进度不及预期，且面临印尼政策变动及环保审批延误风险。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "锡矿生产受环保及品位下降影响，产量增长受限。"
   },
   {
    "ticker": "ANTM.JK",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "国企治理痼疾难除，前任高管涉锡矿腐败案余波未平，存在重大合规风险。"
+   "ai_adjust": -5,
+   "ai_note": "国企镍矿巨头屡陷腐败与出口违规丑闻，治理风险极高。"
   },
   {
    "ticker": "INDY.JK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "绿色转型尚处早期，传统煤炭业务萎缩拖累整体盈利，估值重塑需时日。"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "煤炭主业萎缩，绿能转型尚处早期，青黄不接。"
   },
   {
    "ticker": "TOBA.JK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "复杂的公司架构与高负债率掩盖了真实盈利能力，向新能源转型存疑。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "中型煤企业绩随周期波动，缺乏独立于行业的阿尔法。"
   }
  ]
 }
