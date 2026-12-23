@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-22T22:03Z",
+ "generated_at": "2026-12-23T22:03Z",
  "model": "qwen3.7-plus",
  "market": "za",
  "items": [
   {
    "ticker": "MRF.JO",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "铬铁产能过剩叠加治理隐患，高分存疑"
+   "ai_adjust": -8,
+   "ai_note": "治理结构存疑，流动性差，85分估值偏高"
   },
   {
    "ticker": "KIO.JO",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "铁矿价格承压但公司质地优良"
+   "ai_adjust": 0,
+   "ai_note": "基本面稳健，Anglo子公司，无明显风险"
   },
   {
    "ticker": "APH.JO",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "刚果(金)政策风险高且锡价波动剧烈"
+   "ai_adjust": -6,
+   "ai_note": "刚果(金) jurisdiction风险大，资源民族主义抬头"
   },
   {
    "ticker": "THA.JO",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "PGM低迷叠加月跌逾一成，基本面恶化"
+   "ai_adjust": -4,
+   "ai_note": "运营成本压力大，利润率受挤压"
   },
   {
    "ticker": "SSW.JO",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "运营与治理问题频发，PGM行业逆风"
+   "ai_adjust": -5,
+   "ai_note": "高负债叠加南非电力与劳工风险"
   },
   {
    "ticker": "IMP.JO",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "管理相对稳健但难逃PGM行业困境"
+   "ai_adjust": 0,
+   "ai_note": "运营稳定，近期涨幅合理"
   },
   {
    "ticker": "JBL.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "小盘股频繁融资稀释股权且流动性差"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "历史有过度推广嫌疑，执行力存疑"
+  },
+  {
+   "ticker": "ARI.JO",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "关联交易频繁，治理透明度不足"
   },
   {
    "ticker": "PAN.JO",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "黄金业务稳健但近期回调明显"
-  },
-  {
-   "ticker": "ARI.JO",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "多元化布局提供缓冲但PGM敞口拖累"
+   "ai_adjust": 0,
+   "ai_note": "运营稳健，估值合理"
   },
   {
    "ticker": "EXX.JO",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "煤炭面临ESG压力与结构性衰退"
+   "ai_adjust": -5,
+   "ai_note": "短期暴涨但煤炭长期面临ESG撤资压力"
   },
   {
    "ticker": "HAR.JO",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "金价上升周期中运营表现改善"
+   "ai_adjust": 1,
+   "ai_note": "运营持续改善，管理层执行力提升"
   },
   {
    "ticker": "GFI.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "主要黄金生产商受益于金价走强"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "资产地域分散，产量稳定，金价受益"
   },
   {
    "ticker": "VAL.JO",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "新独立上市公司缺乏独立运营记录"
+   "ai_note": "刚从Impala拆分，独立运营尚待验证"
   },
   {
    "ticker": "ANG.JO",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "黄金牛市下评分偏低存在低估"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "涨幅落后同行，部分矿区运营承压"
   },
   {
    "ticker": "TGA.JO",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "煤炭行业下行中涨幅异常疑似投机"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "煤炭资产长期衰退，暴涨后追高风险极大"
+  },
+  {
+   "ticker": "NPH.JO",
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "运营效率高，管理层优秀，基本面扎实"
   },
   {
    "ticker": "DRD.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "尾矿处理业务稳定但增长潜力有限"
-  },
-  {
-   "ticker": "NPH.JO",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "PGM领域优质运营商但行业整体承压"
+   "ai_note": "尾矿再处理风险较低，收益随金价波动"
   },
   {
    "ticker": "EPS.JO",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微型股暴跌32%显示基本面严重恶化"
+   "ai_adjust": -10,
+   "ai_note": "暴跌32%且市值极小，存在财务困境风险"
   },
   {
    "ticker": "ORN.JO",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "开发阶段企业面临许可与融资双重风险"
+   "ai_adjust": -6,
+   "ai_note": "仍处开发阶段，融资与许可证风险大"
   },
   {
    "ticker": "BHG.JO",
    "ai_view": "bullish",
-   "ai_adjust": 5,
-   "ai_note": "全球顶级矿业公司评分明显低估"
+   "ai_adjust": 4,
+   "ai_note": "全球顶级矿企，量化模型严重低估其质量"
   }
  ]
 }
