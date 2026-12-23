@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-22T22:48Z",
+ "generated_at": "2026-12-23T22:46Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
   {
+   "ticker": "MRZL.V",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "稀土勘探无新闻支撑，高分存疑，警惕概念炒作陷阱"
+  },
+  {
    "ticker": "VIO.V",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型勘探公司高分但持续下跌，警惕融资稀释风险"
+   "ai_adjust": -2,
+   "ai_note": "金价上涨却逆势下跌，无消息面支撑，流动性堪忧"
   },
   {
    "ticker": "LIFT.V",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "锂矿板块低迷无催化剂支撑，回调风险尚未释放"
+   "ai_note": "锂价低迷期勘探股承压，无新催化剂，下行风险大"
   },
   {
    "ticker": "MMY.V",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中型金矿生产商动量正向，暂无明显风险信号"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "历史治理问题频发，马来西亚运营存在不确定性"
   },
   {
    "ticker": "MJS.V",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小市值生产商短期急涨，警惕拉高出货嫌疑"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "生产端正向动量，但市值偏小需关注流动性风险"
+  },
+  {
+   "ticker": "THX.V",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "尼日利亚政策风险高，但Segilola产量稳定给予中性"
   },
   {
    "ticker": "SBI.TO",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "巴西运营存在政策与社区风险，近期表现疲软"
-  },
-  {
-   "ticker": "THX.V",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "科特迪瓦金矿生产商市值合理，基本面稳健"
+   "ai_note": "产量下滑趋势明显，Palito矿运营不及预期"
   },
   {
    "ticker": "STGO.TO",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "蒙古国政策风险较高，地缘不确定性压制估值"
-  },
-  {
-   "ticker": "IBAT.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "一月暴跌超四成，微型股流动性枯竭高度危险"
-  },
-  {
-   "ticker": "STUD.V",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型铀矿勘探股流动性差，回调趋势尚未止住"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "蒙古国政策风险存在，但ATO矿运营尚可"
   },
   {
    "ticker": "V.V",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "铀矿概念受板块带动上涨，市值偏小波动较大"
+   "ai_adjust": 1,
+   "ai_note": "铀价周期向好，小盘勘探股受益但波动较大"
+  },
+  {
+   "ticker": "IBAT.V",
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "一月暴跌27%无任何消息，疑似融资稀释或项目失败"
+  },
+  {
+   "ticker": "STUD.V",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "名称与业务分类不符，极小市值勘探股风险极高"
   },
   {
    "ticker": "UTWO.V",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "微型铀矿勘探股流动性不足，催化剂不明确"
+   "ai_adjust": -3,
+   "ai_note": "短期暴涨20%无实质消息支撑，疑似推广炒作"
   },
   {
    "ticker": "IPT.V",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "墨西哥矿业政策趋紧，银矿生产商承压明显"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "墨西哥矿业政策趋紧，银矿利润空间承压"
   },
   {
    "ticker": "CEXY.CN",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型铜矿勘探股无新闻支撑，下跌趋势延续"
-  },
-  {
-   "ticker": "SAM.TO",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "生产商市值仅两千五百万极不合理，疑似财务困境"
+   "ai_adjust": -2,
+   "ai_note": "铜矿勘探无进展消息，小盘股流动性风险突出"
   },
   {
    "ticker": "IRV.CN",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型金矿勘探股无实质进展，资金关注度极低"
+   "ai_adjust": -2,
+   "ai_note": "金矿勘探无突破消息，市值偏小下行空间大"
   },
   {
    "ticker": "AFM.V",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "刚果锡矿中型生产商运营稳健，地缘风险已定价"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "刚果金政治风险高企，虽产量稳但应给予估值折价"
   },
   {
-   "ticker": "LAB.V",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "纽芬兰金矿勘探股走势平淡，暂无明显催化剂"
+   "ticker": "SAM.TO",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "市值仅2500万却为生产商，治理历史堪忧"
   },
   {
    "ticker": "APM.TO",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "玻利维亚政治风险显著，矿业国有化阴影犹存"
+   "ai_adjust": -4,
+   "ai_note": "玻利维亚国有化风险极高，社区冲突频繁"
   },
   {
-   "ticker": "FTUR.V",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "名称与业务不符，微型股疑似概念炒作包装"
+   "ticker": "LAB.V",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "纽芬兰金矿勘探势头良好，Newman区有潜力"
   },
   {
    "ticker": "NVO.TO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "多年勘探未见产出，资本配置效率令人存疑"
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "Egina项目曾失败，近期暴涨疑为推广陷阱"
   }
  ]
 }
