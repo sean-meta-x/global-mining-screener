@@ -89,3 +89,16 @@ def test_non_overlapping_windows_start_after_the_previous_end():
     picked = g.non_overlapping(recs)
     assert len(picked) == 4
     assert all(b["d0"] >= a["d1"] for a, b in zip(picked, picked[1:]))
+
+
+def test_a_market_full_of_micro_caps_and_halted_names_still_counts():
+    """The refresh overwrites those composites after scoring; until 2026-12-24 they counted as "another scorer", so
+    CA, US and UK (0 of 35 dates since 11-19) could never enter the gate."""
+    s = snaps(n_days=30)
+    micro, halted, broken = (s.ticker.isin([f"T{i}" for i in r]) for r in (range(0, 10), range(10, 18), range(18, 20)))
+    s.loc[micro, ["market_cap", "score_composite"]] = [5e6, 50.0]
+    s.loc[halted, ["grade", "score_composite"]] = ["⏸️ Stale/Halted", 7.0]
+    s.loc[broken, ["grade", "score_composite"]] = ["⚠️ Scale-break", 7.0]
+    assert len(g.scorer_dates(s, SCORE_WEIGHTS)) == 30
+    s.loc[~(micro | halted | broken), "score_composite"] = 33.3                 # the rest is really another scorer
+    assert g.scorer_dates(s, SCORE_WEIGHTS) == set()

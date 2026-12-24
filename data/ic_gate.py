@@ -31,6 +31,8 @@ MIN_NAMES = 15
 MIN_BUYS = 3
 MIN_STARTS, MIN_IC, MIN_T = 4, 0.03, 2.0
 MATCH_SHARE = 0.9             # a date is "trading score" when this share of composites match the weights
+MICRO_CAP = 10_000_000        # scheduler/jobs.py: below this the composite is set to 50 after scoring
+CAPPED = "Stale|Scale-break"  # scheduler/jobs.py: the composite is capped at 40 after scoring
 NOT_GRADED = "Stale|实物持有|副上市"
 FACTORS = ["score_composite", "score_valuation", "score_health", "score_momentum",
            "score_mining", "score_commodity", "score_stage"]
@@ -53,7 +55,11 @@ def _plus(day: str, days: int) -> str:
 
 def scorer_dates(snaps: pd.DataFrame, weights: dict[str, float]) -> set[str]:
     """Snapshot dates whose composites are the weighted sum of the sub-scores under `weights`
-    (micro caps pinned at 50 and Stale names capped are ignored by the share)."""
+    (micro caps pinned at 50 and Stale / Scale-break names capped are ignored by the share: the refresh overwrites
+    those composites on purpose, so they say nothing about which weights scored the date)."""
+    pinned = pd.to_numeric(snaps["market_cap"], errors="coerce") < MICRO_CAP
+    capped = snaps["grade"].fillna("").str.contains(CAPPED)
+    snaps = snaps[~(pinned | capped)]
     w = sum(weights.values()) or 1.0
     expect = sum(pd.to_numeric(snaps[c], errors="coerce").fillna(0) * weights.get(k, 0) / w
                  for k, c in SUB.items()).clip(0, 100)
