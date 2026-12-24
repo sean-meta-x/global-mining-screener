@@ -85,8 +85,9 @@ def test_ai_lines_are_one_html_block_with_the_text_verbatim():
 
 
 # ── fix27 B1: rendered vs source ──────────────────────────────────────────────────────────────────────
-def test_ai_line_checks_count_date_and_only_ai_lines(tmp_path):
+def test_ai_line_checks_count_date_and_only_ai_lines(tmp_path, monkeypatch):
     """fix30 B (a) count, (b) date, (c) notes only inside .ai-line."""
+    monkeypatch.setattr(af, "today_hkt", lambda: D("2026-12-04"))      # the fixtures are dated: with the real clock they go stale on 12-07
     f = tmp_path / "r.json"
     f.write_text(json.dumps({"generated_at": "2026-12-03T22:45Z", "items": [{"ai_note": "a"}, {"ai_note": "b"}]}),
                  encoding="utf-8")
