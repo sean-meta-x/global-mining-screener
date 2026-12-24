@@ -16,6 +16,7 @@ red only when the alarm could not be delivered (gh failed) - then GitHub's own f
 import argparse
 import datetime as dt
 import json
+import re
 import sqlite3
 import subprocess
 import sys
@@ -83,6 +84,36 @@ def collect(repo: str, dbs: dict[str, Path], today: dt.date, run=subprocess.run)
     return out
 
 
+LIVE_ISSUE = re.compile(r"^Live check \[(?!DRILL)[^\]]+\]: .+ \(\d{4}-\d{2}-\d{2}\)$")
+GREEN_RUNS = 2
+
+
+def close_recovered(repo: str, run=subprocess.run) -> list[int]:
+    """Close live-check issues whose problem is over: the last GREEN_RUNS finished checks (drills skipped) all
+    succeeded and all ran after the issue was opened. A green run means every station and page was checked and fine
+    (live_katex_check.exit_code). The reason goes in a comment first, which escalation_close_guard.py asks for.
+    Best effort: a failure here is printed, it is not an alarm."""
+    try:
+        runs = [r for r in json.loads(_gh(run, "run", "list", "-R", repo, "--workflow", LIVE_WORKFLOW, "--status",
+                                          "completed", "-L", "10", "--json", "conclusion,createdAt,displayTitle,url"))
+                if not str(r.get("displayTitle", "")).startswith("DRILL")][:GREEN_RUNS]
+        if len(runs) < GREEN_RUNS or any(r.get("conclusion") != "success" for r in runs):
+            return []
+        since, closed = min(r["createdAt"] for r in runs), []
+        for i in json.loads(_gh(run, "issue", "list", "-R", repo, "--state", "open", "--limit", "200", "--json",
+                                "number,title,createdAt")):
+            if LIVE_ISSUE.match(i["title"]) and i["createdAt"] < since:
+                _gh(run, "issue", "comment", str(i["number"]), "-R", repo, "--body",
+                    f"原因：页面已恢复，此后连续 {GREEN_RUNS} 次线上核对全部通过，自动关闭。\n" +
+                    "\n".join(f"- {r['createdAt'][:10]} {r['url']}" for r in runs))
+                _gh(run, "issue", "close", str(i["number"]), "-R", repo)
+                closed.append(i["number"])
+        return closed
+    except Exception as e:
+        print(f"::warning::recovered issues not closed: {type(e).__name__}", flush=True)
+        return []
+
+
 def body(problems: list[str]) -> str:
     return "\n".join([MARK, *(f"- {p}" for p in problems), "",
                       "由 scripts/station_monitor.py 自动维护：问题清单变了会补一条评论，全部恢复后自动关闭。"])
@@ -119,6 +150,7 @@ def main(argv=None, run=subprocess.run, today: dt.date | None = None) -> int:
     ap.add_argument("--db", action="append", required=True, metavar="NAME=PATH")
     a = ap.parse_args(argv)
     dbs = {n: Path(p) for n, p in (s.split("=", 1) for s in a.db)}
+    print("closed as recovered:", close_recovered(a.repo, run), flush=True)       # first: a closed one is no problem
     problems = collect(a.repo, dbs, today or dt.datetime.now(dt.timezone.utc).date(), run)
     print("\n".join(problems) or "选股站全部正常", flush=True)
     print("issue:", sync_issue(a.repo, problems, run), flush=True)
