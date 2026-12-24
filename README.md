@@ -71,4 +71,5 @@ STATION_PAT = "<fine-grained token: Contents read on this repo>"
 `scripts/station_monitor.py` (same file in the AU station; `.github/workflows/station-monitor.yml`, daily 02:00 UTC) is
 the stations' own alarm: newest snapshot of each DB, last live check, open escalated issues. While something is wrong
 there is one open issue "选股站巡检：有问题"; it closes itself when a later check is clean. It replaces the screener items
-that used to turn the fund-hq heartbeat red.
+that used to turn the fund-hq heartbeat red. It also closes "Live check […]" issues once the last two
+live checks after them were green, with the reason in a comment.

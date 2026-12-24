@@ -12,7 +12,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import station_monitor as sm  # noqa: E402
 
 TODAY = dt.date(2026, 12, 24)
-OK_RUN = {"conclusion": "success", "createdAt": "2026-12-23T22:47:16Z", "displayTitle": "Live katex check"}
+OK_RUN = {"conclusion": "success", "createdAt": "2026-12-23T22:47:16Z", "displayTitle": "Live katex check",
+          "url": "https://github.com/o/r/actions/runs/1"}
 
 
 class GH:
@@ -111,3 +112,33 @@ def test_one_issue_from_the_first_problem_to_the_recovery():
 def test_an_alarm_that_cannot_be_delivered_fails_the_run(db):
     with pytest.raises(subprocess.CalledProcessError):
         sm.main(["--repo", "o/r", "--db", f"CA={db('2026-12-01')}"], run=GH(fail=[("issue", "create")]), today=TODAY)
+
+
+def _live_issue(gh, title="Live check [CA]: live page did not load (2026-12-08)", created="2026-12-08T00:00:00Z"):
+    gh.issues.append(dict(number=len(gh.issues) + 1, title=title, body="", comments=[], open=True, createdAt=created))
+
+
+def test_a_recovered_live_issue_is_closed_with_its_reason():
+    import escalation_close_guard as guard
+    gh = GH(runs=[OK_RUN, dict(OK_RUN, createdAt="2026-12-22T22:48:43Z")])
+    _live_issue(gh)
+    _live_issue(gh, title="universe review 2026-Q3")                               # not a live-check issue
+    _live_issue(gh, title="Live check [DRILL-CA]: x (2026-12-08)")
+    assert sm.close_recovered("o/r", gh) == [1]
+    assert [i["open"] for i in gh.issues] == [False, True, True]
+    assert guard.close_ok([{"event": "closed", "commit_id": None}], gh.issues[0]["comments"])[0] is True
+
+
+@pytest.mark.parametrize("runs", [
+    [OK_RUN],                                                                       # one green run is not enough
+    [OK_RUN, dict(OK_RUN, createdAt="2026-12-22T22:48:43Z", conclusion="failure")],
+    [OK_RUN, dict(OK_RUN, createdAt="2026-12-07T22:48:43Z")],                       # the older run is before the issue
+])
+def test_not_closed_before_two_green_runs_after_it(runs):
+    gh = GH(runs=runs)
+    _live_issue(gh)
+    assert sm.close_recovered("o/r", gh) == [] and gh.issues[0]["open"]
+
+
+def test_a_failure_while_closing_is_not_an_alarm():
+    assert sm.close_recovered("o/r", GH(fail=[("run", "list")])) == []
