@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-23T22:46Z",
+ "generated_at": "2026-12-24T22:46Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
   {
    "ticker": "MRZL.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "稀土勘探无新闻支撑，高分存疑，警惕概念炒作陷阱"
+   "ai_adjust": -5,
+   "ai_note": "稀土勘探股流动性差且极易稀释，高分难掩基本面风险。"
   },
   {
    "ticker": "VIO.V",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "金价上涨却逆势下跌，无消息面支撑，流动性堪忧"
+   "ai_adjust": -4,
+   "ai_note": "金价上涨期股价逆势下跌，警惕隐性融资或钻探不及预期。"
   },
   {
    "ticker": "LIFT.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "锂价低迷期勘探股承压，无新催化剂，下行风险大"
+   "ai_adjust": -5,
+   "ai_note": "锂矿周期下行，量化模型滞后，需警惕估值回归与融资风险。"
   },
   {
    "ticker": "MMY.V",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "历史治理问题频发，马来西亚运营存在不确定性"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "历史运营与治理问题频发，当前反弹需关注实际产量持续性。"
   },
   {
    "ticker": "MJS.V",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "生产端正向动量，但市值偏小需关注流动性风险"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "公司已剥离核心资产沦为壳公司，量化高分属严重模型失效。"
   },
   {
    "ticker": "THX.V",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "尼日利亚政策风险高，但Segilola产量稳定给予中性"
+   "ai_adjust": -2,
+   "ai_note": "科特迪瓦矿区运营良好，但需警惕西非地缘政治与特许权风险。"
   },
   {
    "ticker": "SBI.TO",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "产量下滑趋势明显，Palito矿运营不及预期"
+   "ai_note": "巴西矿区面临严苛环保审批与税务合规风险，压制估值修复。"
   },
   {
    "ticker": "STGO.TO",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "蒙古国政策风险存在，但ATO矿运营尚可"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "蒙古国政策与地缘风险较高，易受当地法规变动影响矿山运营。"
   },
   {
    "ticker": "V.V",
-   "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "铀价周期向好，小盘勘探股受益但波动较大"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "无新闻支撑的暴涨极具炒作嫌疑，警惕微型铀矿股拉高出货。"
   },
   {
    "ticker": "IBAT.V",
    "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "一月暴跌27%无任何消息，疑似融资稀释或项目失败"
+   "ai_adjust": -9,
+   "ai_note": "股价暴跌近半且无新闻，极大概率遭遇钻探失败或恶性稀释。"
   },
   {
    "ticker": "STUD.V",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "名称与业务分类不符，极小市值勘探股风险极高"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "铀矿股暴跌且市值极低，存在严重流动性危机或项目停滞风险。"
   },
   {
    "ticker": "UTWO.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "短期暴涨20%无实质消息支撑，疑似推广炒作"
+   "ai_adjust": -4,
+   "ai_note": "微型铀矿股短期暴涨缺乏基本面支撑，需防范游资炒作退潮。"
   },
   {
    "ticker": "IPT.V",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "墨西哥矿业政策趋紧，银矿利润空间承压"
+   "ai_note": "墨西哥矿区面临社区与环保干扰，但产量稳定提供一定安全边际。"
   },
   {
    "ticker": "CEXY.CN",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "铜矿勘探无进展消息，小盘股流动性风险突出"
+   "ai_adjust": -4,
+   "ai_note": "微型铜矿勘探股流动性枯竭，需警惕资金链断裂或私募折价融资。"
   },
   {
    "ticker": "IRV.CN",
-   "ai_view": "caution",
+   "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "金矿勘探无突破消息，市值偏小下行空间大"
+   "ai_note": "股价长期横盘且市值微小，缺乏明确催化剂，资金利用效率极低。"
   },
   {
    "ticker": "AFM.V",
-   "ai_view": "caution",
+   "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "刚果金政治风险高企，虽产量稳但应给予估值折价"
-  },
-  {
-   "ticker": "SAM.TO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "市值仅2500万却为生产商，治理历史堪忧"
-  },
-  {
-   "ticker": "APM.TO",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "玻利维亚国有化风险极高，社区冲突频繁"
+   "ai_note": "刚果金矿区运营卓越，但需持续警惕当地地缘政治与物流中断风险。"
   },
   {
    "ticker": "LAB.V",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "纽芬兰金矿勘探势头良好，Newman区有潜力"
+   "ai_adjust": -1,
+   "ai_note": "纽芬兰矿区潜力尚可，但微型市值下钻探结果具有极高二元风险。"
+  },
+  {
+   "ticker": "SAM.TO",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "墨西哥矿山成本偏高且历史治理欠佳，低市值反映市场对其折价。"
+  },
+  {
+   "ticker": "APM.TO",
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "玻利维亚地缘与政策风险极高，随时面临资产国有化或社区封锁。"
   },
   {
    "ticker": "NVO.TO",
    "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "Egina项目曾失败，近期暴涨疑为推广陷阱"
+   "ai_adjust": -8,
+   "ai_note": "公司历史项目屡遭质疑，缺乏证实储量，暴涨多为概念炒作。"
   }
  ]
 }
