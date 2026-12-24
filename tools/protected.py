@@ -21,4 +21,7 @@ PROTECTED = (
     "tests/test_reload_own_modules.py::test_every_repo_module_app_imports_is_reloaded",
     "tests/test_reload_own_modules.py::test_the_release_db_path_survives_a_config_reload",
     "tests/test_no_formula_dollars.py::test_model_text_with_many_dollars",
+    "tests/test_workflows.py::test_drill_input_is_a_fixed_choice_and_marked",          # fix34h 4
+    "tests/test_workflows.py::test_checkers_are_killed_inside_the_step_limit",         # fix34h orphan
+    "tests/test_workflows.py::test_test_count_script_rejects_bad_counts",              # fix34h 1/2
 )

@@ -30,6 +30,19 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh release download db-latest -p 'screener_*.db' --clobber
+      # fix34h: a PR may not collect fewer tests than its base (strict counts, tools/test_count_check.sh)
+      - name: Test count not below the base
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          count() { python -m pytest --collect-only -q -p no:cacheprovider 2>/dev/null | grep -Eo '^[0-9]+ tests? collected' | grep -Eo '^[0-9]+'; }
+          head_n=$(count || true)
+          git worktree add -q "$RUNNER_TEMP/base" "$BASE"
+          cp screener_*.db "$RUNNER_TEMP/base/" 2>/dev/null || true
+          base_n=$(cd "$RUNNER_TEMP/base" && DISABLE_SCHEDULER=true count || true)
+          HEAD_N="$head_n" BASE_N="$base_n" bash tools/test_count_check.sh
       - name: Run the tests
         env:
           DISABLE_SCHEDULER: "true"
@@ -38,3 +51,36 @@ jobs:
       - name: Protected tests ran and passed
         if: always()
         run: python tools/check_protected.py junit.xml
+
+  # fix34h: a PR that changes the protected-test registry, the checker, a workflow, the count script or any file
+  # holding a protected test is labelled for expert review
+  expert-review:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Changes to the protected tests / guards
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          git show "$BASE:tools/protected.py" > /tmp/protected_base.py 2>/dev/null || cp tools/protected.py /tmp/protected_base.py
+          held=$(python3 -c "import runpy; p=runpy.run_path('/tmp/protected_base.py')['PROTECTED']; print(' '.join(sorted({x.split('::')[0] for x in p})))")
+          files="tools/protected.py tools/check_protected.py tools/test_count_check.sh .github/workflows pytest.ini pyproject.toml setup.cfg $held"
+          echo "watched: $files"
+          changed=$(git diff --name-only "$BASE...$HEAD" -- $files)
+          if [ -z "$changed" ]; then echo "no change to the watched files"; exit 0; fi
+          echo "changed: $changed"
+          git diff -U0 "$BASE...$HEAD" -- $files | grep -E '^[+-]' | grep -vE '^(\+\+\+|---)' || true
+          if gh pr edit "$PR" --add-label "须专家复核 / needs expert review"; then
+            echo "::notice title=expert review::PR labelled 须专家复核 / needs expert review"
+          else
+            echo "::warning title=expert review::could not add the label: needs expert review"
+          fi
