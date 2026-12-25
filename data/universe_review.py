@@ -103,6 +103,8 @@ REMOVE: dict[str, dict[str, str]] = {
                               "600172.SS"]},
         "601388.SS": "metal recycling", "000711.SZ": "engineering services",
         "600740.SS": "coking", "601015.SS": "coking", "600980.SS": "mining technology and chemicals, no mine",
+        "600397.SS": "Jiangxi Tungsten Equipment (was Anyuan Coal) — sold its coal business in 2025-08, now makes "
+                     "magnetic separators; no mine",
         "900948.SS": "Yitai Coal B share — " + _DUP, "000792.SZ": "Qinghai Salt Lake — " + _FERT,
         "000408.SZ": "Zangge Mining — " + _FERT, "600331.SS": "Sichuan Hongda — " + _FERT,
         "600098.SS": "Guangzhou Development — energy and trading", "600157.SS": "Wintime Energy — power generation",
