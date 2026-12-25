@@ -131,9 +131,12 @@ MOVED: dict[str, dict[str, str]] = {
         "CTG.V": "CTG.CN",      # Centenario Gold — CSE since 2026-07
         "LORD.V": "LORD.CN",    # St. James Gold — CSE
         "ZIGY.CN": "ZIGY.V",    # Stardust Metal — TSXV since 2026-09
+        "BRO.V": "AZSC.V",      # Barksdale Resources — Arizona Standard Copper since 2026-12-14, 10 shares into 1
         "ISO.V": "ISO.TO", "MAI.V": "MAI.TO", "SLVR.V": "SLVR.TO", "SXGC.V": "SXGC.TO",     # new code already listed
     },
 }
+
+RENAMED = {"AZSC.V": "Arizona Standard Copper (was Barksdale Resources)"}
 
 # (ticker, name, commodity, stage)
 ADD: dict[str, list[tuple]] = {
@@ -953,7 +956,7 @@ def apply(rows: list[tuple], market: str | None) -> list[tuple]:
     """rows: (ticker, name, commodity, stage) -> the reviewed list for this market."""
     gone, tags = REMOVE.get(market or "", {}), TAG.get(market or "", {})
     have = {r[0] for r in rows}
-    rows = [(new_code(t, market), n, c, s) for t, n, c, s in rows if t not in gone and (new_code(t, market) == t or new_code(t, market) not in have)]
+    rows = [(new_code(t, market), RENAMED.get(new_code(t, market), n), c, s) for t, n, c, s in rows if t not in gone and (new_code(t, market) == t or new_code(t, market) not in have)]
     have = {r[0] for r in rows}
     out = [r for r in rows if r[0] not in gone] + [r for r in ADD.get(market or "", []) if r[0] not in have]
     relabel = RELABEL_V2.get(market or "", {})

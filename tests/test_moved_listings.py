@@ -108,6 +108,10 @@ def test_siblings_of_a_nex_code():
     assert ml.siblings("AGH-H.V", "ca") == ["AGH.TO", "AGH.V", "AGH.CN", "AGH.NE"]
 
 
+def test_a_london_gdr_is_looked_up_on_the_international_order_book():
+    assert ml.siblings("KAP.L", "uk") == ["KAP.IL"]
+
+
 def test_the_probe_limit_drops_the_smallest_and_says_so(db, monkeypatch):
     monkeypatch.setattr(ml, "MAX_PROBES", 3)
     text, asked = _run(db([("BIG.V", 1.0, 2e9, False), ("SMALL.V", 1.0, 1e9, False)]), {})

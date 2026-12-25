@@ -17,7 +17,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 REPORT = ROOT / "reports" / "moved_listings.md"
-SUFFIXES = {"ca": (".TO", ".V", ".CN", ".NE"), "uk": (".L",), "us": ("",), "za": (".JO",), "id": (".JK",),
+# .IL: London's international order book. Yahoo's KAP.L (Kazatomprom) has stood at 29.4 since 2026-11-17 while it trades.
+SUFFIXES = {"ca": (".TO", ".V", ".CN", ".NE"), "uk": (".L", ".IL"), "us": ("",), "za": (".JO",), "id": (".JK",),
             "hk": (".HK",), "cn": (".SS", ".SZ")}
 STALE_DAYS = 10           # snapshots with the same price (jobs.STALE_HARD_LOOKBACK)
 FRESH_DAYS = 7            # the sibling traded within a week
