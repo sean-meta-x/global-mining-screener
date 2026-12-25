@@ -59,8 +59,8 @@ def settle(raw: pd.DataFrame, db_path: str, snap_date: str) -> dict[str, tuple[f
         for t, n in now.items():
             use = current(n, given.get(t, []))
             if use != n:
-                raw.loc[t, "priceToBook"] = float(price[t]) / use
-                done[t] = (float(pb[t]), float(price[t]) / use)
+                done[t] = (float(price[t]) / n, float(price[t]) / use)       # pb may be the column written below
+                raw.loc[t, "priceToBook"] = done[t][1]
         conn.executemany("INSERT OR REPLACE INTO yahoo_book_values VALUES (?, ?, ?)", [(t, snap_date, float(n)) for t, n in now.items()])
         conn.execute("DELETE FROM yahoo_book_values WHERE snap_date < date(?, '-150 days')", (snap_date,))
         conn.commit()

@@ -39,7 +39,7 @@ def used(day, price=0.145):
 
 def test_the_report_before_is_replaced_by_the_latest(db):
     day = raw(SEP, 0.15)
-    assert list(bv.settle(day, db([SEP] * 20 + [DEC, SEP, DEC, DEC]), TODAY)) == ["MMG.V"]
+    assert bv.settle(day, db([SEP] * 20 + [DEC, SEP, DEC, DEC]), TODAY) == {"MMG.V": (pytest.approx(0.15 / SEP), pytest.approx(0.15 / DEC))}
     assert used(day, 0.15) == pytest.approx(DEC)
 
 
