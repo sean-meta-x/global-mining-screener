@@ -10,7 +10,8 @@ from data.value_list import LIMIT, value_list
 from value_tab import table
 
 BASE = dict(name="Peer", commodity="Gold", grade="🟠 Neutral", price=1.0, market_cap=1e9, enterprise_value=1.1e9, net_debt_m=100.0,
-            price_to_book=2.0, ev_ebitda=8.0, p_cf=10.0, free_cf=1e7, score_valuation=50.0, score_health=60.0, avg_turnover=1e9)
+            price_to_book=2.0, ev_ebitda=8.0, p_cf=10.0, revenue=5e8, operating_cf=1e8, free_cf=1e7, profit_margins=0.1,
+            current_ratio=2.0, score_valuation=50.0, score_health=60.0, avg_turnover=1e9)
 
 
 def _df(*rows):
@@ -44,22 +45,30 @@ def test_not_listed_when_it_cannot_be_bought_or_is_not_graded_here():
     assert _listed(dict(cheap, avg_turnover=10.0)) == []
 
 
-def test_values_in_two_currencies_do_not_count():
-    # Net debt of 100m sits in the EV as 2,000m: another currency.
-    assert _listed(dict(price_to_book=0.5, ev_ebitda=4.0, enterprise_value=3e9)) == []
+def test_a_doubtful_ev_can_only_look_dearer():
+    # EV/EBITDA of 4 on an EV that forgot the debt; with it the multiple is over 8.
+    assert _listed(dict(price_to_book=0.5, ev_ebitda=4.0, enterprise_value=1e9, net_debt_m=1200.0)) == []
     assert _listed(dict(price_to_book=0.5, ev_ebitda=4.0)) == ["X0"]
-    # A rupiah price over a dollar book value does not move the median the others are compared with.
-    df = _df(*[dict(price_to_book=18000.0)] * 9, dict(price_to_book=2.1, p_cf=5.0))
-    assert "X9" not in list(value_list(df)["ticker"])
 
 
-def test_reason_names_the_cheapest_measure_first():
-    why = value_list(_df(dict(price_to_book=1.0, p_cf=2.0, free_cf=2e8, score_health=20.0)))["why"].iloc[0]
-    assert why == "市价/经营现金流 2.00，比同类低 80%；市净率 1.00，比同类低 50%；自由现金流收益率 20%；财务偏弱"
+def test_earnings_or_cash_above_the_revenue_do_not_count():
+    assert _listed(dict(price_to_book=0.5, p_cf=5.0, revenue=5e7)) == []          # a business since sold
+    assert _listed(dict(price_to_book=0.5, ev_ebitda=4.0, revenue=0.0)) == []     # an impairment written back
+
+
+def test_reason_and_what_to_watch():
+    v = value_list(_df(dict(price_to_book=1.0, p_cf=2.0, operating_cf=3e8, free_cf=2e8, ev_ebitda=None, profit_margins=-0.1,
+                            current_ratio=0.8))).iloc[0]
+    assert v["why"] == "市价/经营现金流 2.00，比同类低 80%；市净率 1.00，比同类低 50%；自由现金流收益率 20%"
+    assert v["watch"] == "最近一年亏损；短期债比流动资产多；缺EV/EBITDA"
+    # More free cash than operating cash is not a yield.
+    v = value_list(_df(dict(price_to_book=1.0, p_cf=2.0, free_cf=2e8))).iloc[0]
+    assert "收益率" not in v["why"] and v["watch"] == ""
 
 
 def test_a_metal_with_few_names_is_compared_with_the_station():
-    assert _listed(dict(commodity="Tin", price_to_book=0.5, p_cf=5.0)) == ["X0"]
+    v = value_list(_df(dict(commodity="Tin", price_to_book=0.5, p_cf=5.0)))
+    assert list(v["ticker"]) == ["X0"] and "比全站低" in v["why"].iloc[0]
 
 
 def test_at_most_thirty_best_score_first():
