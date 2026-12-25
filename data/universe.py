@@ -16,9 +16,32 @@ from config import UNIVERSE_JSON
 with open(UNIVERSE_JSON, encoding="utf-8") as _f:
     _PAYLOAD = json.load(_f)
 
-_SAYS_SILVER = re.compile(r"silver|argent|plata", re.I)
+_SAYS_SILVER = re.compile(r"silver|argent(?!in)|\bplata", re.I)      # Argentum, but not Argentina Metals or Palatina
 _SAYS_GOLD = re.compile(r"\bgold\b", re.I)
 _SAYS_PGM = re.compile(r"platin|pallad|\bpgm", re.I)
+
+# A metal a company puts in its name, for names that do not say gold as well
+_SAYS_METAL = [
+    ("Silver", _SAYS_SILVER), ("Copper", re.compile(r"copper|\bcobre", re.I)), ("Uranium", re.compile("uranium", re.I)),
+    ("Lithium", re.compile("lithium", re.I)), ("Nickel", re.compile("nickel", re.I)), ("Zinc", re.compile(r"\bzinc", re.I)),
+    ("Cobalt", re.compile("cobalt", re.I)), ("Graphite", re.compile("graphite", re.I)),
+    ("Vanadium", re.compile("vanadium", re.I)), ("Manganese", re.compile("manganese", re.I)),
+    ("Tungsten", re.compile("tungsten", re.I)), ("Iron Ore", re.compile(r"\biron\b", re.I)),
+]
+# ... except where the company has moved on from its name
+NAME_OUT_OF_DATE = {
+    "DSV.TO": "Discovery Silver — produces gold (Porcupine, 60,269 oz in 2026-Q1); the Cordero silver project is not built",
+}
+
+
+def metal_from_name(ticker: str, name: str, commodity: str) -> str:
+    """The CA list was put together with "Gold" as the default: 70 companies called Silver, Copper, Uranium or Lithium
+    stood in the gold peer group (2026-12-25). Where a "Gold" name names another metal and not gold, believe the name;
+    the first metal counts. Applies to curated rows too: that is where the mistakes are."""
+    if commodity != "Gold" or _SAYS_GOLD.search(name) or ticker in NAME_OUT_OF_DATE:
+        return commodity
+    hits = [(m.start(), metal) for metal, pat in _SAYS_METAL if (m := pat.search(name))]
+    return min(hits)[1] if hits else commodity
 
 
 def screen_commodity(name: str, commodity: str, src: str) -> str:
@@ -96,6 +119,8 @@ def _row(c: dict) -> tuple:
     if commodity == "PGM" and c.get("src", "screen") == "screen" and c["ticker"] in PGM_BY_NAME:
         commodity, new_stage = PGM_BY_NAME[c["ticker"]]
         stage = new_stage or stage
+    if c["ticker"] not in RELABEL:
+        commodity = metal_from_name(c["ticker"], c["name"], commodity)
     return c["ticker"], c["name"], commodity, stage
 
 

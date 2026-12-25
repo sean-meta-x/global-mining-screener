@@ -28,6 +28,8 @@ _WARRANT = "warrant, not a share"
 REMOVE: dict[str, dict[str, str]] = {
     "ca": {
         "ACX.TO": "ACT Energy Technologies — oil and gas drilling", "CAF.V": "Canaf Investments — investment company",
+        "DAN.V": "Arianne Phosphate — " + _FERT, "NOP.CN": "Nevada Organic Phosphate — " + _FERT,
+        "SALT.V": "Atlas Salt — " + _FERT,
         "CPS.V": "Canadian Premium Sand — frac sand", "FAR.TO": "Foraco — drilling contractor",
         "GEO.TO": "Geodrill — drilling contractor", "MDI.TO": "Major Drilling — drilling contractor",
         "FNR.V": "49 North Resources — asset manager", "HPQ.V": "HPQ Silicon — silicon processing",
@@ -105,6 +107,8 @@ REMOVE: dict[str, dict[str, str]] = {
                               "600172.SS"]},
         "601388.SS": "metal recycling", "000711.SZ": "engineering services",
         "600740.SS": "coking", "601015.SS": "coking", "600980.SS": "mining technology and chemicals, no mine",
+        "600397.SS": "Jiangxi Tungsten Equipment (was Anyuan Coal) — sold its coal business in 2025-08, now makes "
+                     "magnetic separators; no mine",
         "900948.SS": "Yitai Coal B share — " + _DUP, "000792.SZ": "Qinghai Salt Lake — " + _FERT,
         "000408.SZ": "Zangge Mining — " + _FERT, "600331.SS": "Sichuan Hongda — " + _FERT,
         "600098.SS": "Guangzhou Development — energy and trading", "600157.SS": "Wintime Energy — power generation",
@@ -940,6 +944,37 @@ def not_graded(market: str | None) -> dict[str, tuple[str, str | None]]:
 # smelts magnesium. Both had come in as Aluminum.
 RELABEL_FIX: dict[str, dict[str, str]] = {
     "cn": {"000758.SZ": "Zinc/Lead", "002182.SZ": "Magnesium"},
+    # 2026-12-25, from each company's own description and 2026 results (the name does not say it)
+    "ca": {"ATX.TO": "Copper",           # ATEX — Valeriano copper-gold, resource stated in copper equivalent
+           "AEMC.V": "Nickel",           # Alaska Energy Metals — Nikolai nickel project
+           "AEC.V": "Uranium",           # Anfield Energy — uranium and vanadium, Shootaring Canyon mill
+           "AAZ.V": "Uranium",           # Azincourt Energy — uranium exploration
+           "ATY.V": "Copper/Gold",       # Atico Mining — El Roble copper-gold mine
+           "COR.V": "Copper",            # Camino Minerals — Los Chapitos, Puquios copper
+           "ROX.V": "Zinc/Copper",       # Canstar Resources — Mary March (Buchans) zinc-copper sulphides
+           "AYA.TO": "Silver",           # Aya Gold & Silver — Zgounder silver mine
+           "AUMN.TO": "Gold/Silver",     # Golden Minerals — gold targets in Argentina; was PGM
+           "NGEX.TO": "Copper/Gold",     # NGEx — Lunahuasi, Los Helados
+           "EM.V": "Copper/Zinc",        # Errington Metals — Sudbury Basin; was PGM, like the next two
+           "CAM.V": "Copper/Gold",       # Cascadia Minerals — Carmacks
+           "VML.V": "Silver",            # Viscount Mining — Silver Cliff, Colorado
+           "INTR.V": "Copper",           # Intrepid Metals — Corral Copper, Arizona
+           "FVI.TO": "Gold/Silver"},     # Fortuna Mining — about 86 % of 2026-Q3 sales is gold
+    "us": {"FSM": "Gold/Silver",         # the same company
+           "NAK": "Copper/Gold",         # Northern Dynasty — Pebble
+           "SLSR": "Copper",             # Solaris Resources — Warintza; was PGM, like the next three
+           "ITRG": "Gold",               # Integra Resources — Florida Canyon, DeLamar
+           "MUX": "Gold/Silver",         # McEwen
+           "NHAWF": "Gold",              # North Arrow Minerals — Kraaipan gold project, Botswana
+           "SIND": "Silver",             # Sinda — silver discovery in Mexico, listed 2026-06; was PGM
+           "GMTL": "Tungsten",           # Guardian Metal, as GMET.L
+           "BVN": "Silver/Copper"},      # Buenaventura — silver and copper ahead of gold in 2026-Q3; was PGM
+    "uk": {"GMET.L": "Tungsten",         # Guardian Metal — Pilot Mountain tungsten; the four were PGM
+           "JLP.L": "Copper",            # Jubilee — Zambian copper; sold its chrome and PGM business in 2026-01
+           "EEE.L": "Titanium",          # Empire Metals — Pitfield titanium
+           "COBR.L": "Rare Earth"},      # Cobra Resources — Boland ionic rare earths
+    "id": {"MBMA.JK": "Nickel",          # Merdeka Battery Materials — nickel; was PGM
+           "NICL.JK": "Nickel"},         # PAM Mineral — nickel ore; was Tin
 }
 
 
