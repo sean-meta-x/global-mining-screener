@@ -37,11 +37,16 @@ jobs:
       - name: IC report
         run: python scripts/ic_report.py
 
+      # a company that changed exchange looks halted under its old code; a failure here must not lose the IC report
+      - name: Look for listings that moved
+        run: python scripts/moved_listings.py || echo "::warning::moved listings not checked"
+
       - name: Commit report
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add reports/ic_weekly.md ic_status.json
+          git add reports/moved_listings.md || true
           if git diff --cached --quiet; then
             echo "No changes."
           else
