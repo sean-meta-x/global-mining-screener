@@ -1678,8 +1678,8 @@ def _r_caption() -> str:
 st.markdown("<br>", unsafe_allow_html=True)
 
 # ── Tabs ────────────────────────────────────────────────────────────────────────
-tab_today, tab_table, tab_detail, tab_charts, tab_report = st.tabs([
-    "📌 Today", "📋 Screener", "🔍 Company Detail", "📊 Analytics", "📄 Report",
+tab_today, tab_value, tab_table, tab_detail, tab_charts, tab_report = st.tabs([
+    "📌 Today", "💎 低估值名单", "📋 Screener", "🔍 Company Detail", "📊 Analytics", "📄 Report",
 ], on_change="rerun", key="main_tabs")
 
 # ── TAB 0: Today — the daily answer: what moved, what to look at ────────────
@@ -1909,7 +1909,13 @@ with tab_today:
         st.caption("📋 Full universe with filters → **Screener** tab · deep-dive a name → **Company Detail** tab")
 
 
-    # ── TAB 1: Table ───────────────────────────────────────────────────────────────
+# ── TAB: the companies that are cheap on two measures ───────────────────────
+with tab_value:
+    if tab_value.open:
+        import value_tab
+        value_tab.render(df, config.CURRENCY)
+
+# ── TAB 1: Table ───────────────────────────────────────────────────────────────
 with tab_table:
     if tab_table.open:          # lazy: only the open tab runs (cold start, investor review v2)
 
