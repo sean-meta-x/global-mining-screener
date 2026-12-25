@@ -249,6 +249,30 @@ def run_daily_refresh():
             log.warning("No data fetched — skipping save.")
             return
 
+        # Yahoo swaps between an old and the current share count of some names, almost daily
+        try:
+            import runtime_state
+            from data.share_count import settle as settle_share_counts
+            settle_share_counts(raw_df, str(runtime_state.db_path()), str(date.today()))
+        except Exception as _se:                                  # noqa: BLE001
+            log.warning(f"  Share count check failed: {_se}")
+
+        # ... and between the book value of the latest report and of the one before
+        try:
+            import runtime_state
+            from data.book_value import settle as settle_book_values
+            settle_book_values(raw_df, str(runtime_state.db_path()), str(date.today()))
+        except Exception as _be:                                  # noqa: BLE001
+            log.warning(f"  Book value check failed: {_be}")
+
+        # Yahoo leaves the market cap of a few names empty on some days: they dropped out of the ranking
+        try:
+            import runtime_state
+            from data.mcap_fallback import fill as fill_market_caps
+            fill_market_caps(raw_df, str(runtime_state.db_path()))
+        except Exception as _me:                                  # noqa: BLE001
+            log.warning(f"  Market cap fill failed: {_me}")
+
         # Enrich with local SNL metrics so mining_score() can use them
         log.info("  Applying SNL local enrichment for scoring ...")
         raw_df = apply_snl_for_scoring(raw_df)
