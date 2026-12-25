@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-24T22:46Z",
+ "generated_at": "2026-12-25T22:47Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
   {
    "ticker": "MRZL.V",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "稀土勘探股流动性差且极易稀释，高分难掩基本面风险。"
+   "ai_adjust": -3,
+   "ai_note": "稀土微盘无新闻暴涨，警惕拉高出货风险。"
   },
   {
    "ticker": "VIO.V",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "金价上涨期股价逆势下跌，警惕隐性融资或钻探不及预期。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "黄金勘探无新闻阴跌，缺乏催化剂且流动性差。"
   },
   {
    "ticker": "LIFT.V",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "锂矿周期下行，量化模型滞后，需警惕估值回归与融资风险。"
+   "ai_adjust": -2,
+   "ai_note": "锂价低迷，勘探股无新闻持续失血。"
   },
   {
    "ticker": "MMY.V",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "历史运营与治理问题频发，当前反弹需关注实际产量持续性。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "历史治理与稀释劣迹较多，运营风险偏高。"
   },
   {
    "ticker": "MJS.V",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "公司已剥离核心资产沦为壳公司，量化高分属严重模型失效。"
+   "ai_note": "公司治理极差且频繁恶性稀释，强烈建议规避。"
   },
   {
    "ticker": "THX.V",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "科特迪瓦矿区运营良好，但需警惕西非地缘政治与特许权风险。"
+   "ai_adjust": 0,
+   "ai_note": "科特迪瓦矿区有地缘风险，但产量支撑尚可。"
   },
   {
    "ticker": "SBI.TO",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "巴西矿区面临严苛环保审批与税务合规风险，压制估值修复。"
+   "ai_note": "项目尚可但长期跑输大盘，存在隐性稀释风险。"
   },
   {
    "ticker": "STGO.TO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "蒙古国政策与地缘风险较高，易受当地法规变动影响矿山运营。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "蒙古国地缘政治风险较高，压制估值溢价。"
   },
   {
    "ticker": "V.V",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "无新闻支撑的暴涨极具炒作嫌疑，警惕微型铀矿股拉高出货。"
+   "ai_adjust": -6,
+   "ai_note": "铀矿微盘无基本面暴涨，典型资金炒作。"
   },
   {
    "ticker": "IBAT.V",
    "ai_view": "red_flag",
-   "ai_adjust": -9,
-   "ai_note": "股价暴跌近半且无新闻，极大概率遭遇钻探失败或恶性稀释。"
+   "ai_adjust": -8,
+   "ai_note": "股价暴跌且无新闻，极可能钻探失败或融资。"
   },
   {
    "ticker": "STUD.V",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "铀矿股暴跌且市值极低，存在严重流动性危机或项目停滞风险。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "微盘股大幅回撤且业务描述存疑，流动性枯竭。"
   },
   {
    "ticker": "UTWO.V",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "微型铀矿股短期暴涨缺乏基本面支撑，需防范游资炒作退潮。"
+   "ai_adjust": -5,
+   "ai_note": "铀矿概念微盘无新闻大涨，谨防游资炒作。"
   },
   {
    "ticker": "IPT.V",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "墨西哥矿区面临社区与环保干扰，但产量稳定提供一定安全边际。"
+   "ai_adjust": 0,
+   "ai_note": "墨西哥政策风险犹存，小矿企抗风险能力弱。"
   },
   {
    "ticker": "CEXY.CN",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "微型铜矿勘探股流动性枯竭，需警惕资金链断裂或私募折价融资。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "铜矿微盘股缺乏流动性，无实质进展。"
   },
   {
    "ticker": "IRV.CN",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "股价长期横盘且市值微小，缺乏明确催化剂，资金利用效率极低。"
+   "ai_adjust": 0,
+   "ai_note": "极小市值黄金勘探股，流动性极差且无催化。"
+  },
+  {
+   "ticker": "SAM.TO",
+   "ai_view": "red_flag",
+   "ai_adjust": -9,
+   "ai_note": "臭名昭著的稀释机器，治理极差，严重损害股东。"
   },
   {
    "ticker": "AFM.V",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "刚果金矿区运营卓越，但需持续警惕当地地缘政治与物流中断风险。"
+   "ai_note": "刚果金矿区地缘风险高，但产量和现金流尚可。"
   },
   {
    "ticker": "LAB.V",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "纽芬兰矿区潜力尚可，但微型市值下钻探结果具有极高二元风险。"
-  },
-  {
-   "ticker": "SAM.TO",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "墨西哥矿山成本偏高且历史治理欠佳，低市值反映市场对其折价。"
+   "ai_adjust": 0,
+   "ai_note": "微型黄金勘探股，高度依赖钻探结果，风险高。"
   },
   {
    "ticker": "APM.TO",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "玻利维亚地缘与政策风险极高，随时面临资产国有化或社区封锁。"
+   "ai_note": "玻利维亚极端政策风险与税务纠纷，建议规避。"
   },
   {
-   "ticker": "NVO.TO",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "公司历史项目屡遭质疑，缺乏证实储量，暴涨多为概念炒作。"
+   "ticker": "MANU.V",
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "铀矿微盘无新闻暴涨，缺乏基本面支撑。"
   }
  ]
 }
