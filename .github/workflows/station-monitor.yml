@@ -1,0 +1,41 @@
+name: Station monitor
+
+# The stations' own daily watcher (split from the fund-hq heartbeat, 2026-12-24): data date of the 7 station DBs, the
+# last live check, open escalated issues. One issue while something is wrong, closed when it is normal again.
+# 02:00 UTC = 10:00 Beijing: after the 21:30 refresh and the live check that follows it.
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  actions: read
+  issues: write
+
+concurrency:
+  group: station-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      # a DB that cannot be downloaded is reported by the check itself (数据库读不到)
+      - name: Download the station DBs from the db-latest release
+        run: |
+          for try in 1 2 3; do
+            gh release download db-latest -p 'screener_*.db' --clobber &&
+              [ "$(ls screener_*.db | wc -l)" = 7 ] && exit 0
+            sleep $((try * 20))    # an asset is absent for a moment while a refresh replaces it
+          done
+          echo "::warning::not all station DBs were downloaded"
+      - name: Check, and keep one issue in step with the result
+        run: >
+          python3 scripts/station_monitor.py --repo "$GITHUB_REPOSITORY"
+          --db CA=screener_ca.db --db US=screener_us.db --db UK=screener_uk.db --db ZA=screener_za.db
+          --db ID=screener_id.db --db HK=screener_hk.db --db CN=screener_cn.db
