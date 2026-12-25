@@ -249,6 +249,14 @@ def run_daily_refresh():
             log.warning("No data fetched — skipping save.")
             return
 
+        # Yahoo swaps between an old and the current share count of some names, almost daily
+        try:
+            import runtime_state
+            from data.share_count import settle as settle_share_counts
+            settle_share_counts(raw_df, str(runtime_state.db_path()), str(date.today()))
+        except Exception as _se:                                  # noqa: BLE001
+            log.warning(f"  Share count check failed: {_se}")
+
         # Yahoo leaves the market cap of a few names empty on some days: they dropped out of the ranking
         try:
             import runtime_state
