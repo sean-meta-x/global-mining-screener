@@ -617,6 +617,18 @@ def load_sector_trends() -> pd.DataFrame:
         return pd.DataFrame()
 
 
+def load_previous() -> pd.DataFrame:
+    """The whole snapshot before the newest one, so that it can be graded the way the page grades today."""
+    try:
+        with _engine().connect() as conn:
+            dates = conn.execute(text("SELECT DISTINCT snap_date FROM stock_snapshots ORDER BY snap_date DESC LIMIT 2")).fetchall()
+            if len(dates) < 2:
+                return pd.DataFrame()
+            return pd.read_sql(text("SELECT * FROM stock_snapshots WHERE snap_date = :d"), conn, params={"d": dates[1][0]})
+    except Exception:
+        return pd.DataFrame()
+
+
 def load_prev_scores() -> pd.DataFrame:
     """
     Load composite scores and grade from the second-most-recent snapshot date.
