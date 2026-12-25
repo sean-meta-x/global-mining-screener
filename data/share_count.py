@@ -7,7 +7,7 @@ changed twice as often on the days of a swap as on others.
 
 Only a company that has gone back and forth is touched. A share issue or a consolidation changes the count once and is
 taken as Yahoo gives it. Of the two counts the one Yahoo's own EV was made with is used; where the EV does not say, the
-larger one: miners issue shares, and of the 31 Canadian cases the EV decides, the larger one was right in 30.
+larger one: miners issue shares, and of the 43 Canadian cases the EV decides, the larger one was right in 40.
 
 What Yahoo gave is kept in the table yahoo_share_counts, or the swapping would be invisible once it is corrected.
 """
@@ -24,6 +24,7 @@ SAME = 0.03          # two counts closer than this are one count (a few options 
 LOOK_BACK = 60       # snapshots
 SWAPS = 3            # changes from one count to the other and back within LOOK_BACK
 EV_AGREES = 0.15     # log distance between a count and the one behind the EV
+EV_RECENT = 10       # snapshots of EV to ask: Yahoo's EV takes over a new count too, some weeks later
 
 
 def _near(a: float, b: float) -> bool:
@@ -49,7 +50,7 @@ def two_counts(series: list[float]) -> tuple[float, float] | None:
 
 def right_one(a: float, b: float, by_ev: list[float]) -> float:
     if by_ev:
-        said = median(by_ev)
+        said = median(by_ev[-EV_RECENT:])
         da, db = abs(math.log(said / a)), abs(math.log(said / b))
         if min(da, db) <= EV_AGREES and max(da, db) > 2 * min(da, db):
             return a if da < db else b

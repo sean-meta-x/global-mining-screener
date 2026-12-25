@@ -72,6 +72,12 @@ def test_ev_decides_where_it_can(db):
     assert day.loc["HART.V", "marketCap"] == pytest.approx(small * price)
 
 
+def test_the_ev_of_the_last_days_decides_not_an_old_one():
+    """GAR-H.V: 4.5m shares after the consolidation in August, 20.1m after the placement. Yahoo's EV took over the new
+    count some weeks later; over 60 snapshots its median still said 4.5m."""
+    assert sc.right_one(4.5e6, 20.1e6, [4.0e6] * 40 + [20.1e6] * 15) == 20.1e6
+
+
 def test_an_ev_near_neither_count_does_not_decide(db):
     """Debt and cash in another currency than the EV: the count behind it comes out far off."""
     day = raw(OLD)
