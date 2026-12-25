@@ -1,66 +1,66 @@
 {
- "generated_at": "2026-12-24T21:35Z",
+ "generated_at": "2026-12-25T21:36Z",
  "model": "qwen3.7-plus",
  "outlook": {
   "Gold": {
    "multiplier": 1.1,
-   "note": "Central bank buying and anticipated rate cuts offset recent price pullbacks."
+   "note": "Recent pullback offers entry amid sustained central bank buying and rate cut expectations."
   },
   "Silver": {
-   "multiplier": 0.95,
-   "note": "Industrial demand headwinds and sharp recent correction weigh on near-term upside."
+   "multiplier": 1.05,
+   "note": "Oversold after sharp correction, supported by robust solar panel demand and gold correlation."
   },
   "Copper": {
-   "multiplier": 1.05,
-   "note": "Long-term electrification demand and supply deficits offset near-term China property weakness."
+   "multiplier": 1.15,
+   "note": "Price correction masks tight concentrate markets and long-term electrification demand growth."
   },
   "Uranium": {
    "multiplier": 1.2,
-   "note": "Structural supply deficit and strong utility contracting support continued price upside."
+   "note": "Structural supply deficit and renewed global nuclear capacity buildouts drive bullish momentum."
   },
   "Lithium": {
    "multiplier": 0.85,
-   "note": "Persistent oversupply and EV demand growth deceleration keep prices under pressure."
+   "note": "Near-term supply surplus and moderating EV demand growth pressure margins despite long-term potential."
   },
   "Nickel": {
-   "multiplier": 0.85,
-   "note": "Continued surge in Indonesian supply and weak stainless steel demand cap upside."
+   "multiplier": 0.8,
+   "note": "Persistent surplus from Indonesian supply growth continues to weigh on prices."
   },
   "Zinc": {
    "multiplier": 1.0,
-   "note": "Flat price action reflects a balanced market with smelter treatment charges at historic lows."
+   "note": "Balanced market with smelter treatment charges at lows offsetting weak galvanized steel demand."
   },
   "Iron Ore": {
-   "multiplier": 0.95,
-   "note": "Weak Chinese property sector demand offsets targeted fiscal stimulus expectations."
+   "multiplier": 0.9,
+   "note": "Weak Chinese property sector demand offsets infrastructure stimulus, keeping prices under pressure."
   },
   "Coal": {
-   "multiplier": 1.0,
-   "note": "Stable seaborne demand and constrained supply keep prices rangebound despite energy transition."
+   "multiplier": 0.95,
+   "note": "Thermal coal demand peaking globally limits upside, though met coal remains resilient."
   },
   "Rare Earths": {
-   "multiplier": 0.9,
-   "note": "Weak EV motor demand and increased Chinese export quotas suppress pricing."
+   "multiplier": 1.05,
+   "note": "Geopolitical supply risks and export controls offset by currently subdued EV motor demand."
   },
   "Manganese": {
-   "multiplier": 1.0,
-   "note": "Steady steel production requirements balance out minor supply fluctuations."
+   "multiplier": 0.95,
+   "note": "Tied to sluggish global steel production and Chinese infrastructure demand."
   },
   "PGM": {
    "multiplier": 0.9,
-   "note": "Weak global auto production and substitution effects continue to pressure margins."
+   "note": "Substitution of platinum for palladium and weak auto production cap near-term upside."
   },
   "Potash": {
-   "multiplier": 1.0,
-   "note": "Normalized global application rates and adequate inventory levels stabilize prices."
+   "multiplier": 1.05,
+   "note": "Steady global agricultural application rates and tight supply from Eastern Europe support prices."
   },
   "Aluminum": {
    "multiplier": 1.1,
-   "note": "Tight primary supply in China and strong lightweighting demand in EVs support upside."
+   "note": "Chinese production caps and rising green energy demand offset weak traditional construction."
   },
   "Diversified": {
-   "multiplier": 1.0,
-   "note": "Mixed commodity basket performance balances out macro headwinds and tailwinds."
+   "multiplier": 1.05,
+   "note": "Broad commodity basket provides balanced exposure to both energy transition and steady bulk demand."
   }
  }
 }
