@@ -257,6 +257,14 @@ def run_daily_refresh():
         except Exception as _se:                                  # noqa: BLE001
             log.warning(f"  Share count check failed: {_se}")
 
+        # ... and between the book value of the latest report and of the one before
+        try:
+            import runtime_state
+            from data.book_value import settle as settle_book_values
+            settle_book_values(raw_df, str(runtime_state.db_path()), str(date.today()))
+        except Exception as _be:                                  # noqa: BLE001
+            log.warning(f"  Book value check failed: {_be}")
+
         # Yahoo leaves the market cap of a few names empty on some days: they dropped out of the ranking
         try:
             import runtime_state
