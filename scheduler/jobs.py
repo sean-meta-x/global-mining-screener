@@ -257,7 +257,10 @@ def run_daily_refresh():
         refine_stages(raw_df, meta)
 
         scored  = compute_scores(raw_df, meta)
-        upsert_snapshot(scored, date.today())
+        # one date for the snapshot and its post-processing: GitHub starts the cron late, and a run that crosses
+        # midnight UTC here would cap and mark rows of a day that has none
+        snap_day = date.today()
+        upsert_snapshot(scored, snap_day)
 
         # Safety net: cap any micro-cap (<$10M) composite scores that slipped through
         # (e.g. Yahoo returned NaN for market_cap during bulk fetch due to rate limits)
@@ -271,12 +274,12 @@ def run_daily_refresh():
                   AND market_cap IS NOT NULL
                   AND market_cap < 10000000
                   AND score_composite > 50.0
-            """), {"d": str(date.today())})
+            """), {"d": str(snap_day)})
             if _r.rowcount:
                 log.info(f"  Micro-cap floor applied to {_r.rowcount} rows.")
 
         # Stale-price penalty: price frozen across last N snapshots = halt proxy
-        _stale = apply_stale_price_penalty(date.today())
+        _stale = apply_stale_price_penalty(snap_day)
         if _stale:
             log.info(f"  Stale-price penalty applied to {len(_stale)} "
                      f"tickers: {', '.join(_stale)}")
