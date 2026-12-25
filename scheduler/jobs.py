@@ -16,33 +16,57 @@ from data.database import init_db, upsert_snapshot, upsert_commodity_prices
 log = logging.getLogger(__name__)
 
 # Stale-price (trading halt / no-trade proxy) penalty
-STALE_PRICE_LOOKBACK = 5                    # distinct snapshot dates with frozen price
+STALE_PRICE_LOOKBACK = 5                    # trading days with frozen price
 STALE_HARD_LOOKBACK  = 10                   # frozen this long = stale, volume or not
 STALE_TURNOVER_FLOOR = 10_000.0             # avg daily traded value (local ccy)
 STALE_SCORE_CAP      = 40.0
 STALE_GRADE          = "⏸️ Stale/Halted"
+CLOSED_SHARE = 0.95                         # of the prices equal to the snapshot before: the market was closed
+CLOSED_MIN_NAMES = 20                       # fewer names than this cannot tell
+
+
+def _trading_snapshots(conn, wanted: int) -> list[str]:
+    """The newest `wanted` snapshot dates on which the market had moved.
+
+    A snapshot is taken every day of the week. Counted as they come, five of them are three trading days when a
+    weekend lies between, and a price that was flat since Thursday was "frozen" on Monday: every week the marks went
+    up by half from Friday to Monday and down again by Thursday (2026-12-25).
+    """
+    from sqlalchemy import text
+
+    dates = [r[0] for r in conn.execute(text(
+        "SELECT DISTINCT snap_date FROM stock_snapshots ORDER BY snap_date DESC LIMIT :n"), {"n": 3 * wanted + 15})]
+    out: list[str] = []
+    newer = None                                        # (date, prices)
+    for day in [*dates, None]:
+        prices = {} if day is None else dict(conn.execute(text(
+            "SELECT ticker, price FROM stock_snapshots WHERE snap_date = :d AND price IS NOT NULL"), {"d": day}).fetchall())
+        if newer:
+            both = [t for t in newer[1] if t in prices]
+            same = sum(newer[1][t] == prices[t] for t in both)
+            if len(both) < CLOSED_MIN_NAMES or same < CLOSED_SHARE * len(both):
+                out.append(newer[0])
+                if len(out) == wanted:
+                    break
+        newer = (day, prices)
+    return out
 
 
 def _frozen_tickers(conn, lookback: int) -> set[str]:
-    """Tickers whose price is identical across the last `lookback` snapshots."""
-    from sqlalchemy import text
+    """Tickers whose price is identical across the last `lookback` trading days."""
+    from sqlalchemy import bindparam, text
 
-    # (ticker, snap_date) is UNIQUE, so row_number over snap_date DESC walks
-    # distinct dates. NULL prices break the streak via COUNT(price). Cold
-    # start: fewer than `lookback` snapshots never qualifies (COUNT(*) check).
+    # NULL prices break the streak via COUNT(price). Cold start: fewer than
+    # `lookback` snapshots never qualifies (COUNT(*) check).
     rows = conn.execute(text("""
-        SELECT ticker FROM (
-            SELECT ticker, price,
-                   ROW_NUMBER() OVER (PARTITION BY ticker
-                                      ORDER BY snap_date DESC) AS rn
-            FROM stock_snapshots
-        )
-        WHERE rn <= :lookback
+        SELECT ticker FROM stock_snapshots
+        WHERE snap_date IN :days
         GROUP BY ticker
         HAVING COUNT(*) = :lookback
            AND COUNT(price) = :lookback
            AND MIN(price) = MAX(price)
-    """), {"lookback": lookback}).fetchall()
+    """).bindparams(bindparam("days", expanding=True)),
+        {"lookback": lookback, "days": _trading_snapshots(conn, lookback)}).fetchall()
     return {r[0] for r in rows}
 
 
