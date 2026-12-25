@@ -38,7 +38,20 @@ def frozen(conn: sqlite3.Connection) -> list[dict]:
         WHERE n.price > 0
         GROUP BY n.ticker HAVING COUNT(s.price) = ? AND MIN(s.price) = MAX(s.price)
         ORDER BY n.market_cap DESC""", (STALE_DAYS, STALE_DAYS)).fetchall()
-    return [dict(r) for r in rows]
+    # Yahoo drops some old codes instead of freezing them: no price in the newest snapshot, one before
+    lost = conn.execute("""
+        SELECT n.ticker, n.name, h.price, h.market_cap, n.currency, h.snap_date AS moved
+        FROM stock_snapshots n JOIN stock_snapshots h ON h.ticker = n.ticker
+             AND h.snap_date = (SELECT MAX(x.snap_date) FROM stock_snapshots x WHERE x.ticker = n.ticker AND x.price > 0)
+        WHERE n.snap_date = (SELECT MAX(snap_date) FROM stock_snapshots) AND COALESCE(n.price, 0) = 0""").fetchall()
+    return sorted((dict(r) for r in [*rows, *lost]), key=lambda r: -(r["market_cap"] or 0))
+
+
+def never_priced(conn: sqlite3.Connection) -> list[str]:
+    """Codes on the station that never had a price: written wrong, or gone before the first snapshot."""
+    return [t for (t,) in conn.execute("""
+        SELECT ticker FROM stock_snapshots GROUP BY ticker
+        HAVING MAX(COALESCE(price, 0)) = 0 AND MAX(snap_date) = (SELECT MAX(snap_date) FROM stock_snapshots) ORDER BY ticker""")]
 
 
 def siblings(ticker: str, market: str) -> list[str]:
@@ -70,7 +83,7 @@ def render(found: list[tuple], still: list[tuple], notes: list[str], today: dt.d
     money = lambda usd: f"US${usd / 1e6:,.0f}M"
     return "\n".join([
         f"# 换了交易所的公司 · {today}", "",
-        "由 scripts/moved_listings.py 每周生成。价格连续 10 次不动的公司，去同市场的其他交易所找同名代码。", "",
+        "由 scripts/moved_listings.py 每周生成。价格连续 10 次不动、或已经取不到价格的公司，去同市场的其他交易所找同名代码。", "",
         "## 很可能已经转板（核对公司公告后，加进 data/universe_review.py 的 MOVED）", "",
         *(["| 站 | 旧代码 | 新代码 | 公司 | 停在哪天 | 市值 |", "|---|---|---|---|---|---|",
            *(f"| {m} | {r['ticker']} | {n} | {r['name']} | {r['moved'] or '—'} | {money(usd)} |" for m, r, n, usd in found)]
@@ -96,6 +109,8 @@ def main(history=None, today: dt.date | None = None, root: Path = ROOT, report: 
         conn = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
         try:
             rows = frozen(conn)
+            if blank := never_priced(conn):
+                notes.append(f"{market}：{len(blank)} 个代码从来没取到过价格，多半写错了：{'、'.join(blank[:20])}{' …' if len(blank) > 20 else ''}")
             known = {t for (t,) in conn.execute(
                 "SELECT ticker FROM stock_snapshots WHERE snap_date = (SELECT MAX(snap_date) FROM stock_snapshots)")}
         finally:

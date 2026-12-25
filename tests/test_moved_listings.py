@@ -64,7 +64,7 @@ def test_moved_codes_replace_the_old_ones_and_keep_their_source():
     meta = u.get_ticker_meta()
     for old, new in u._review.MOVED["ca"].items():
         assert old not in meta and new in meta, old
-        assert u.UNIVERSE_SRC[new] == u.UNIVERSE_SRC[old], old
+        assert new in u.UNIVERSE_SRC and old not in u.UNIVERSE_SRC, old
     assert len(meta) == len(u.MINING_UNIVERSE)                  # no code twice
 
 
@@ -112,3 +112,37 @@ def test_the_probe_limit_drops_the_smallest_and_says_so(db, monkeypatch):
     monkeypatch.setattr(ml, "MAX_PROBES", 3)
     text, asked = _run(db([("BIG.V", 1.0, 2e9, False), ("SMALL.V", 1.0, 1e9, False)]), {})
     assert {a.split(".")[0] for a in asked} == {"BIG"} and "这次没查" in text
+
+
+def test_class_and_nex_codes_are_written_the_way_yahoo_knows_them():
+    u = _station("ca")
+    from data.universe_review import new_code
+    assert new_code("GFM.H.V", "ca") == "GFM-H.V" and new_code("DC.A.TO", "ca") == "DC-A.TO"
+    assert new_code("ABX.TO", "ca") == "ABX.TO" and new_code("BRK.B.V", "us") == "BRK.B.V"
+    tickers = [r[0] for r in u.MINING_UNIVERSE]
+    assert len(tickers) == len(set(tickers)) and not [t for t in tickers if t.count(".") > 1]
+    assert {"DC-A.TO", "A-H.V", "ISO.TO", "SXGC.TO"} <= set(tickers) and not {"ISO.V", "TSK-WT.TO", "PME.TO"} & set(tickers)
+    assert set(tickers) <= set(u.UNIVERSE_SRC)
+
+
+def test_warrants_are_not_companies():
+    assert "FMSTW" not in _station("us").get_ticker_meta()
+
+
+def test_a_code_that_lost_its_price_is_looked_up_and_one_that_never_had_any_is_named(db):
+    root = db([("GEN.V", 0.2, 5e6, False), ("BAD.H.V", 0.0, 0, False)])
+    conn = sqlite3.connect(root / "screener_ca.db")
+    conn.execute("UPDATE stock_snapshots SET price = NULL, market_cap = NULL WHERE ticker = 'GEN.V' AND snap_date > '2026-12-20'")
+    conn.commit()
+    conn.close()
+    text, _ = _run(root, {"GEN.CN": [(FRESH, 0.21)]})
+    assert "| ca | GEN.V | GEN.CN | GEN.V | 2026-12-20 |" in text
+    assert "1 个代码从来没取到过价格" in text and "BAD.H.V" in text
+
+
+def test_a_name_without_a_price_is_not_called_neutral():
+    import pandas as pd
+    from data.scorer import apply_grade_rules
+    df = pd.DataFrame({"price": [1.0, None, 0.0], "market_cap": [1e9, None, None], "grade": ["🔵 Buy", "🟠 Neutral", "🟠 Neutral"]},
+                      index=["A.V", "B.V", "C.V"])
+    assert apply_grade_rules(df, df.index)["grade"].tolist() == ["🔵 Buy", "⏸️ Stale/Halted", "⏸️ Stale/Halted"]
