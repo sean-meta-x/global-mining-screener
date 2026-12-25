@@ -231,4 +231,6 @@ from data import universe_review as _review  # noqa: E402
 
 MINING_UNIVERSE = _review.apply(MINING_UNIVERSE, _PAYLOAD.get("market"))
 UNIVERSE_SRC.update({r[0]: "curated" for r in _review.ADD.get(_PAYLOAD.get("market"), [])})
+UNIVERSE_SRC.update({new: UNIVERSE_SRC[old] for old, new in _review.MOVED.get(_PAYLOAD.get("market"), {}).items()
+                     if old in UNIVERSE_SRC})
 ALL_COMMODITIES = sorted({row[2].split("/")[0] for row in MINING_UNIVERSE})

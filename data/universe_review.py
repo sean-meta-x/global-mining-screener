@@ -41,6 +41,8 @@ REMOVE: dict[str, dict[str, str]] = {
         "MVY.H.V": "Moovly Media — software, halted", "JJJ.CN": "37 Capital — shell",
         "VYC.H.V": "Vanity Capital — shell / investment company", "HCC-H.V": "Hanna Capital — shell",
         "KEON.H.V": "Keon Capital — shell, " + _GONE_T, "ATX.V": "ATEX Resources — " + _DUP + " (ATX.TO kept)",
+        "REVX.V": "Rev Exploration — helium and hydrogen (moved to the CSE in November 2026)",
+        "NG.TO": "NovaGold — left the TSX in December 2026, trades on the NYSE only (NG, on the US station)",
         "TECK-A.TO": "Teck class A — " + _DUP + " (class B kept)",
         **dict.fromkeys(["ADG.V", "AGA.V", "AU.V", "CYG.V", "ELY.V", "FOM.TO", "GTWO.TO", "LMR.V", "NGD.TO", "OLA.TO",
                          "PEGA.V", "QCX.V", "RBX.V", "RSH.CN", "RUP.TO", "RYE.V", "STRR.V", "VROY.V"], _GONE_A),
@@ -51,7 +53,7 @@ REMOVE: dict[str, dict[str, str]] = {
                          "TXG.TO", "VAX.V", "WM.TO", "WRI.V"], _GONE_T),
     },
     "us": {
-        "XCPT": "Xcana Petroleum — " + _OIL, "BSAI": "BluSky AI — not a miner (OTC)",
+        "XCPT": "Xcana Petroleum — " + _OIL, "REVFF": "REV Exploration — helium", "BSAI": "BluSky AI — not a miner (OTC)",
         "CSTM": "Constellium — aluminium rolling, " + _PROC, "KALU": "Kaiser Aluminum — " + _PROC,
         "MTRN": "Materion — advanced materials, " + _PROC, "SXC": "SunCoke — coke making",
         "LEU": "Centrus — uranium enrichment, not mining", "GSM": "Ferroglobe — silicon metal smelting, " + _PROC,
@@ -105,6 +107,21 @@ REMOVE: dict[str, dict[str, str]] = {
         "000408.SZ": "Zangge Mining — " + _FERT, "600331.SS": "Sichuan Hongda — " + _FERT,
         "600098.SS": "Guangzhou Development — energy and trading", "600157.SS": "Wintime Energy — power generation",
         "600753.SS": "Haiqin Energy — fuel trading", "601061.SS": "CITIC Metal — " + _TRADE,
+    },
+}
+
+# Same company, new listing: the old code froze on the day of the move and the station went on showing it as halted
+# (2026-12-25: six companies, C$3.2bn together, one of them for three months). Old code -> new code, each from the
+# company's own announcement. scripts/moved_listings.py looks for the next ones every week (reports/moved_listings.md).
+# History stays under the old code; prices and averages of the new one come from Yahoo.
+MOVED: dict[str, dict[str, str]] = {
+    "ca": {
+        "SCZ.V": "SCZ.TO",      # Santacruz Silver — TSX since 2026-09-21
+        "HSTR.V": "HSTR.TO",    # Heliostar Metals — TSX since 2026-10-07
+        "BRC.V": "BRC.TO",      # Blackrock Silver — TSX since 2026-10-15
+        "FWZ.V": "FWZ.TO",      # Fireweed Metals — TSX since 2026-11-05
+        "NAU.V": "NAU.TO",      # NevGold — TSX since 2026-12-01
+        "GAL.V": "GAL.TO",      # Galantas Gold — TSX since 2026-12-15
     },
 }
 
@@ -850,7 +867,6 @@ SECONDARY: dict[str, dict[str, tuple[str, str]]] = {
         "NAK": ("ca", "NDM.TO"),
         "NEWP": ("ca", "NUAG.TO"),
         "NEXM": ("ca", "NEXM.V"),
-        "NG": ("ca", "NG.TO"),
         "NHAWF": ("ca", "NAR.V"),
         "NICM": ("ca", "NIM.V"),
         "NKOSF": ("ca", "LAB.V"),
@@ -860,10 +876,9 @@ SECONDARY: dict[str, dict[str, tuple[str, str]]] = {
         "OR": ("ca", "OR.TO"),
         "PAAS": ("ca", "PAAS.TO"),
         "PLG": ("ca", "PTM.TO"),
-        "REVFF": ("ca", "REVX.V"),
         "RYOOF": ("ca", "RYO.V"),
         "SA": ("ca", "SEA.TO"),
-        "SCZM": ("ca", "SCZ.V"),
+        "SCZM": ("ca", "SCZ.TO"),
         "SGML": ("ca", "SGML.V"),
         "SKE": ("ca", "SKE.TO"),
         "SLI": ("ca", "SLI.V"),
@@ -919,6 +934,8 @@ RELABEL_FIX: dict[str, dict[str, str]] = {
 def apply(rows: list[tuple], market: str | None) -> list[tuple]:
     """rows: (ticker, name, commodity, stage) -> the reviewed list for this market."""
     gone, tags = REMOVE.get(market or "", {}), TAG.get(market or "", {})
+    moved = MOVED.get(market or "", {})
+    rows = [(moved.get(t, t), n, c, s) for t, n, c, s in rows if moved.get(t) not in {r[0] for r in rows}]
     have = {r[0] for r in rows}
     out = [r for r in rows if r[0] not in gone] + [r for r in ADD.get(market or "", []) if r[0] not in have]
     relabel = RELABEL_V2.get(market or "", {})
