@@ -727,6 +727,9 @@ except ImportError:                               # ASX station: none of either
     NOT_GRADED = {}
 
 
+MICRO_FLOOR_MCAP, MICRO_FLOOR_SCORE = 10_000_000, 50.0      # station currency; the page applies it too (grading.py)
+
+
 def apply_grade_rules(df: pd.DataFrame, tickers, fx: float = _FX_TO_USD) -> pd.DataFrame:
     """After grading: micro caps (< US$50M) top out at Buy and are flagged; a name without a price is not graded
     (it used to read "Neutral"); physical holders and secondary listings get their own label. Ranking stays by score."""
@@ -977,8 +980,8 @@ def compute_scores(df: pd.DataFrame, meta: dict[str, dict]) -> pd.DataFrame:
     _mc = df.get("marketCap", df.get("market_cap"))
     if _mc is not None:
         _mc = pd.to_numeric(_mc, errors="coerce")
-        micro_cap_mask = _mc.notna() & (_mc < 10_000_000)
-        df.loc[micro_cap_mask, "score_composite"] = 50.0
+        micro_cap_mask = _mc.notna() & (_mc < MICRO_FLOOR_MCAP)
+        df.loc[micro_cap_mask, "score_composite"] = MICRO_FLOOR_SCORE
 
     # Grade label: by rank among tradable, graded names (see GRADE_SHARES)
     _trad = tradable_mask(df) & ~df.index.isin(list(NOT_GRADED))
