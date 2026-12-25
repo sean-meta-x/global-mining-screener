@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-24T22:03Z",
+ "generated_at": "2026-12-25T22:03Z",
  "model": "qwen3.7-plus",
  "market": "za",
  "items": [
   {
    "ticker": "MRF.JO",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "微型市值流动性差，实质为嘉能可附属，独立投资逻辑薄弱"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "高量化分却零回报，流动性差且治理存疑，Glencore关联小盘铬矿商。"
   },
   {
    "ticker": "KIO.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中国钢铁需求疲软压制铁矿石价格，基本面稳健但缺乏催化"
+   "ai_note": "Anglo子公司，铁矿基本面稳健，无显著隐藏风险。"
   },
   {
    "ticker": "APH.JO",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "刚果(金)管辖权风险显著，单矿运营且近期股价跑输同行"
+   "ai_adjust": -4,
+   "ai_note": "刚果(金)矿区管辖风险大，量化模型未充分反映政治与许可不确定性。"
   },
   {
    "ticker": "THA.JO",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "铂族金属价格持续走弱，小型生产商抗风险能力有限"
+   "ai_adjust": 0,
+   "ai_note": "南非PGM生产商，回报温和，无突出催化或风险。"
   },
   {
    "ticker": "SSW.JO",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "CEO弗罗内曼促销风格叠加频繁稀释历史，高成本运营风险大"
+   "ai_adjust": -2,
+   "ai_note": "债务高企且劳资关系紧张，PGM价格低迷期运营压力大。"
   },
   {
    "ticker": "IMP.JO",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "运营质量尚可但铂族金属周期逆风明显，估值已反映"
+   "ai_adjust": -1,
+   "ai_note": "PGM板块整体承压，14%涨幅或透支短期反弹空间。"
   },
   {
    "ticker": "JBL.JO",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型市值公司长期存在激进推广行为，治理透明度存疑"
+   "ai_adjust": -4,
+   "ai_note": "小盘基础金属商，历史上有频繁增发与推销嫌疑，稀释风险高。"
   },
   {
    "ticker": "PAN.JO",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "金价走强背景下仍下跌4.4%，运营执行力或成本端存隐忧"
+   "ai_adjust": 0,
+   "ai_note": "南非金矿商运营稳定，无显著治理或稀释隐忧。"
   },
   {
    "ticker": "ARI.JO",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "莫特塞佩政治关联是双刃剑，铂族金属敞口拖累整体回报"
+   "ai_adjust": 0,
+   "ai_note": "Motsepe旗下多元化矿企，管理层可靠，PGM敞口需关注。"
   },
   {
    "ticker": "EXX.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "月涨16%动量强劲但煤炭面临结构性衰退与ESG撤资压力"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "煤炭资产面临ESG撤资压力，15%涨幅或为短期反弹非趋势。"
   },
   {
    "ticker": "HAR.JO",
-   "ai_view": "bullish",
-   "ai_adjust": 1,
-   "ai_note": "金价上行周期中运营成本改善明显，估值仍有修复空间"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "金矿受益于金价，但南非深井成本结构仍是长期拖累。"
   },
   {
    "ticker": "GFI.JO",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "全球化资产组合优质，金价牛市中最受益的大型金矿商之一"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "全球化金矿龙头，资产组合分散，无重大治理瑕疵。"
   },
   {
    "ticker": "TGA.JO",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "月涨25%属投机性脉冲，煤炭ESG弃儿面临结构性融资困境"
+   "ai_note": "纯煤炭标的ESG风险极高，从Anglo剥离后机构持仓受限。"
   },
   {
    "ticker": "VAL.JO",
    "ai_view": "caution",
-   "ai_adjust": -1,
-   "ai_note": "从英美资源分拆独立后铂族金属逆风未改，新公司历史短"
+   "ai_adjust": -2,
+   "ai_note": "刚从Impala分拆上市，独立运营记录短，PGM逆风未消。"
   },
   {
    "ticker": "ANG.JO",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "金价大涨中反而下跌，运营执行力持续落后于同行竞争对手"
-  },
-  {
-   "ticker": "NPH.JO",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "运营质量业内领先但铂族金属价格低迷严重压缩利润空间"
+   "ai_adjust": 0,
+   "ai_note": "全球头部金矿商，多辖区运营，回报平淡但无红旗。"
   },
   {
    "ticker": "EPS.JO",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "月暴跌32%且无任何新闻，微型PGM股疑似重大运营或稀释事件"
+   "ai_note": "微盘PGM商单月暴跌32%，市值不足5亿，流动性与持续经营堪忧。"
+  },
+  {
+   "ticker": "NPH.JO",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "优质中型PGM商，成本控制良好，无显著隐藏风险。"
   },
   {
    "ticker": "DRD.JO",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "尾矿再处理模式风险较低，金价上涨直接增厚利润"
+   "ai_adjust": 0,
+   "ai_note": "尾矿回收商低成本运营，金价受益但增长天花板明显。"
   },
   {
    "ticker": "BHG.JO",
    "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "铜价上行周期叠加全球顶级多元化矿企，长期配置价值突出"
+   "ai_adjust": 3,
+   "ai_note": "全球顶级多元化矿企，量化分偏低未反映其铜矿长期价值。"
   },
   {
    "ticker": "EUZ.JO",
    "ai_view": "red_flag",
    "ai_adjust": -7,
-   "ai_note": "市值仅2300万的勘探公司零新闻，高度疑似壳公司或推广标的"
+   "ai_note": "市值仅2300万的勘探公司，典型推销标的，无收入且稀释风险极高。"
   }
  ]
 }
