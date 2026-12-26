@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-25T22:07Z",
+ "generated_at": "2026-12-26T22:07Z",
  "model": "qwen3.7-plus",
  "market": "id",
  "items": [
   {
    "ticker": "TINS.JK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "量化高分但股价跌8%，锡价波动叠加国企治理旧案需警惕"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "国企治理风险，量化高分与近期走势背离需警惕"
   },
   {
    "ticker": "IFSH.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "镍企无重大消息，随板块调整属正常波动"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "印尼镍矿供应过剩压制价格，小厂抗压能力弱"
   },
   {
    "ticker": "KKGI.JK",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "涨12%却无任何新闻支撑，需警惕隐性炒作或拉高出货"
+   "ai_adjust": 0,
+   "ai_note": "中型煤企动量强劲，无显著隐藏风险"
   },
   {
    "ticker": "MBAP.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型煤企小幅回调，无异常信号"
+   "ai_note": "中型煤企表现平稳，无特殊风险信号"
   },
   {
    "ticker": "AADI.JK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "Adaro分拆新上市主体，架构复杂且治理记录待验证"
+   "ai_adjust": -4,
+   "ai_note": "新上市分拆公司，锁定期减持及治理风险未反映在量化分中"
   },
   {
    "ticker": "PTBA.JK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "国企煤矿稳健，微跌在合理范围内"
+   "ai_adjust": -1,
+   "ai_note": "国企煤矿稳健但治理效率偏低，略降分"
   },
   {
    "ticker": "DKFT.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "镍企横盘无消息，暂无明显风险或催化"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "镍供应过剩行业逆风，小厂风险较高"
   },
   {
    "ticker": "SMGA.JK",
    "ai_view": "red_flag",
    "ai_adjust": -5,
-   "ai_note": "小盘镍股暴跌15%无任何公告，高度疑似稀释或治理暴雷"
+   "ai_note": "小盘镍股暴跌15%无公告，疑似稀释或隐性利空"
   },
   {
    "ticker": "HRUM.JK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "中型煤企跌幅偏大且无新闻解释，需关注基本面变化"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "中型煤企小幅回调，无显著异常"
   },
   {
    "ticker": "MCOL.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "大型煤企小幅回调，无异常信号"
+   "ai_note": "中型煤企表现平稳，无特殊信号"
   },
   {
    "ticker": "BSSR.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "煤企表现平稳，量价匹配无异常"
+   "ai_note": "煤矿企业运营稳定，无显著风险"
   },
   {
    "ticker": "GEMS.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "大型煤企温和上涨，无重大催化或风险"
+   "ai_note": "大型煤企近期温和上涨，无异常"
   },
   {
    "ticker": "ADRO.JK",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "更名重组后获资金认可，短期动能强劲有催化"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "大型煤企动量强劲，但涨幅已计入量化分"
   },
   {
    "ticker": "NCKL.JK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "镍板块整体承压，大型镍企跟跌需关注成本端压力"
+   "ai_adjust": -3,
+   "ai_note": "镍业龙头面临印尼供应过剩压力，估值承压"
   },
   {
    "ticker": "DWGL.JK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "小盘煤企跌超10%无任何公告，流动性风险或治理存疑"
+   "ai_note": "小盘煤股跌超10%无公告，流动性或隐性风险"
   },
   {
    "ticker": "ITMG.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "大型煤企微涨，表现符合板块特征"
+   "ai_note": "大型煤企稳健，万浦集团子公司治理尚可"
   },
   {
    "ticker": "NICL.JK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "锡企小幅回调，无异常信号"
+   "ai_adjust": -1,
+   "ai_note": "小盘锡企受锡价支撑，但规模偏小"
   },
   {
    "ticker": "ANTM.JK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "国企镍矿治理效率偏低，板块弱势下持续承压"
+   "ai_adjust": -4,
+   "ai_note": "国企镍矿双重压力：供应过剩加治理风险"
   },
   {
    "ticker": "INDY.JK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "煤企跌幅偏大且无新闻，基本面或存隐忧"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "煤企小幅回调，转型布局尚未兑现"
   },
   {
    "ticker": "TOBA.JK",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "中型煤企小幅调整，无重大异常但动能偏弱"
+   "ai_note": "中小型煤企，规模有限抗风险能力一般"
   }
  ]
 }
