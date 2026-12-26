@@ -1,66 +1,66 @@
 {
- "generated_at": "2026-12-25T21:36Z",
+ "generated_at": "2026-12-26T21:35Z",
  "model": "qwen3.7-plus",
  "outlook": {
   "Gold": {
-   "multiplier": 1.1,
-   "note": "Recent pullback offers entry amid sustained central bank buying and rate cut expectations."
+   "multiplier": 1.05,
+   "note": "Consolidating after recent pullback but supported by central bank demand and rate cut expectations."
   },
   "Silver": {
-   "multiplier": 1.05,
-   "note": "Oversold after sharp correction, supported by robust solar panel demand and gold correlation."
+   "multiplier": 0.95,
+   "note": "Sharp recent weakness and industrial demand headwinds offset by structural solar panel deficits."
   },
   "Copper": {
-   "multiplier": 1.15,
-   "note": "Price correction masks tight concentrate markets and long-term electrification demand growth."
+   "multiplier": 1.1,
+   "note": "Tight concentrate supply and energy transition demand outweigh near-term Chinese property weakness."
   },
   "Uranium": {
-   "multiplier": 1.2,
-   "note": "Structural supply deficit and renewed global nuclear capacity buildouts drive bullish momentum."
+   "multiplier": 1.25,
+   "note": "Structural supply deficit and robust utility contracting amid global nuclear renaissance."
   },
   "Lithium": {
-   "multiplier": 0.85,
-   "note": "Near-term supply surplus and moderating EV demand growth pressure margins despite long-term potential."
+   "multiplier": 0.9,
+   "note": "Near-term EV demand growth slowing and high inventory levels pressure prices despite long-term potential."
   },
   "Nickel": {
    "multiplier": 0.8,
-   "note": "Persistent surplus from Indonesian supply growth continues to weigh on prices."
+   "note": "Massive supply surplus from Indonesian HPAL projects overwhelming sluggish EV battery demand."
   },
   "Zinc": {
-   "multiplier": 1.0,
-   "note": "Balanced market with smelter treatment charges at lows offsetting weak galvanized steel demand."
+   "multiplier": 1.05,
+   "note": "Tightening mine supply from recent closures balances out tepid galvanized steel demand."
   },
   "Iron Ore": {
-   "multiplier": 0.9,
-   "note": "Weak Chinese property sector demand offsets infrastructure stimulus, keeping prices under pressure."
+   "multiplier": 0.85,
+   "note": "Weak Chinese steel margins and ongoing property sector headwinds pressure demand."
   },
   "Coal": {
    "multiplier": 0.95,
-   "note": "Thermal coal demand peaking globally limits upside, though met coal remains resilient."
+   "note": "Normalized prices and adequate global inventories offset by resilient Asian baseload demand."
   },
   "Rare Earths": {
    "multiplier": 1.05,
-   "note": "Geopolitical supply risks and export controls offset by currently subdued EV motor demand."
+   "note": "Geopolitical supply risks and strategic stockpiling support prices despite weak near-term magnet demand."
   },
   "Manganese": {
-   "multiplier": 0.95,
-   "note": "Tied to sluggish global steel production and Chinese infrastructure demand."
+   "multiplier": 1.0,
+   "note": "Steady steelmaking demand balanced by minor supply disruptions in key producing regions."
   },
   "PGM": {
-   "multiplier": 0.9,
-   "note": "Substitution of platinum for palladium and weak auto production cap near-term upside."
+   "multiplier": 0.95,
+   "note": "Platinum structural deficits are offset by palladium surplus from internal combustion engine decline."
   },
   "Potash": {
-   "multiplier": 1.05,
-   "note": "Steady global agricultural application rates and tight supply from Eastern Europe support prices."
+   "multiplier": 0.9,
+   "note": "Stabilizing global supply chains and normalized application rates following the 2022 price shock."
   },
   "Aluminum": {
-   "multiplier": 1.1,
-   "note": "Chinese production caps and rising green energy demand offset weak traditional construction."
+   "multiplier": 1.15,
+   "note": "Tight primary supply from Chinese smelter curtailments and strong green energy transition demand."
   },
   "Diversified": {
-   "multiplier": 1.05,
-   "note": "Broad commodity basket provides balanced exposure to both energy transition and steady bulk demand."
+   "multiplier": 1.1,
+   "note": "Strong free cash flow generation and attractive dividend yields offset mixed commodity price signals."
   }
  }
 }
