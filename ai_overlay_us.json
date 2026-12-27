@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T21:49Z",
+ "generated_at": "2026-12-27T21:50Z",
  "model": "qwen3.7-plus",
  "market": "us",
  "items": [
@@ -7,115 +7,121 @@
    "ticker": "IONR",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "许可审批遇环保阻碍，项目延期风险高。"
+   "ai_note": "Rhyolite Ridge项目延迟融资频繁，量化模型低估执行与稀释风险"
   },
   {
    "ticker": "JAGU",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "市值极小且无实质进展，警惕股权稀释。"
+   "ai_note": "微型铀矿勘探商无新闻支撑涨幅，存在炒作拉升嫌疑"
   },
   {
    "ticker": "FNUC",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "市值微小且短期暴涨，疑似概念炒作。"
+   "ai_note": "无新闻暴涨39%的微型铀矿股，典型拉高出货特征"
   },
   {
    "ticker": "CMCL",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "津巴布韦政策与通胀风险不可忽视。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "津巴布韦主权风险与资产汇回困难未被量化模型充分定价"
   },
   {
    "ticker": "FSM",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "基本面稳健，缺乏短期爆发催化剂。"
+   "ai_note": "合规中型银矿生产商，估值合理无明显隐藏风险"
   },
   {
    "ticker": "GRML",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "格陵兰环保法规严苛，基建与开发难度大。"
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "格陵兰PGM勘探股无新闻暴涨33%，运营风险极高"
   },
   {
    "ticker": "ELVR",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "瑞典采矿许可审批缓慢，投产预期需推迟。"
+   "ai_note": "生产商身份存疑，缺乏公开运营信息验证其产量"
   },
   {
    "ticker": "CLRSF",
    "ai_view": "red_flag",
-   "ai_adjust": -9,
-   "ai_note": "股价暴跌且无利好，大概率钻探失败或融资。"
+   "ai_adjust": -10,
+   "ai_note": "无新闻暴跌47%暗示钻探失败或重大稀释等未披露利空"
   },
   {
    "ticker": "REA",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "稀土概念炒作，微盘股流动性与稀释风险高。"
+   "ai_adjust": -2,
+   "ai_note": "稀土勘探商无新闻上涨16%，需警惕概念炒作"
   },
   {
    "ticker": "BVN",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "秘鲁社区冲突与政策风险持续压制估值。"
+   "ai_adjust": -3,
+   "ai_note": "秘鲁社区冲突与政策风险被量化模型低估"
   },
   {
    "ticker": "LAC",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "锂价低迷叠加环保诉讼，项目融资承压。"
+   "ai_adjust": -4,
+   "ai_note": "Thacker Pass遭原住民反对且面临法律诉讼与资金缺口"
+  },
+  {
+   "ticker": "ALOY",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "稀土开发商无新闻上涨15%，基本面支撑不足"
   },
   {
    "ticker": "OGC",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "菲律宾矿业政策存不确定性，需关注社区关系。"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "菲律宾矿业监管风险与Didcot环境负债未充分反映"
   },
   {
    "ticker": "AABB",
    "ai_view": "red_flag",
-   "ai_adjust": -10,
-   "ai_note": "历史上有不良治理与炒作记录，基本面存疑。"
+   "ai_adjust": -8,
+   "ai_note": "多次更名转型的微型金矿股，治理与炒作风险极高"
   },
   {
    "ticker": "NMG",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "魁北克项目资本开支高且面临环保审批延误。"
+   "ai_adjust": -3,
+   "ai_note": "石墨开发商历史融资频繁，稀释风险持续存在"
   },
   {
    "ticker": "ITRG",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "项目推进平稳，但缺乏重大高品位矿脉突破。"
+   "ai_adjust": -1,
+   "ai_note": "被错误归类为PGM生产商实为金银开发商，资产尚可"
   },
   {
    "ticker": "SQM",
    "ai_view": "caution",
-   "ai_adjust": -6,
-   "ai_note": "智利锂资源国有化与税收增加严重侵蚀利润。"
+   "ai_adjust": -4,
+   "ai_note": "智利锂资源国有化政策构成重大监管不确定性"
   },
   {
    "ticker": "SLI",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "DLE技术尚未大规模验证，资金需求巨大。"
+   "ai_note": "DLE技术规模化未验证且合作伙伴退出，执行风险高"
   },
   {
    "ticker": "NB",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "项目推进缓慢，长期面临融资与许可双重瓶颈。"
+   "ai_adjust": -3,
+   "ai_note": "Elk Creek项目开发数十年仍处早期，融资与技术风险大"
   },
   {
    "ticker": "KGC",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "资产剥离后资产负债表改善，美洲资产优质。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "主要黄金生产商运营稳健，俄罗斯资产减记已成过去"
   }
  ]
 }
