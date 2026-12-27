@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:21Z",
+ "generated_at": "2026-12-27T22:22Z",
  "model": "qwen3.7-plus",
  "market": "cn",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "000807.SZ",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "绿电铝龙头，基本面扎实，无显著量化外风险。"
+   "ai_note": "云铝一体化布局稳健，无额外风险信号"
   },
   {
    "ticker": "000933.SZ",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "煤电铝一体化成本优势显著，业绩确定性强。"
+   "ai_note": "神火煤电铝一体化，基本面稳定"
   },
   {
    "ticker": "601600.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "央企龙头治理规范，但弹性较弱，维持中性。"
+   "ai_note": "中铝为国企龙头，估值合理无隐性风险"
   },
   {
    "ticker": "002532.SZ",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "产能向新疆转移带来成本优势，基本面稳健。"
+   "ai_note": "天山铝业产能释放正常，无治理隐患"
   },
   {
    "ticker": "601001.SS",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "近一月涨幅近18%，短期存在获利盘兑现压力。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "晋能控股煤炭月涨幅较大，注意追高风险"
   },
   {
    "ticker": "600546.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "高股息与优质动力煤资产结合，防御属性强。"
+   "ai_note": "山西煤国际运营平稳，无额外催化或风险"
   },
   {
    "ticker": "002466.SZ",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "锂价处于周期底部，高负债与海外资产存减值风险。"
+   "ai_adjust": -3,
+   "ai_note": "天齐锂业收购SQM遗留高负债，锂价低迷承压"
   },
   {
    "ticker": "600971.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "地方国企经营稳健，但缺乏突出催化剂。"
+   "ai_note": "恒源煤电市值偏小但经营正常"
   },
   {
    "ticker": "002128.SZ",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "煤电铝及新能源转型推进顺利，估值合理。"
+   "ai_note": "霍林河露天煤业产能稳定，无治理问题"
   },
   {
    "ticker": "601101.SS",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "历史存财务信披违规前科，公司治理存瑕疵。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "昊华能源煤炭业务平稳"
   },
   {
    "ticker": "002379.SZ",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "铝业巨头规模优势显著，基本面扎实，维持中性。"
+   "ai_note": "宏桥控股铝业务规模大，短期回调正常"
   },
   {
    "ticker": "600595.SS",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "历史盈利波动大且曾戴帽，公司治理与财务需警惕。"
+   "ai_note": "中孚实业历史债务负担重，盈利波动大"
   },
   {
    "ticker": "600219.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "航空铝材与汽车板布局领先，产业链一体化完善。"
+   "ai_note": "南山铝业产业链完整，经营稳健"
   },
   {
    "ticker": "601898.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "央企煤炭龙头，长协煤占比高，业绩稳健。"
+   "ai_note": "中煤能源国企背景，分红稳定"
   },
   {
    "ticker": "600508.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中煤旗下优质资产，经营平稳，无显著异常。"
+   "ai_note": "大屯能源为央企子公司，运营规范"
   },
   {
    "ticker": "002192.SZ",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "锂矿周期底部震荡，核心矿山产能释放是关键。"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "融捷股份锂矿概念炒作痕迹明显，治理存疑"
   },
   {
    "ticker": "600490.SS",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "海外矿产纠纷频发且主业盈利能力差，治理堪忧。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "鹏欣资源历史并购争议多，治理风险突出"
   },
   {
    "ticker": "601225.SS",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "煤炭龙头高分红且投资收益丰厚，量化模型低估。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "陕煤股份为煤炭龙头，分红率高"
   },
   {
    "ticker": "601699.SS",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "喷吹煤龙头盈利能力强，分红慷慨，估值具吸引力。"
+   "ai_note": "潞安环能经营正常，月回调属正常波动"
   },
   {
    "ticker": "601899.SS",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "全球化矿业巨头铜金产量持续增长，量化低估其成长性。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "紫金矿业金铜双轮驱动，金价高位支撑"
   }
  ]
 }
