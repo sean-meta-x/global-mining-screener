@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-28T22:48Z",
+ "generated_at": "2026-12-29T23:19Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
   {
-   "ticker": "MRZL.V",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "微型稀土勘探商无新闻暴涨，疑似炒作拉升"
-  },
-  {
-   "ticker": "VIO.V",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "金价勘探股下跌无消息，或钻探失利或稀释"
-  },
-  {
-   "ticker": "LIFT.V",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "锂矿板块整体走弱，量化未捕捉行业逆风"
-  },
-  {
    "ticker": "MMY.V",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "Monument有历史治理和运营问题记录"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "稳健金矿生产商，动量良好，无明显风险"
   },
   {
    "ticker": "MJS.V",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "无明确催化或风险信号，暂维持中性"
+   "ai_note": "小型生产商表现平淡，缺乏催化剂"
   },
   {
    "ticker": "THX.V",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "塞拉利昂产区有地缘风险但基本面尚可"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "产量增长驱动强势表现，基本面扎实"
   },
   {
    "ticker": "SBI.TO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "巴西小型生产商运营稳定但规模有限"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "高评分下逆势下跌，可能存在运营隐患"
   },
   {
    "ticker": "STGO.TO",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "蒙古国政策风险高，量化未计入管辖权重"
+   "ai_adjust": -3,
+   "ai_note": "评分与走势背离，需关注产量指引下调风险"
   },
   {
-   "ticker": "V.V",
-   "ai_view": "caution",
+   "ticker": "SAM.TO",
+   "ai_view": "red_flag",
    "ai_adjust": -5,
-   "ai_note": "微型铀矿股无新闻暴涨36%，典型炒作特征"
+   "ai_note": "市值极小且暴跌，流动性与运营风险极高"
   },
   {
    "ticker": "IBAT.V",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "一月暴跌42%，大概率钻探失败或大规模稀释"
-  },
-  {
-   "ticker": "STUD.V",
-   "ai_view": "red_flag",
    "ai_adjust": -7,
-   "ai_note": "暴跌26%且行业分类矛盾，存在严重数据或运营问题"
+   "ai_note": "月跌逾半无消息，极可能钻探失败或大幅稀释"
   },
   {
-   "ticker": "UTWO.V",
+   "ticker": "LIFT.V",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "微型铀矿股无新闻涨20%，疑似推广炒作"
+   "ai_adjust": -3,
+   "ai_note": "锂矿板块承压叠加个股大跌，警惕融资稀释"
+  },
+  {
+   "ticker": "VIO.V",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "小型勘探公司持续走弱，资金关注度低"
   },
   {
    "ticker": "IPT.V",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "墨西哥采矿政策趋紧，许可和社区风险上升"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "银矿生产商温和回调，暂无重大异常"
   },
   {
    "ticker": "CEXY.CN",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型铜矿勘探商持续下跌，无正面催化"
+   "ai_adjust": -2,
+   "ai_note": "微型铜矿勘探股，流动性差信息不透明"
   },
   {
    "ticker": "IRV.CN",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "微型金矿勘探商横盘，无明确信号"
-  },
-  {
-   "ticker": "SAM.TO",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "生产商市值仅2500万异常偏低，历史有治理问题"
-  },
-  {
-   "ticker": "AFM.V",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "刚果金产区风险已知，基本面为合法中型生产商"
-  },
-  {
-   "ticker": "LAB.V",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "微型金矿勘探商无波动，无明确信号"
+   "ai_adjust": -2,
+   "ai_note": "微型金矿勘探股，市值过低存在推广嫌疑"
   },
   {
    "ticker": "APM.TO",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "玻利维亚政策风险高，政府干预矿业历史"
+   "ai_note": "玻利维亚政治风险被量化模型低估"
   },
   {
    "ticker": "MANU.V",
+   "ai_view": "red_flag",
+   "ai_adjust": -4,
+   "ai_note": "公司名称含铀却归类金矿，分类混乱疑为推广"
+  },
+  {
+   "ticker": "AFM.V",
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "锡矿龙头强势上涨，基本面与动量共振"
+  },
+  {
+   "ticker": "LAB.V",
    "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "微型勘探股短期大涨无消息支撑，警惕炒作"
+  },
+  {
+   "ticker": "FTUR.V",
+   "ai_view": "red_flag",
    "ai_adjust": -5,
-   "ai_note": "微型铀矿股分类矛盾且无新闻暴涨，炒作嫌疑大"
+   "ai_note": "公司名称与分类严重不符且暴跌，高度可疑"
+  },
+  {
+   "ticker": "TK.V",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "跌幅超两成无消息，可能存在未披露利空"
+  },
+  {
+   "ticker": "FVI.TO",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "大型银金矿商走势平稳，估值合理"
+  },
+  {
+   "ticker": "JUGR.V",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "小型勘探股温和上涨，暂无突出亮点"
   }
  ]
 }
