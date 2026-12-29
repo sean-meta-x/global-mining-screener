@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-28T22:03Z",
+ "generated_at": "2026-12-29T22:12Z",
  "model": "qwen3.7-plus",
  "market": "za",
  "items": [
   {
    "ticker": "MRF.JO",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "小盘铬矿企，财务与治理风险高，量化易忽视其债务隐患。"
+   "ai_adjust": -3,
+   "ai_note": "流动性差且运营效率低，小盘股易受资金面冲击。"
   },
   {
    "ticker": "KIO.JO",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "受中国地产需求疲软拖累，量化未充分计入铁矿宏观逆风。"
+   "ai_adjust": 0,
+   "ai_note": "基本面稳健但高度依赖中国钢铁需求，缺乏短期催化剂。"
   },
   {
    "ticker": "APH.JO",
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "刚果金政策与社区风险高，单一矿山依赖度过大。"
+  },
+  {
+   "ticker": "ARI.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "锡矿基本面尚可，但价格波动大且流动性一般，维持中性。"
+   "ai_note": "管理层优秀且资产多元，但铂族金属价格疲软拖累估值。"
   },
   {
    "ticker": "THA.JO",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "成本控制尚可，但铂族金属敞口大，受宏观周期压制。"
+  },
+  {
+   "ticker": "IMP.JO",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "铂族金属价格暴跌，公司利润承压，量化模型滞后于现货市场。"
+   "ai_adjust": -3,
+   "ai_note": "历史成本超支严重，转型重组仍需时间验证。"
+  },
+  {
+   "ticker": "EXX.JO",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "煤炭资产现金流好但面临长期ESG撤资与融资风险。"
   },
   {
    "ticker": "SSW.JO",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "铂业持续亏损且债务高企，正被迫重组资产，存在严重财务风险。"
-  },
-  {
-   "ticker": "JBL.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "历史上有过度宣传与股权稀释前科，公司治理存疑，需大幅下调。"
-  },
-  {
-   "ticker": "IMP.JO",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "纯铂族金属敞口大，在钯铑价格崩盘下盈利大幅缩水，建议谨慎。"
-  },
-  {
-   "ticker": "ARI.JO",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "业务多元但铂业拖累明显，且受南非电力与劳工问题困扰。"
+   "ai_note": "管理层频繁更迭且资本配置差，历史稀释与高成本是硬伤。"
   },
   {
    "ticker": "PAN.JO",
    "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "金价历史新高利好黄金业务，成本控制较好，具备上涨动能。"
-  },
-  {
-   "ticker": "EXX.JO",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "煤炭现金流虽好，但面临长期ESG融资限制与能源转型风险。"
+   "ai_adjust": 3,
+   "ai_note": "尾矿回收项目提供低成本增长，管理层资本配置理性。"
   },
   {
    "ticker": "HAR.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "金价上涨受益，但南非本土矿山成本高企、运营风险较大。"
+   "ai_note": "深井金矿运营难度大，近期改善但长期成本压力犹存。"
   },
   {
-   "ticker": "GFI.JO",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "资产全球分散，降低了南非本土运营风险，金价上涨弹性佳。"
+   "ticker": "JBL.JO",
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "业务模式偏向营销与概念，实际冶炼产能与盈利兑现存疑。"
+  },
+  {
+   "ticker": "ANG.JO",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "全球资产组合优化中，但新管理层战略执行仍需观察。"
   },
   {
    "ticker": "VAL.JO",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "从Impala分拆的纯铂企，在铂价下行周期中缺乏抗风险能力。"
+   "ai_adjust": -7,
+   "ai_note": "剥离后债务沉重且面临严重限电，铂价低迷下现金流堪忧。"
   },
   {
-   "ticker": "ANG.JO",
+   "ticker": "DRD.JO",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "尾矿业务利润率极低，对金价和运营成本波动极其敏感。"
+  },
+  {
+   "ticker": "GFI.JO",
    "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "全球化布局降低了南非风险，充分受益于金价上涨周期。"
+   "ai_adjust": 4,
+   "ai_note": "全球化布局分散了南非风险，产量增长路径清晰且成本可控。"
+  },
+  {
+   "ticker": "NPH.JO",
+   "ai_view": "bullish",
+   "ai_adjust": 5,
+   "ai_note": "南非成本最低的铂矿之一，管理层执行力强，抗周期能力优。"
   },
   {
    "ticker": "TGA.JO",
    "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "纯动力煤标的，虽股息高但面临极端ESG排斥与终端衰退风险。"
-  },
-  {
-   "ticker": "DRD.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "尾矿回收黄金，成本与金价挂钩，表现平稳但缺乏爆发力。"
-  },
-  {
-   "ticker": "NPH.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "优质地下铂矿，但无法抵御铂族金属价格大幅下跌的系统性风险。"
+   "ai_note": "纯动力煤资产面临机构强制抛售，长期再融资风险极高。"
   },
   {
    "ticker": "ORN.JO",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "铜矿开发商，项目处于早期，面临极高的融资与执行风险。"
-  },
-  {
-   "ticker": "BHG.JO",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "全球矿业巨头，铜业务强劲，JSE上市仅为次要流动性补充。"
+   "ai_adjust": -8,
+   "ai_note": "处于开发早期，资金缺口大且面临复杂的环评与社区许可风险。"
   },
   {
    "ticker": "S32.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "锰矿业务曾受扰，整体资产分散，缺乏明确单一催化剂。"
+   "ai_note": "资产组合复杂且锰矿价格波动大，需关注非核心资产剥离进度。"
+  },
+  {
+   "ticker": "BHG.JO",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "巨头基本面无可挑剔，但体量庞大导致股价弹性不足。"
   }
  ]
 }
