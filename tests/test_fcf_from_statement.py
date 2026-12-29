@@ -122,3 +122,108 @@ def test_no_fx_rate_for_the_statement_currency_means_missing(monkeypatch):
     monkeypatch.setattr(fetcher.time, "sleep", lambda s: None)
     out = fetcher._fetch_info_batch(["X"])
     assert out["X"]["freeCashflow"] is None and "currency" in out["X"]["fcfBasis"]
+
+
+# ── fcf_fill (2026-12-29): the statement's own FreeCashFlow series as a same-period fallback ─────────────────────
+
+
+def test_bvn_like_ttm_without_ocf_uses_the_statement_fcf_of_that_period():
+    s = _s(trailingCapitalExpenditure=[("2024-12-31", -337.7), ("2026-09-30", -514.0)],
+           trailingFreeCashFlow=[("2024-12-31", 148.3), ("2026-09-30", 858.9)],
+           annualFreeCashFlow=[("2025-12-31", 104.3)], annualCapitalExpenditure=[("2025-12-31", -473.0)])
+    assert fetcher.statement_fcf(s, TODAY) == (858.9, "ttm 2026-09-30 statement-fcf")
+
+
+def test_nrp_like_fcf_equal_to_ocf_without_capex_is_accepted():
+    s = _s(trailingOperatingCashFlow=[("2026-09-30", 162.7)], trailingFreeCashFlow=[("2026-09-30", 162.7)])
+    assert fetcher.statement_fcf(s, TODAY) == (162.7, "ttm 2026-09-30 statement-fcf")
+
+
+def test_lar_like_newer_ttm_fcf_beats_a_stale_pair_and_the_fiscal_year():
+    s = _s(trailingOperatingCashFlow=[("2022-09-30", -67.4), ("2026-09-30", -24.8)],
+           trailingCapitalExpenditure=[("2022-09-30", -6.4)],
+           trailingFreeCashFlow=[("2022-09-30", -73.8), ("2026-09-30", -25.1)],
+           annualOperatingCashFlow=[("2025-12-31", -30.0)], annualCapitalExpenditure=[("2025-12-31", -0.2)])
+    assert fetcher.statement_fcf(s, TODAY) == (-25.1, "ttm 2026-09-30 statement-fcf")
+
+
+def test_a_pair_wins_over_the_fcf_series_in_the_same_period():
+    s = _s(trailingOperatingCashFlow=[("2026-09-30", 100.0)], trailingCapitalExpenditure=[("2026-09-30", -30.0)],
+           trailingFreeCashFlow=[("2026-09-30", 65.0)])
+    assert fetcher.statement_fcf(s, TODAY) == (70.0, "ttm 2026-09-30")
+
+
+def test_a_statement_fcf_above_the_same_period_ocf_is_rejected_and_the_next_basis_is_tried():
+    s = _s(trailingOperatingCashFlow=[("2026-09-30", 100.0)], trailingFreeCashFlow=[("2026-09-30", 120.0)],
+           annualOperatingCashFlow=[("2025-12-31", 80.0)], annualCapitalExpenditure=[("2025-12-31", -20.0)])
+    assert fetcher.statement_fcf(s, TODAY) == (60.0, "fy 2025-12-31")
+    only = _s(trailingOperatingCashFlow=[("2026-09-30", 100.0)], trailingFreeCashFlow=[("2026-09-30", 120.0)])
+    assert fetcher.statement_fcf(only, TODAY)[0] is None
+
+
+def test_a_stale_statement_fcf_is_not_used():
+    s = _s(trailingFreeCashFlow=[("2024-12-31", 148.3)])
+    assert fetcher.statement_fcf(s, TODAY)[0] is None
+
+
+def test_quarters_mix_pairs_and_statement_fcf_per_quarter():
+    q = ["2025-12-31", "2026-03-31", "2026-06-30", "2026-09-30"]
+    s = _s(quarterlyOperatingCashFlow=[(d, 100.0) for d in q[1:]], quarterlyCapitalExpenditure=[(d, -30.0) for d in q[1:]],
+           quarterlyFreeCashFlow=[(q[0], 50.0)])
+    assert fetcher.statement_fcf(s, TODAY) == (260.0, "4q 2026-09-30 statement-fcf x1")   # 50 + 3 × 70
+
+
+def test_aloy_like_gap_stays_missing_even_with_fcf_series():
+    s = _s(quarterlyOperatingCashFlow=[("2025-06-30", -0.3), ("2025-09-30", -1.9), ("2026-03-31", -10.6),
+                                       ("2026-06-30", -7.2), ("2026-09-30", -5.7)],
+           quarterlyCapitalExpenditure=[("2025-09-30", -0.04), ("2026-03-31", -0.002), ("2026-06-30", -8.4),
+                                        ("2026-09-30", -0.46)],
+           quarterlyFreeCashFlow=[("2025-06-30", -0.4), ("2025-09-30", -2.0), ("2026-03-31", -10.6),
+                                  ("2026-06-30", -15.6), ("2026-09-30", -6.2)])
+    assert fetcher.statement_fcf(s, TODAY)[0] is None
+
+
+def test_the_three_fcf_series_come_in_the_same_single_request(monkeypatch):
+    from data import yahoo_client as yc
+    calls = []
+
+    class R:
+        status_code = 200
+
+        def json(self):
+            return {"timeseries": {"result": [
+                {"meta": {"type": ["trailingFreeCashFlow"]},
+                 "trailingFreeCashFlow": [{"asOfDate": "2026-09-30", "currencyCode": "USD", "reportedValue": {"raw": 5.0}}]}]}}
+
+    class Sess:
+        def get(self, url, timeout=None):
+            calls.append(url)
+            return R()
+
+    monkeypatch.setattr(yc, "_session", lambda: Sess())
+    out = yc.get_cashflow_series("X")
+    assert len(calls) == 1
+    for t in ("trailingFreeCashFlow", "quarterlyFreeCashFlow", "annualFreeCashFlow", "trailingOperatingCashFlow"):
+        assert t in calls[0]
+    assert out["trailingFreeCashFlow"] == [("2026-09-30", 5.0)] and out["currency"] == "USD"
+
+
+def test_the_refresh_reports_the_missing_share_and_warns_when_it_is_high(caplog):
+    low = {f"T{i}": {"fcfBasis": "ttm 2026-09-30"} for i in range(9)} | {"M": {"fcfBasis": "missing: x"}, "E": {}}
+    n_miss, n, share, warn = fetcher.fcf_missing_summary(low)
+    assert (n_miss, n, warn) == (1, 10, False) and share == pytest.approx(0.1)          # {} (no info) is not counted
+    high = {f"M{i}": {"fcfBasis": "missing: x"} for i in range(8)} | {"T": {"fcfBasis": "fy 2025-12-31"}}
+    with caplog.at_level("WARNING"):
+        assert fetcher.fcf_missing_summary(high)[3] is True
+    assert any("free cash flow missing" in r.getMessage() for r in caplog.records if r.levelname == "WARNING")
+
+
+def test_the_batch_fetch_calls_the_missing_share_summary(monkeypatch):
+    seen = []
+    monkeypatch.setattr(fetcher, "get_info", lambda tk: dict(operatingCashflow=1.0, currency="USD", financialCurrency="USD"))
+    monkeypatch.setattr(fetcher, "get_cashflow_series", lambda tk: _s())
+    monkeypatch.setattr(fetcher, "fcf_missing_summary", lambda res: seen.append(len(res)) or (0, 0, 0.0, False))
+    monkeypatch.setattr(fetcher, "FETCH_DELAY", 0)
+    monkeypatch.setattr(fetcher.time, "sleep", lambda s: None)
+    fetcher._fetch_info_batch(["A", "B"])
+    assert seen == [2]

@@ -114,14 +114,16 @@ CASHFLOW_TYPES = (
     "trailingOperatingCashFlow", "trailingCapitalExpenditure",
     "quarterlyOperatingCashFlow", "quarterlyCapitalExpenditure",
     "annualOperatingCashFlow", "annualCapitalExpenditure",
+    "trailingFreeCashFlow", "quarterlyFreeCashFlow", "annualFreeCashFlow",   # the statement's own FCF (not quoteSummary)
 )
 
 
 def get_cashflow_series(symbol: str, retries: int = 3) -> dict:
-    """Operating cash flow and capital expenditure from Yahoo's fundamentals-timeseries cash-flow statement.
+    """Operating cash flow, capital expenditure and free cash flow from Yahoo's fundamentals-timeseries cash-flow
+    statement.
 
     Returns {type: [(asOfDate 'YYYY-MM-DD', value), ...] ascending, ..., "currency": code or None}; {} on failure.
-    One request per symbol (all six series at once)."""
+    One request per symbol (all nine series at once)."""
     s = _session()
     url = (
         f"https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/{symbol}"

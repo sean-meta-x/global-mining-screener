@@ -277,41 +277,76 @@ _QUARTER_GAP_DAYS = (80, 100)       # consecutive quarter-ends are about 91 days
 _ANNUAL_MAX_AGE_DAYS = 548          # a fiscal-year figure older than about 18 months is too stale to use
 
 
-def _aligned(series: dict, prefix: str) -> list[tuple[str, float, float]]:
-    """[(asOfDate, ocf, capex)] for the dates where both series of one period type have a value, ascending."""
+FCF_MISSING_WARN_SHARE = 0.5       # a refresh with more names than this missing free cash flow is flagged
+
+
+def _period_values(series: dict, prefix: str) -> list[tuple[str, float, bool]]:
+    """[(asOfDate, fcf, from_fcf_series)] for one period type, ascending.
+
+    A date where OCF and capex pair gives OCF − |capex|. Otherwise the statement's own FreeCashFlow for that date is
+    used, unless OCF for that date exists and is smaller (OCF − capex can never exceed OCF): that value is rejected."""
     ocf = dict(series.get(f"{prefix}OperatingCashFlow") or [])
     cap = dict(series.get(f"{prefix}CapitalExpenditure") or [])
-    return [(d, ocf[d], cap[d]) for d in sorted(set(ocf) & set(cap))]
+    fcf = dict(series.get(f"{prefix}FreeCashFlow") or [])
+    out = []
+    for d in sorted(set(ocf) | set(cap) | set(fcf)):
+        if d in ocf and d in cap:
+            out.append((d, ocf[d] - abs(cap[d]), False))
+        elif d in fcf and not (d in ocf and fcf[d] > ocf[d]):
+            out.append((d, fcf[d], True))
+    return out
 
 
 def statement_fcf(series: dict, today) -> tuple[float | None, str]:
     """Free cash flow = operating cash flow − |capital expenditure|, both from the same cash-flow statement period.
 
-    Yahoo's financialData.freeCashflow is computed on a different basis and can exceed operatingCashflow, which
-    OCF − capex never can; it is not used. Order: trailing (TTM) OCF and capex with the same asOfDate; else the four
-    latest consecutive quarters that have both, summed; else the latest fiscal year that has both. A basis whose period
-    ends more than about 18 months before *today* is skipped and the next one tried. Capex counts as an outflow
-    whatever its sign in the data. Returns (fcf, basis) or (None, why)."""
+    Yahoo's quoteSummary financialData.freeCashflow is computed on a different basis and can exceed operatingCashflow,
+    which OCF − capex never can; it is never used. Order: the latest TTM period; else the four latest consecutive
+    quarters, summed; else the latest fiscal year. Within each, a period where OCF and capex do not pair uses the
+    statement's own FreeCashFlow series for that same period (see _period_values). A basis whose period ends more than
+    about 18 months before *today* is skipped and the next one tried. Capex counts as an outflow whatever its sign.
+    Returns (fcf, basis) or (None, why); a basis that used the FreeCashFlow series says "statement-fcf"."""
     import datetime as _dt
 
     def fresh(d):
         return (today - _dt.date.fromisoformat(d)).days <= _ANNUAL_MAX_AGE_DAYS
-    ttm = _aligned(series, "trailing")
+
+    def tag(used):
+        return " statement-fcf" if used else ""
+    ttm = _period_values(series, "trailing")
     if ttm and fresh(ttm[-1][0]):
-        d, o, c = ttm[-1]
-        return o - abs(c), f"ttm {d}"
-    q = _aligned(series, "quarterly")
+        d, v, used = ttm[-1]
+        return v, f"ttm {d}{tag(used)}"
+    q = _period_values(series, "quarterly")
     if len(q) >= 4 and fresh(q[-1][0]):
         last4 = q[-4:]
         days = [_dt.date.fromisoformat(d) for d, _, _ in last4]
         gaps = [(b - a).days for a, b in zip(days, days[1:])]
         if all(_QUARTER_GAP_DAYS[0] <= g <= _QUARTER_GAP_DAYS[1] for g in gaps):
-            return sum(o for _, o, _ in last4) - sum(abs(c) for _, _, c in last4), f"4q {last4[-1][0]}"
-    fy = _aligned(series, "annual")
+            n = sum(1 for _, _, used in last4 if used)
+            return sum(v for _, v, _ in last4), f"4q {last4[-1][0]}" + (f"{tag(n)} x{n}" if n else "")
+    fy = _period_values(series, "annual")
     if fy and fresh(fy[-1][0]):
-        d, o, c = fy[-1]
-        return o - abs(c), f"fy {d}"
+        d, v, used = fy[-1]
+        return v, f"fy {d}{tag(used)}"
     return None, "missing: no aligned OCF and capex in the cash-flow statement"
+
+
+def fcf_missing_summary(results: dict[str, dict], warn_share: float = FCF_MISSING_WARN_SHARE):
+    """Share of fetched names (those with quoteSummary data) whose free cash flow is missing; logged every refresh,
+    and a warning above *warn_share* so a wholesale failure of the cash-flow statement endpoint is not silent."""
+    bases = [r["fcfBasis"] for r in results.values() if r and "fcfBasis" in r]
+    n, n_miss = len(bases), sum(1 for b in bases if b.startswith("missing"))
+    share = n_miss / n if n else 0.0
+    warn = n > 0 and share > warn_share
+    msg = f"[fcf] free cash flow missing for {n_miss}/{n} names ({share:.0%})"
+    if warn:
+        log.warning(f"{msg}: above {warn_share:.0%}, check the Yahoo cash-flow statement endpoint")
+        if os.environ.get("GITHUB_ACTIONS") == "true":
+            print(f"::warning title=free cash flow missing::{msg}, above {warn_share:.0%}", flush=True)
+    else:
+        log.info(msg)
+    return n_miss, n, share, warn
 
 
 def _fetch_info_batch(tickers: list[str]) -> dict[str, dict]:
@@ -339,6 +374,7 @@ def _fetch_info_batch(tickers: list[str]) -> dict[str, dict]:
             log.warning(f"[info] {tk}: no data")
             results[tk] = {}
         time.sleep(FETCH_DELAY)
+    fcf_missing_summary(results)
     return results
 
 
