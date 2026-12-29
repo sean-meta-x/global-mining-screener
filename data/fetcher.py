@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup
 import config
 import runtime_state                       # fix30 C
 from config import FETCH_DELAY
-from data.yahoo_client import get_info, get_price_history
+from data.yahoo_client import get_cashflow_series, get_info, get_price_history
 
 warnings.filterwarnings("ignore")
 log = logging.getLogger(__name__)
@@ -273,14 +273,61 @@ def _normalize_currency(info: dict) -> dict:
     return out
 
 
+_QUARTER_GAP_DAYS = (80, 100)       # consecutive quarter-ends are about 91 days apart
+_ANNUAL_MAX_AGE_DAYS = 548          # a fiscal-year figure older than about 18 months is too stale to use
+
+
+def _aligned(series: dict, prefix: str) -> list[tuple[str, float, float]]:
+    """[(asOfDate, ocf, capex)] for the dates where both series of one period type have a value, ascending."""
+    ocf = dict(series.get(f"{prefix}OperatingCashFlow") or [])
+    cap = dict(series.get(f"{prefix}CapitalExpenditure") or [])
+    return [(d, ocf[d], cap[d]) for d in sorted(set(ocf) & set(cap))]
+
+
+def statement_fcf(series: dict, today) -> tuple[float | None, str]:
+    """Free cash flow = operating cash flow − |capital expenditure|, both from the same cash-flow statement period.
+
+    Yahoo's financialData.freeCashflow is computed on a different basis and can exceed operatingCashflow, which
+    OCF − capex never can; it is not used. Order: trailing (TTM) OCF and capex with the same asOfDate; else the four
+    latest consecutive quarters that have both, summed; else the latest fiscal year that has both if not older than
+    about 18 months. Capex counts as an outflow whatever its sign in the data. Returns (fcf, basis) or (None, why)."""
+    import datetime as _dt
+    ttm = _aligned(series, "trailing")
+    if ttm:
+        d, o, c = ttm[-1]
+        return o - abs(c), f"ttm {d}"
+    q = _aligned(series, "quarterly")
+    if len(q) >= 4:
+        last4 = q[-4:]
+        days = [_dt.date.fromisoformat(d) for d, _, _ in last4]
+        gaps = [(b - a).days for a, b in zip(days, days[1:])]
+        if all(_QUARTER_GAP_DAYS[0] <= g <= _QUARTER_GAP_DAYS[1] for g in gaps):
+            return sum(o for _, o, _ in last4) - sum(abs(c) for _, _, c in last4), f"4q {last4[-1][0]}"
+    fy = _aligned(series, "annual")
+    if fy:
+        d, o, c = fy[-1]
+        if (today - _dt.date.fromisoformat(d)).days <= _ANNUAL_MAX_AGE_DAYS:
+            return o - abs(c), f"fy {d}"
+    return None, "missing: no aligned OCF and capex in the cash-flow statement"
+
+
 def _fetch_info_batch(tickers: list[str]) -> dict[str, dict]:
-    """Fetch quoteSummary info for each ticker, one at a time."""
+    """Fetch quoteSummary info for each ticker, one at a time, plus the cash-flow statement for free cash flow."""
+    import datetime as _dt
     results = {}
     for tk in tickers:
         info = get_info(tk)
         if info:
+            series = get_cashflow_series(tk)
+            time.sleep(FETCH_DELAY)
+            fcf, basis = statement_fcf(series, _dt.date.today())
+            stmt_cur, fin_cur = series.get("currency"), info.get("financialCurrency") or info.get("currency")
+            if fcf is not None and stmt_cur and fin_cur and stmt_cur != fin_cur:
+                fcf, basis = None, f"missing: statement currency {stmt_cur} differs from financialCurrency {fin_cur}"
+            info["freeCashflow"] = fcf          # in financialCurrency, so _normalize_currency converts it like OCF
             info = _normalize_currency(info)
             results[tk] = {k: info.get(k) for k in _INFO_FIELDS}
+            results[tk]["fcfBasis"] = basis
         else:
             log.warning(f"[info] {tk}: no data")
             results[tk] = {}
