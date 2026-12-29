@@ -110,6 +110,57 @@ def get_info(symbol: str, retries: int = 3) -> dict:
     return {}
 
 
+CASHFLOW_TYPES = (
+    "trailingOperatingCashFlow", "trailingCapitalExpenditure",
+    "quarterlyOperatingCashFlow", "quarterlyCapitalExpenditure",
+    "annualOperatingCashFlow", "annualCapitalExpenditure",
+    "trailingFreeCashFlow", "quarterlyFreeCashFlow", "annualFreeCashFlow",   # the statement's own FCF (not quoteSummary)
+)
+
+
+def get_cashflow_series(symbol: str, retries: int = 3) -> dict:
+    """Operating cash flow, capital expenditure and free cash flow from Yahoo's fundamentals-timeseries cash-flow
+    statement.
+
+    Returns {type: [(asOfDate 'YYYY-MM-DD', value), ...] ascending, ..., "currency": code or None}; {} on failure.
+    One request per symbol (all nine series at once)."""
+    s = _session()
+    url = (
+        f"https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/{symbol}"
+        f"?type={','.join(CASHFLOW_TYPES)}&period1=1577836800&period2={int(time.time())}&crumb={_CRUMB}"
+    )
+    for attempt in range(retries):
+        try:
+            r = s.get(url, timeout=20)
+            if r.status_code == 429:
+                wait = 5 * (attempt + 1)
+                log.warning(f"[{symbol}] timeseries 429 – sleeping {wait}s")
+                time.sleep(wait)
+                continue
+            if r.status_code != 200:
+                log.warning(f"[{symbol}] timeseries HTTP {r.status_code}")
+                return {}
+            out: dict = {"currency": None}
+            for item in (r.json().get("timeseries") or {}).get("result") or []:
+                kind = ((item.get("meta") or {}).get("type") or [None])[0]
+                if kind not in CASHFLOW_TYPES:
+                    continue
+                pts = []
+                for v in item.get(kind) or []:
+                    if not v:
+                        continue
+                    raw = (v.get("reportedValue") or {}).get("raw")
+                    if v.get("asOfDate") and isinstance(raw, (int, float)):
+                        pts.append((v["asOfDate"], float(raw)))
+                        out["currency"] = out["currency"] or v.get("currencyCode")
+                out[kind] = sorted(pts)
+            return out
+        except Exception as e:
+            log.warning(f"[{symbol}] timeseries attempt {attempt+1}: {e}")
+            time.sleep(2)
+    return {}
+
+
 def get_price_history(symbol: str, period: str = "1y") -> list[tuple[int, float]]:
     """
     Return [(unix_timestamp, close_price), …] sorted ascending, or [].

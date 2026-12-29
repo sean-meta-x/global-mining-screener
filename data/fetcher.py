@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup
 import config
 import runtime_state                       # fix30 C
 from config import FETCH_DELAY
-from data.yahoo_client import get_info, get_price_history
+from data.yahoo_client import get_cashflow_series, get_info, get_price_history
 
 warnings.filterwarnings("ignore")
 log = logging.getLogger(__name__)
@@ -273,18 +273,108 @@ def _normalize_currency(info: dict) -> dict:
     return out
 
 
+_QUARTER_GAP_DAYS = (80, 100)       # consecutive quarter-ends are about 91 days apart
+_ANNUAL_MAX_AGE_DAYS = 548          # a fiscal-year figure older than about 18 months is too stale to use
+
+
+FCF_MISSING_WARN_SHARE = 0.5       # a refresh with more names than this missing free cash flow is flagged
+
+
+def _period_values(series: dict, prefix: str) -> list[tuple[str, float, bool]]:
+    """[(asOfDate, fcf, from_fcf_series)] for one period type, ascending.
+
+    A date where OCF and capex pair gives OCF − |capex|. Otherwise the statement's own FreeCashFlow for that date is
+    used, unless OCF for that date exists and is smaller (OCF − capex can never exceed OCF): that value is rejected."""
+    ocf = dict(series.get(f"{prefix}OperatingCashFlow") or [])
+    cap = dict(series.get(f"{prefix}CapitalExpenditure") or [])
+    fcf = dict(series.get(f"{prefix}FreeCashFlow") or [])
+    out = []
+    for d in sorted(set(ocf) | set(cap) | set(fcf)):
+        if d in ocf and d in cap:
+            out.append((d, ocf[d] - abs(cap[d]), False))
+        elif d in fcf and not (d in ocf and fcf[d] > ocf[d]):
+            out.append((d, fcf[d], True))
+    return out
+
+
+def statement_fcf(series: dict, today) -> tuple[float | None, str]:
+    """Free cash flow = operating cash flow − |capital expenditure|, both from the same cash-flow statement period.
+
+    Yahoo's quoteSummary financialData.freeCashflow is computed on a different basis and can exceed operatingCashflow,
+    which OCF − capex never can; it is never used. Order: the latest TTM period; else the four latest consecutive
+    quarters, summed; else the latest fiscal year. Within each, a period where OCF and capex do not pair uses the
+    statement's own FreeCashFlow series for that same period (see _period_values). A basis whose period ends more than
+    about 18 months before *today* is skipped and the next one tried. Capex counts as an outflow whatever its sign.
+    Returns (fcf, basis) or (None, why); a basis that used the FreeCashFlow series says "statement-fcf"."""
+    import datetime as _dt
+
+    def fresh(d):
+        return (today - _dt.date.fromisoformat(d)).days <= _ANNUAL_MAX_AGE_DAYS
+
+    def tag(used):
+        return " statement-fcf" if used else ""
+    ttm = _period_values(series, "trailing")
+    if ttm and fresh(ttm[-1][0]):
+        d, v, used = ttm[-1]
+        return v, f"ttm {d}{tag(used)}"
+    q = _period_values(series, "quarterly")
+    if len(q) >= 4 and fresh(q[-1][0]):
+        last4 = q[-4:]
+        days = [_dt.date.fromisoformat(d) for d, _, _ in last4]
+        gaps = [(b - a).days for a, b in zip(days, days[1:])]
+        if all(_QUARTER_GAP_DAYS[0] <= g <= _QUARTER_GAP_DAYS[1] for g in gaps):
+            n = sum(1 for _, _, used in last4 if used)
+            return sum(v for _, v, _ in last4), f"4q {last4[-1][0]}" + (f"{tag(n)} x{n}" if n else "")
+    fy = _period_values(series, "annual")
+    if fy and fresh(fy[-1][0]):
+        d, v, used = fy[-1]
+        return v, f"fy {d}{tag(used)}"
+    return None, "missing: no aligned OCF and capex in the cash-flow statement"
+
+
+def fcf_missing_summary(results: dict[str, dict], warn_share: float = FCF_MISSING_WARN_SHARE):
+    """Share of fetched names (those with quoteSummary data) whose free cash flow is missing; logged every refresh,
+    and a warning above *warn_share* so a wholesale failure of the cash-flow statement endpoint is not silent."""
+    bases = [r["fcfBasis"] for r in results.values() if r and "fcfBasis" in r]
+    n, n_miss = len(bases), sum(1 for b in bases if b.startswith("missing"))
+    share = n_miss / n if n else 0.0
+    warn = n > 0 and share > warn_share
+    msg = f"[fcf] free cash flow missing for {n_miss}/{n} names ({share:.0%})"
+    if warn:
+        log.warning(f"{msg}: above {warn_share:.0%}, check the Yahoo cash-flow statement endpoint")
+        if os.environ.get("GITHUB_ACTIONS") == "true":
+            print(f"::warning title=free cash flow missing::{msg}, above {warn_share:.0%}", flush=True)
+    else:
+        log.info(msg)
+    return n_miss, n, share, warn
+
+
 def _fetch_info_batch(tickers: list[str]) -> dict[str, dict]:
-    """Fetch quoteSummary info for each ticker, one at a time."""
+    """Fetch quoteSummary info for each ticker, one at a time, plus the cash-flow statement for free cash flow."""
+    import datetime as _dt
     results = {}
     for tk in tickers:
         info = get_info(tk)
         if info:
+            series = get_cashflow_series(tk)
+            time.sleep(FETCH_DELAY)
+            fcf, basis = statement_fcf(series, _dt.date.today())
+            stmt_cur, fin_cur = series.get("currency"), info.get("financialCurrency") or info.get("currency")
+            if fcf is not None and stmt_cur and fin_cur and stmt_cur != fin_cur:
+                rate = _fx_rate(stmt_cur, fin_cur)          # same FX helper as the statement-field conversion
+                if rate:
+                    fcf, basis = fcf * rate, f"{basis} {stmt_cur}→{fin_cur}"
+                else:
+                    fcf, basis = None, f"missing: no FX rate for statement currency {stmt_cur} → {fin_cur}"
+            info["freeCashflow"] = fcf          # in financialCurrency, so _normalize_currency converts it like OCF
             info = _normalize_currency(info)
             results[tk] = {k: info.get(k) for k in _INFO_FIELDS}
+            results[tk]["fcfBasis"] = basis
         else:
             log.warning(f"[info] {tk}: no data")
             results[tk] = {}
         time.sleep(FETCH_DELAY)
+    fcf_missing_summary(results)
     return results
 
 
