@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:13Z",
+ "generated_at": "2026-12-29T22:26Z",
  "model": "qwen3.7-plus",
  "market": "hk",
  "items": [
@@ -7,127 +7,121 @@
    "ticker": "1712.HK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "澳洲金矿生产商，基本面稳健，无明显隐患。"
+   "ai_note": "澳洲金矿运营稳定，产量持续，无明显风险。"
+  },
+  {
+   "ticker": "0433.HK",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "市值极小且历史治理存疑，流动性风险高。"
   },
   {
    "ticker": "2489.HK",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "次新股上市时间短，业绩持续性待验证。"
+   "ai_adjust": 0,
+   "ai_note": "次新金矿股，基本面尚可但需观察运营持续性。"
   },
   {
    "ticker": "1229.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "市值仅八千万，壳股特征明显，治理风险极高。"
-  },
-  {
-   "ticker": "0433.HK",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "历史治理劣迹斑斑，信息披露质量存疑。"
+   "ai_adjust": -7,
+   "ai_note": "市值不足一亿港元，极度微型股，操纵与治理风险极高。"
   },
   {
    "ticker": "9696.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "SQM收购遗留债务沉重，锂价低迷加剧压力。"
-  },
-  {
-   "ticker": "2600.HK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "央企铝业龙头，经营稳定但缺乏弹性。"
-  },
-  {
-   "ticker": "1229.HK",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "市值仅八千万，壳股特征明显，治理风险极高。"
+   "ai_adjust": -4,
+   "ai_note": "锂价低迷叠加历史高负债，去杠杆进程仍需验证。"
   },
   {
    "ticker": "1208.HK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "秘鲁Las Bambas社区堵路频发，生产中断风险高。"
+   "ai_adjust": -3,
+   "ai_note": "秘鲁Las Bambas社区冲突频发，停产风险量化模型难捕捉。"
+  },
+  {
+   "ticker": "2600.HK",
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "国企铝业龙头，估值合理但铝价承压，缺乏催化。"
   },
   {
    "ticker": "1258.HK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "赞比亚铜矿运营平稳，暂无重大风险。"
+   "ai_adjust": -1,
+   "ai_note": "赞比亚铜矿运营平稳，但地缘与汇率风险需关注。"
   },
   {
    "ticker": "3636.HK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "小市值铜企，近月跌逾一成，流动性堪忧。"
+   "ai_adjust": -5,
+   "ai_note": "月跌近两成，次新股抛压或隐含未披露的运营问题。"
+  },
+  {
+   "ticker": "1378.HK",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "历史上关联交易与财务质疑较多，治理折价应计入。"
   },
   {
    "ticker": "0621.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "勘探阶段金矿公司，历史上有炒作前科。"
+   "ai_adjust": -6,
+   "ai_note": "纯勘探阶段无产量，市值小且股价大跌，风险极高。"
   },
   {
-   "ticker": "1378.HK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "全球铝业龙头，基本面扎实，估值合理。"
+   "ticker": "0975.HK",
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "曾经历债务重组，蒙古国别风险与政策不确定性犹存。"
+  },
+  {
+   "ticker": "8203.HK",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "市值仅四千六百万，曾停牌，壳股特征明显，远离。"
   },
   {
    "ticker": "2099.HK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "金矿生产正常，金价高位支撑业绩。"
-  },
-  {
-   "ticker": "1898.HK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "央企煤炭龙头，高股息防御属性强。"
-  },
-  {
-   "ticker": "2302.HK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "小市值铀矿股，历史治理问题较多。"
-  },
-  {
-   "ticker": "1029.HK",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "深陷债务危机，多次配股稀释严重。"
-  },
-  {
-   "ticker": "2610.HK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "关联交易频繁，公司治理透明度不足。"
-  },
-  {
-   "ticker": "3833.HK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "小市值镍企，治理记录一般，需警惕。"
-  },
-  {
-   "ticker": "0276.HK",
-   "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "市值不足一亿，屡遭炒作，项目多失败。"
+   "ai_note": "中金集团背景，金矿资产优质，估值合理无重大瑕疵。"
   },
   {
    "ticker": "1091.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "锰价走弱叠加单月暴跌近一成，基本面承压。"
+   "ai_adjust": -4,
+   "ai_note": "月跌超16%，锰价疲软叠加小市值，下行风险未充分反映。"
   },
   {
-   "ticker": "2362.HK",
+   "ticker": "1898.HK",
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "大型央企煤企，高股息且月涨近一成，基本面扎实。"
+  },
+  {
+   "ticker": "2302.HK",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "铀矿小盘股，非洲运营历史治理不佳，流动性差。"
+  },
+  {
+   "ticker": "1029.HK",
    "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "曾有严重财务困境与稀释历史，俄罗斯资产地缘风险高。"
+  },
+  {
+   "ticker": "0639.HK",
+   "ai_view": "neutral",
+   "ai_adjust": 1,
+   "ai_note": "首钢旗下焦煤龙头，运营稳健，股息率尚可。"
+  },
+  {
+   "ticker": "3858.HK",
+   "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "小盘镍股单月暴涨44%，疑似资金操纵。"
+   "ai_note": "月跌超15%，次新钨矿股需警惕解禁抛压或基本面隐忧。"
   }
  ]
 }
