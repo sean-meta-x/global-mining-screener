@@ -289,25 +289,28 @@ def statement_fcf(series: dict, today) -> tuple[float | None, str]:
 
     Yahoo's financialData.freeCashflow is computed on a different basis and can exceed operatingCashflow, which
     OCF − capex never can; it is not used. Order: trailing (TTM) OCF and capex with the same asOfDate; else the four
-    latest consecutive quarters that have both, summed; else the latest fiscal year that has both if not older than
-    about 18 months. Capex counts as an outflow whatever its sign in the data. Returns (fcf, basis) or (None, why)."""
+    latest consecutive quarters that have both, summed; else the latest fiscal year that has both. A basis whose period
+    ends more than about 18 months before *today* is skipped and the next one tried. Capex counts as an outflow
+    whatever its sign in the data. Returns (fcf, basis) or (None, why)."""
     import datetime as _dt
+
+    def fresh(d):
+        return (today - _dt.date.fromisoformat(d)).days <= _ANNUAL_MAX_AGE_DAYS
     ttm = _aligned(series, "trailing")
-    if ttm:
+    if ttm and fresh(ttm[-1][0]):
         d, o, c = ttm[-1]
         return o - abs(c), f"ttm {d}"
     q = _aligned(series, "quarterly")
-    if len(q) >= 4:
+    if len(q) >= 4 and fresh(q[-1][0]):
         last4 = q[-4:]
         days = [_dt.date.fromisoformat(d) for d, _, _ in last4]
         gaps = [(b - a).days for a, b in zip(days, days[1:])]
         if all(_QUARTER_GAP_DAYS[0] <= g <= _QUARTER_GAP_DAYS[1] for g in gaps):
             return sum(o for _, o, _ in last4) - sum(abs(c) for _, _, c in last4), f"4q {last4[-1][0]}"
     fy = _aligned(series, "annual")
-    if fy:
+    if fy and fresh(fy[-1][0]):
         d, o, c = fy[-1]
-        if (today - _dt.date.fromisoformat(d)).days <= _ANNUAL_MAX_AGE_DAYS:
-            return o - abs(c), f"fy {d}"
+        return o - abs(c), f"fy {d}"
     return None, "missing: no aligned OCF and capex in the cash-flow statement"
 
 
@@ -323,7 +326,11 @@ def _fetch_info_batch(tickers: list[str]) -> dict[str, dict]:
             fcf, basis = statement_fcf(series, _dt.date.today())
             stmt_cur, fin_cur = series.get("currency"), info.get("financialCurrency") or info.get("currency")
             if fcf is not None and stmt_cur and fin_cur and stmt_cur != fin_cur:
-                fcf, basis = None, f"missing: statement currency {stmt_cur} differs from financialCurrency {fin_cur}"
+                rate = _fx_rate(stmt_cur, fin_cur)          # same FX helper as the statement-field conversion
+                if rate:
+                    fcf, basis = fcf * rate, f"{basis} {stmt_cur}→{fin_cur}"
+                else:
+                    fcf, basis = None, f"missing: no FX rate for statement currency {stmt_cur} → {fin_cur}"
             info["freeCashflow"] = fcf          # in financialCurrency, so _normalize_currency converts it like OCF
             info = _normalize_currency(info)
             results[tk] = {k: info.get(k) for k in _INFO_FIELDS}

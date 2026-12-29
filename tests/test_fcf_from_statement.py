@@ -5,9 +5,11 @@ and can be larger than it (e.g. ALOY: OCF -26.3M, "FCF" +72.1M), which is imposs
 takes both inputs from Yahoo's fundamentals-timeseries cash-flow statement and computes FCF itself, in this order:
   1. trailing (TTM) OCF and capex with the same asOfDate;
   2. else the four latest consecutive quarters that have both, summed;
-  3. else the latest fiscal year that has both, if it is not older than 18 months.
-Capex is an outflow whatever its sign in the data: FCF = OCF - |capex|. If none of these exist, or the statement
-currency differs from financialCurrency, free cash flow is missing (None); Yahoo's own freeCashflow is never used.
+  3. else the latest fiscal year that has both.
+Every basis must be no older than about 18 months (a TTM dated 2022 is skipped). A statement in another currency is
+converted to financialCurrency with the same FX helper; without a rate the value is missing.
+Capex is an outflow whatever its sign in the data: FCF = OCF - |capex|. If none of these exist, or no FX rate is
+available, free cash flow is missing (None); Yahoo's own freeCashflow is never used.
 No network: the Yahoo calls are replaced."""
 import datetime as dt
 
@@ -87,11 +89,35 @@ def test_the_batch_fetch_uses_the_statement_and_never_yahoos_freecashflow(monkey
     assert out["ALOY"]["fcfBasis"].startswith("missing") and out["BVN"]["fcfBasis"] == "ttm 2026-09-30"
 
 
-def test_a_statement_in_another_currency_is_treated_as_missing(monkeypatch):
+def test_a_stale_ttm_is_not_used_and_the_next_basis_is_tried():
+    s = _s(trailingOperatingCashFlow=[("2022-09-30", 100.0)], trailingCapitalExpenditure=[("2022-09-30", -10.0)],
+           annualOperatingCashFlow=[("2025-12-31", 80.0)], annualCapitalExpenditure=[("2025-12-31", -20.0)])
+    assert fetcher.statement_fcf(s, TODAY) == (60.0, "fy 2025-12-31")              # LAR-like: TTM dated 2022
+    only_old = _s(trailingOperatingCashFlow=[("2022-09-30", 100.0)], trailingCapitalExpenditure=[("2022-09-30", -10.0)])
+    assert fetcher.statement_fcf(only_old, TODAY)[0] is None
+    old_q = ["2024-03-31", "2024-06-30", "2024-09-30", "2024-12-31"]
+    stale = _s(quarterlyOperatingCashFlow=[(d, 10.0) for d in old_q], quarterlyCapitalExpenditure=[(d, -1.0) for d in old_q])
+    assert fetcher.statement_fcf(stale, TODAY)[0] is None
+
+
+def test_a_statement_in_another_currency_is_converted_to_the_financial_currency(monkeypatch):
+    s = _s(trailingOperatingCashFlow=[("2026-09-30", 100.0)], trailingCapitalExpenditure=[("2026-09-30", -10.0)],
+           currency="AUD")
+    monkeypatch.setattr(fetcher, "get_info", lambda tk: dict(freeCashflow=5.0, currency="USD", financialCurrency="USD"))
+    monkeypatch.setattr(fetcher, "get_cashflow_series", lambda tk: s)
+    monkeypatch.setattr(fetcher, "_fx_rate", lambda a, b: 0.65 if (a, b) == ("AUD", "USD") else None)
+    monkeypatch.setattr(fetcher, "FETCH_DELAY", 0)
+    monkeypatch.setattr(fetcher.time, "sleep", lambda s: None)
+    out = fetcher._fetch_info_batch(["X"])
+    assert out["X"]["freeCashflow"] == pytest.approx(90.0 * 0.65) and "AUD→USD" in out["X"]["fcfBasis"]
+
+
+def test_no_fx_rate_for_the_statement_currency_means_missing(monkeypatch):
     s = _s(trailingOperatingCashFlow=[("2026-09-30", 100.0)], trailingCapitalExpenditure=[("2026-09-30", -10.0)],
            currency="CAD")
     monkeypatch.setattr(fetcher, "get_info", lambda tk: dict(freeCashflow=5.0, currency="USD", financialCurrency="USD"))
     monkeypatch.setattr(fetcher, "get_cashflow_series", lambda tk: s)
+    monkeypatch.setattr(fetcher, "_fx_rate", lambda a, b: None)
     monkeypatch.setattr(fetcher, "FETCH_DELAY", 0)
     monkeypatch.setattr(fetcher.time, "sleep", lambda s: None)
     out = fetcher._fetch_info_batch(["X"])
