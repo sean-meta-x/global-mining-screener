@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T22:26Z",
+ "generated_at": "2026-12-30T22:26Z",
  "model": "qwen3.7-plus",
  "market": "hk",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "1712.HK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "澳洲金矿运营稳定，产量持续，无明显风险。"
+   "ai_note": "澳洲小型金矿商，运营稳定无重大治理隐患，量化评分合理反映基本面。"
   },
   {
    "ticker": "0433.HK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "市值极小且历史治理存疑，流动性风险高。"
+   "ai_note": "历史上存在关联交易及治理争议，小市值钼矿商流动性风险需警惕。"
   },
   {
    "ticker": "2489.HK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "次新金矿股，基本面尚可但需观察运营持续性。"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "次新股上市以来持续走弱，近月跌幅近一成，需关注解禁及资金面压力。"
   },
   {
    "ticker": "1229.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "市值不足一亿港元，极度微型股，操纵与治理风险极高。"
+   "ai_adjust": -5,
+   "ai_note": "市值不足八千万，壳股特征明显，历史治理记录差，流动性极弱。"
   },
   {
    "ticker": "9696.HK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "锂价低迷叠加历史高负债，去杠杆进程仍需验证。"
+   "ai_adjust": -3,
+   "ai_note": "天齐因收购SQM背负高额债务，锂价下行周期中财务杠杆风险突出。"
   },
   {
    "ticker": "1208.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "秘鲁Las Bambas社区冲突频发，停产风险量化模型难捕捉。"
+   "ai_adjust": -2,
+   "ai_note": "Las Bambas铜矿频繁遭遇社区封路干扰，产量持续性存在不确定性。"
   },
   {
    "ticker": "2600.HK",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "国企铝业龙头，估值合理但铝价承压，缺乏催化。"
+   "ai_note": "央企铝业龙头，基本面稳健但铝价承压，近月跌幅较大属行业周期波动。"
   },
   {
    "ticker": "1258.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "赞比亚铜矿运营平稳，但地缘与汇率风险需关注。"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "在赞比亚铜矿运营受当地政策及汇率波动影响，近月跌幅超9%需关注。"
   },
   {
    "ticker": "3636.HK",
-   "ai_view": "caution",
+   "ai_view": "red_flag",
    "ai_adjust": -5,
-   "ai_note": "月跌近两成，次新股抛压或隐含未披露的运营问题。"
+   "ai_note": "近月暴跌逾两成，次新铜矿商基本面存疑，需警惕潜在减持或业绩变脸。"
+  },
+  {
+   "ticker": "0621.HK",
+   "ai_view": "red_flag",
+   "ai_adjust": -4,
+   "ai_note": "长期滞留勘探阶段无实质产出，南非金矿项目推进缓慢，典型概念股。"
   },
   {
    "ticker": "1378.HK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "历史上关联交易与财务质疑较多，治理折价应计入。"
-  },
-  {
-   "ticker": "0621.HK",
-   "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "纯勘探阶段无产量，市值小且股价大跌，风险极高。"
+   "ai_note": "宏桥曾有财务造假前科，虽已整改但治理折价长期存在，需保持警惕。"
   },
   {
    "ticker": "0975.HK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "曾经历债务重组，蒙古国别风险与政策不确定性犹存。"
+   "ai_view": "neutral",
+   "ai_adjust": 1,
+   "ai_note": "蒙古焦煤龙头，对中出口受益，近期走势相对抗跌，基本面尚可。"
   },
   {
    "ticker": "8203.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "市值仅四千六百万，曾停牌，壳股特征明显，远离。"
+   "ai_adjust": -5,
+   "ai_note": "市值不足五千万的极小盘煤企，曾涉合规问题，壳股风险极高。"
   },
   {
    "ticker": "2099.HK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "中金集团背景，金矿资产优质，估值合理无重大瑕疵。"
+   "ai_adjust": -1,
+   "ai_note": "中金集团下属黄金平台，运营稳健但成长有限，近月回调属正常波动。"
   },
   {
    "ticker": "1091.HK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "月跌超16%，锰价疲软叠加小市值，下行风险未充分反映。"
+   "ai_adjust": -3,
+   "ai_note": "近月暴跌两成，锰价低迷叠加小市值流动性差，下行风险尚未释放完毕。"
   },
   {
    "ticker": "1898.HK",
    "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "大型央企煤企，高股息且月涨近一成，基本面扎实。"
+   "ai_adjust": 3,
+   "ai_note": "央企煤炭龙头近月涨逾14%，高股息叠加煤价韧性，量化或低估其防御价值。"
   },
   {
    "ticker": "2302.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "铀矿小盘股，非洲运营历史治理不佳，流动性差。"
+   "ai_adjust": -2,
+   "ai_note": "铀矿概念小盘股，实际产能有限，近月跌逾11%反映市场对题材退潮。"
   },
   {
    "ticker": "1029.HK",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "曾有严重财务困境与稀释历史，俄罗斯资产地缘风险高。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "铁矿资产位于俄罗斯，地缘制裁风险持续压制估值，流动性亦较差。"
   },
   {
    "ticker": "0639.HK",
    "ai_view": "neutral",
    "ai_adjust": 1,
-   "ai_note": "首钢旗下焦煤龙头，运营稳健，股息率尚可。"
+   "ai_note": "首钢旗下焦煤生产商，分红稳定近期走强，基本面与估值匹配度尚可。"
   },
   {
    "ticker": "3858.HK",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "月跌超15%，次新钨矿股需警惕解禁抛压或基本面隐忧。"
+   "ai_adjust": -3,
+   "ai_note": "次新钨矿商近月跌近15%，上市时间短历史数据不足，需关注解禁压力。"
   }
  ]
 }
