@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-29T22:19Z",
+ "generated_at": "2026-12-30T22:19Z",
  "model": "qwen3.7-plus",
  "market": "id",
  "items": [
   {
    "ticker": "TINS.JK",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "国企锡矿巨头深陷锡价操纵腐败丑闻，治理风险极高。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "国企锡矿巨头，但非法采矿与出口许可风险常被模型忽视。"
   },
   {
    "ticker": "IFSH.JK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小市值镍企流动性差，业绩受镍价波动影响大。"
+   "ai_adjust": -4,
+   "ai_note": "小市值镍企流动性差，需警惕大股东质押与潜在治理风险。"
   },
   {
    "ticker": "MBAP.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型煤企基本面稳健，但缺乏显著催化剂。"
-  },
-  {
-   "ticker": "KKGI.JK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "背靠KAP集团，但关联交易与治理结构存疑。"
+   "ai_note": "中型煤企基本面平稳，但ESG压力限制长期估值扩张。"
   },
   {
    "ticker": "AADI.JK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "作为Adaro剥离的动力煤资产，面临ESG融资困境。"
+   "ai_adjust": -5,
+   "ai_note": "刚分拆上市的纯煤炭资产，面临高估值与母公司同业竞争审查。"
+  },
+  {
+   "ticker": "KKGI.JK",
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "股权结构复杂且历史治理存疑，promoter风险是量化模型盲区。"
   },
   {
    "ticker": "DKFT.JK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "小盘镍股流动性匮乏，需警惕资金炒作与操纵。"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "镍产能过剩背景下中小镍企缺乏成本优势，需警惕利润挤压。"
   },
   {
    "ticker": "NCKL.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "哈立达旗下镍企产能释放好，但需消化镍过剩压力。"
+   "ai_note": "哈立达集团旗下镍企，HPAL项目资本开支大，关注潜在股权稀释。"
   },
   {
    "ticker": "PTBA.JK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "国企煤炭龙头分红稳定，但长期受能源转型压制。"
-  },
-  {
-   "ticker": "ADRO.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "剥离动力煤后估值有望重塑，资产负债表依然强劲。"
+   "ai_adjust": -2,
+   "ai_note": "国企煤炭龙头分红稳定，但强制内销义务(DMO)常侵蚀利润。"
   },
   {
    "ticker": "HRUM.JK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "煤炭转镍战略资本开支大，项目落地与执行存风险。"
+   "ai_adjust": -3,
+   "ai_note": "煤炭转镍战略需巨额资本开支，跨界投资存在项目延期与稀释风险。"
   },
   {
    "ticker": "MCOL.JK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "BSSR旗下煤炭资产，运营稳健但缺乏爆发力。"
+   "ai_adjust": -2,
+   "ai_note": "刚上市不久负债率偏高，量化模型可能低估其财务杠杆与利息压力。"
+  },
+  {
+   "ticker": "ADRO.JK",
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "治理优秀且积极布局铝与新能源，转型催化剂具备一定溢价空间。"
   },
   {
    "ticker": "BSSR.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "家族煤企管理优秀，但当前估值已充分反映基本面。"
+   "ai_view": "bullish",
+   "ai_adjust": 3,
+   "ai_note": "低成本优质煤矿，管理层稳健且历史分红慷慨，具备防御性溢价。"
   },
   {
    "ticker": "DWGL.JK",
    "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "微型煤炭股流动性极差，存在严重的治理与退市风险。"
-  },
-  {
-   "ticker": "SMGA.JK",
-   "ai_view": "red_flag",
    "ai_adjust": -6,
-   "ai_note": "极小盘镍股易遭资金操纵，基本面与流动性双弱。"
+   "ai_note": "微盘煤炭股流动性枯竭，极易受庄家操纵且缺乏基本面支撑。"
   },
   {
    "ticker": "GEMS.JK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "Toba旗下现金牛，但高股息难掩长期煤炭转型压力。"
+   "ai_adjust": -1,
+   "ai_note": "TPG支持的煤企成长性好，但高杠杆与ESG折价限制估值上限。"
+  },
+  {
+   "ticker": "SMGA.JK",
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "市值极小且镍价低迷，基本面脆弱，存在退市或流动性枯竭风险。"
   },
   {
    "ticker": "NICL.JK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "小盘锡企盈利波动大，且公司治理透明度较低。"
+   "ai_note": "锡价虽高但小矿企面临环保严查与采矿许可证(IUP)续期风险。"
   },
   {
    "ticker": "INDY.JK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "激进转型新能源导致资本开支激增，短期拖累现金流。"
+   "ai_adjust": -4,
+   "ai_note": "激进转型绿能导致资本开支剧增，频繁融资可能大幅稀释股东权益。"
   },
   {
    "ticker": "MBMA.JK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "Merdeka旗下电池材料项目资本密集，存股权稀释风险。"
+   "ai_note": "默迪卡集团电池材料平台并购激进，高负债与潜在稀释需警惕。"
   },
   {
-   "ticker": "CITA.JK",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "铝土矿选矿厂建设延期，受印尼出口禁令政策扰动大。"
+   "ticker": "FIRE.JK",
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "极小市值且流动性极差，存在严重的公司治理与庄家炒作风险。"
   },
   {
    "ticker": "ANTM.JK",
-   "ai_view": "caution",
+   "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "国企镍龙头，但EV电池项目推进缓慢且利润率偏低。"
+   "ai_note": "国企镍矿龙头受政策驱动明显，但下游化项目进度常不及预期。"
   }
  ]
 }
