@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-29T21:55Z",
+ "generated_at": "2026-12-30T21:55Z",
  "model": "qwen3.7-plus",
  "market": "us",
  "items": [
   {
    "ticker": "IONR",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "开发者阶段，锂矿许可及融资风险高，近期跌幅显著。"
+   "ai_adjust": -4,
+   "ai_note": "锂矿项目环评受阻且近期股价大跌，需警惕审批延迟风险。"
   },
   {
    "ticker": "BVN",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "秘鲁社区冲突及政治风险持续，但基本面尚可。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "秘鲁社区关系紧张及社会动荡频发，长期运营面临地缘政治风险。"
+  },
+  {
+   "ticker": "CMCL",
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "津巴布韦宏观环境恶劣且外汇管制严格，存在极高的主权与治理风险。"
   },
   {
    "ticker": "FNUC",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "微型铀矿勘探股，无消息却涨13%，疑似炒作拉升。"
+   "ai_note": "极小市值铀矿勘探股，流动性极差且面临极高的股权稀释与融资风险。"
   },
   {
    "ticker": "FSM",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型银矿生产商，运营稳定，无明显额外风险。"
-  },
-  {
-   "ticker": "CMCL",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "津巴布韦运营，治理及管辖权风险显著。"
+   "ai_note": "基本面稳健的中型矿企，但近期缺乏明确催化剂，维持中性观望。"
   },
   {
    "ticker": "ELVR",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "知名度低的锂矿公司，需警惕推广及稀释风险。"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "疑似缺乏实质资产支撑的微市值锂矿概念股，需高度警惕炒作与稀释风险。"
   },
   {
    "ticker": "GRML",
-   "ai_view": "red_flag",
-   "ai_adjust": -10,
-   "ai_note": "微型勘探股无消息暴涨50%，典型拉高出货特征。"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "格陵兰岛环保政策趋严且反采矿情绪高涨，项目获批与推进难度极大。"
   },
   {
    "ticker": "LAC",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "Thacker Pass项目面临法律诉讼及许可延迟风险。"
+   "ai_adjust": -4,
+   "ai_note": "尽管有通用汽车注资，但巨额资本开支仍带来持续的股权稀释与融资压力。"
   },
   {
    "ticker": "OGC",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "近期下跌但无重大利空，基本面相对稳健。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "菲律宾Didipio矿长期面临社区抗议与许可证续签的政治及运营风险。"
   },
   {
    "ticker": "SVM",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "中国运营，治理透明度及管辖权风险需关注。"
-  },
-  {
-   "ticker": "NMG",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "石墨开发商，融资及执行风险存在但整体可控。"
+   "ai_adjust": -1,
+   "ai_note": "矿区位于中国，基本面尚可但受地缘政治情绪影响，缺乏短期上行催化。"
   },
   {
    "ticker": "ITRG",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "小型生产商，内华达运营，风险相对有限。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "小市值贵金属开发商，资本开支压力大，需警惕后续股权稀释与融资风险。"
   },
   {
    "ticker": "AABB",
    "ai_view": "red_flag",
    "ai_adjust": -10,
-   "ai_note": "微型股业务存疑，高度疑似推广炒作标的。"
+   "ai_note": "典型的仙股与炒作标的，公司治理极差且长期通过增发稀释股东权益。"
   },
   {
-   "ticker": "BTG",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "马里政治风险存在，但整体运营管理良好。"
+   "ticker": "NMG",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "石墨负极材料开发商面临巨大的项目融资缺口，股权稀释风险不容忽视。"
   },
   {
    "ticker": "SQM",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "智利锂矿国有化风险压制估值，但地位稳固。"
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "智利锂资源国有化政策及与Codelco的合资协议带来长期的政策不确定性。"
+  },
+  {
+   "ticker": "BTG",
+   "ai_view": "caution",
+   "ai_adjust": -6,
+   "ai_note": "马里军政府修改矿业法并索要高额特许权使用费，地缘与政策风险剧增。"
   },
   {
    "ticker": "SLI",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "锂矿开发商，技术及融资风险需持续跟踪。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "DLE提锂技术商业化仍存不确定性，巨额资本开支将导致持续的股权稀释。"
+  },
+  {
+   "ticker": "NB",
+   "ai_view": "caution",
+   "ai_adjust": -5,
+   "ai_note": "铌稀土项目资本开支极其庞大，长期面临融资困境与股权稀释压力。"
   },
   {
    "ticker": "IAG",
    "ai_view": "neutral",
    "ai_adjust": -1,
-   "ai_note": "布基纳法索风险与Côte Gold投产预期对冲。"
-  },
-  {
-   "ticker": "NB",
-   "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "稀土开发商，项目周期长，融资及许可风险大。"
+   "ai_note": "布基纳法索矿区面临安全威胁，但加纳Cote Gold投产提供一定对冲。"
   },
   {
    "ticker": "KGC",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "大型金矿商，运营稳健，退出俄罗斯后改善。"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "剥离俄罗斯资产后资产负债表改善，大熊项目并购带来明确的产量增长催化。"
   },
   {
    "ticker": "CENX",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "铝价敏感型生产商，近期跌幅反映商品价格压力。"
+   "ai_note": "铝冶炼高度依赖电力成本，近期能源价格波动与宏观需求疲软压制盈利。"
   }
  ]
 }
