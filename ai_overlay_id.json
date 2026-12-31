@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-30T22:19Z",
+ "generated_at": "2026-12-31T22:19Z",
  "model": "qwen3.7-plus",
  "market": "id",
  "items": [
   {
    "ticker": "TINS.JK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "国企锡矿巨头，但非法采矿与出口许可风险常被模型忽视。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "国企锡业龙头，治理效率存疑但基本面稳健"
   },
   {
    "ticker": "IFSH.JK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "小市值镍企流动性差，需警惕大股东质押与潜在治理风险。"
+   "ai_adjust": -3,
+   "ai_note": "镍价低迷叠加小市值流动性风险，跌幅显著"
   },
   {
    "ticker": "MBAP.JK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中型煤企基本面平稳，但ESG压力限制长期估值扩张。"
+   "ai_note": "中型煤企无重大事件，表现平稳"
   },
   {
    "ticker": "AADI.JK",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "刚分拆上市的纯煤炭资产，面临高估值与母公司同业竞争审查。"
+   "ai_adjust": -3,
+   "ai_note": "Adaro分拆新上市实体，架构复杂且估值待验证"
   },
   {
    "ticker": "KKGI.JK",
-   "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "股权结构复杂且历史治理存疑，promoter风险是量化模型盲区。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "家族控股中型煤企，逆势微涨但无催化"
   },
   {
    "ticker": "DKFT.JK",
-   "ai_view": "neutral",
+   "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "镍产能过剩背景下中小镍企缺乏成本优势，需警惕利润挤压。"
+   "ai_note": "镍生产商受行业逆风拖累，回报为负"
   },
   {
    "ticker": "NCKL.JK",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "哈立达集团旗下镍企，HPAL项目资本开支大，关注潜在股权稀释。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "镍业龙头但月跌逾10%，行业压力明显"
   },
   {
    "ticker": "PTBA.JK",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "国企煤炭龙头分红稳定，但强制内销义务(DMO)常侵蚀利润。"
+   "ai_adjust": -1,
+   "ai_note": "国企煤矿高分红标的，治理折价有限"
   },
   {
    "ticker": "HRUM.JK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "煤炭转镍战略需巨额资本开支，跨界投资存在项目延期与稀释风险。"
+   "ai_adjust": -4,
+   "ai_note": "月跌超16%为板块最差之一，需警惕基本面恶化"
   },
   {
    "ticker": "MCOL.JK",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "刚上市不久负债率偏高，量化模型可能低估其财务杠杆与利息压力。"
+   "ai_adjust": -1,
+   "ai_note": "新上市煤企，历史数据有限需观察"
   },
   {
    "ticker": "ADRO.JK",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "治理优秀且积极布局铝与新能源，转型催化剂具备一定溢价空间。"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "转型Alamtri涉足铝及绿色金属，执行风险高"
   },
   {
    "ticker": "BSSR.JK",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "低成本优质煤矿，管理层稳健且历史分红慷慨，具备防御性溢价。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "家族煤矿稳健运营，小幅正回报"
   },
   {
    "ticker": "DWGL.JK",
-   "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "微盘煤炭股流动性枯竭，极易受庄家操纵且缺乏基本面支撑。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "月跌17%且市值偏小，流动性和治理风险并存"
   },
   {
    "ticker": "GEMS.JK",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "TPG支持的煤企成长性好，但高杠杆与ESG折价限制估值上限。"
+   "ai_adjust": 0,
+   "ai_note": "逆势上涨但量化分偏低，缺乏明确催化"
   },
   {
    "ticker": "SMGA.JK",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "市值极小且镍价低迷，基本面脆弱，存在退市或流动性枯竭风险。"
+   "ai_adjust": -5,
+   "ai_note": "微型镍矿股流动性极差，市值不足5000亿印尼盾"
   },
   {
    "ticker": "NICL.JK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "锡价虽高但小矿企面临环保严查与采矿许可证(IUP)续期风险。"
+   "ai_adjust": -2,
+   "ai_note": "小型锡生产商回报为负，行业逆风中承压"
   },
   {
    "ticker": "INDY.JK",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "激进转型绿能导致资本开支剧增，频繁融资可能大幅稀释股东权益。"
+   "ai_note": "月跌近17%，业务多元化未能抵御煤价下行"
   },
   {
    "ticker": "MBMA.JK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "默迪卡集团电池材料平台并购激进，高负债与潜在稀释需警惕。"
+   "ai_adjust": -2,
+   "ai_note": "电池材料转型期，PGM业务前景尚不明朗"
   },
   {
    "ticker": "FIRE.JK",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "极小市值且流动性极差，存在严重的公司治理与庄家炒作风险。"
+   "ai_adjust": -6,
+   "ai_note": "市值仅1100亿印尼盾，微型股流动性与治理堪忧"
   },
   {
    "ticker": "ANTM.JK",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "国企镍矿龙头受政策驱动明显，但下游化项目进度常不及预期。"
+   "ai_note": "国企镍业巨头受镍价压制，治理效率偏低"
   }
  ]
 }
