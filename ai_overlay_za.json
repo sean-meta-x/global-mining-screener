@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-30T22:13Z",
+ "generated_at": "2026-12-31T22:13Z",
  "model": "qwen3.7-plus",
  "market": "za",
  "items": [
   {
    "ticker": "MRF.JO",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "小盘股流动性差，铬矿ESG风险高"
+   "ai_adjust": -3,
+   "ai_note": "微型铬矿股流动性极差，量化高分或为模型失真"
   },
   {
    "ticker": "KIO.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "铁矿石巨头，基本面稳健但受周期影响"
+   "ai_note": "Sishen矿山品质优良，铁矿石价格疲软已被市场消化"
   },
   {
    "ticker": "APH.JO",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "刚果金Bisie矿山地缘政治与管辖风险高"
+   "ai_note": "Bisie锡矿位于刚果金，政策与管辖权风险量化难以捕捉"
   },
   {
    "ticker": "ARI.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "铂族金属价格疲软，但公司治理较好"
+   "ai_note": "Motsepe旗下多元化矿企，PGM弱势已被定价"
   },
   {
    "ticker": "THA.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "铂族金属敞口大，受累于铑钯价格下跌"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "小型PGM生产商，动量为负且行业逆风明显"
   },
   {
    "ticker": "IMP.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "铂族金属价格崩盘，近期反弹缺乏基本面支撑"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "运营稳健的PGM龙头，正面动量反映基本面"
   },
   {
    "ticker": "SSW.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "频繁并购与增发稀释，铂族业务拖累严重"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "激进并购历史导致稀释，美国PGM运营问题频发"
   },
   {
    "ticker": "EXX.JO",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "动力煤面临长期ESG限制与需求衰退"
+   "ai_view": "neutral",
+   "ai_adjust": 1,
+   "ai_note": "煤炭现金流强劲但ESG压力长期存在，动量优异"
   },
   {
    "ticker": "PAN.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "黄金生产商，近期表现略逊于金价"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "金价大涨却跑输板块，暗示成本或运营存在隐忧"
   },
   {
    "ticker": "HAR.JO",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "金矿运营执行力强，成本控制优异"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "未跟上金价反弹，通胀压力可能侵蚀利润"
   },
   {
    "ticker": "JBL.JO",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "市值极小，业务结构复杂且常有炒作嫌疑"
+   "ai_adjust": -5,
+   "ai_note": "市值不足十亿且月跌一成，微盘股流动性与基本面双重风险"
   },
   {
    "ticker": "ANG.JO",
-   "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "黄金巨头，但部分高险地区资产拖累估值"
+   "ai_view": "caution",
+   "ai_adjust": -2,
+   "ai_note": "全球头部金矿商却跑输金价，运营效率存疑"
   },
   {
    "ticker": "VAL.JO",
    "ai_view": "caution",
    "ai_adjust": -2,
-   "ai_note": "铂族金属行业整体逆风，估值承压"
+   "ai_note": "PGM行业整体承压，大市值铂金公司缺乏催化剂"
   },
   {
    "ticker": "DRD.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "尾矿回收利润率低，受金价支撑但弹性弱"
+   "ai_note": "尾矿回收模式成本低但品位有限，表现平稳"
   },
   {
    "ticker": "GFI.JO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "黄金巨头，资产组合稳健但缺乏爆发力"
+   "ai_note": "资产组合多元化的金矿巨头，基本面扎实"
   },
   {
    "ticker": "NPH.JO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "管理层优秀，但铂族金属价格低迷拖累盈利"
+   "ai_view": "neutral",
+   "ai_adjust": 1,
+   "ai_note": "管理层优秀且动量领先PGM板块，略有加分"
   },
   {
    "ticker": "TGA.JO",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "纯动力煤资产，面临严重ESG排斥与转型风险"
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "动力煤短期暴涨但长期面临资产搁浅与ESG撤资风险"
   },
   {
    "ticker": "ORN.JO",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "铜矿开发阶段，面临严峻的融资与稀释风险"
+   "ai_adjust": -5,
+   "ai_note": "开发阶段铜企无收入，融资与审批风险极高"
   },
   {
    "ticker": "S32.JO",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "锰矿业务受南非物流瓶颈与ESG双重制约"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "多元化矿企动量良好，锰矿需求稳定"
   },
   {
    "ticker": "BHG.JO",
-   "ai_view": "bullish",
+   "ai_view": "neutral",
    "ai_adjust": 2,
-   "ai_note": "全球矿业巨头，铜资产提供长期下行保护"
+   "ai_note": "全球顶级矿业蓝筹，量化低分或是错杀机会"
   }
  ]
 }
