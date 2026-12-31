@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:26Z",
+ "generated_at": "2026-12-31T22:26Z",
  "model": "qwen3.7-plus",
  "market": "hk",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "1712.HK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "澳洲小型金矿商，运营稳定无重大治理隐患，量化评分合理反映基本面。"
+   "ai_note": "澳洲小型金矿商，运营稳定但流动性一般，量化评分合理。"
   },
   {
    "ticker": "0433.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "历史上存在关联交易及治理争议，小市值钼矿商流动性风险需警惕。"
+   "ai_adjust": -5,
+   "ai_note": "市值极小且历史上有治理争议，量化评分偏高需下调。"
   },
   {
    "ticker": "2489.HK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "次新股上市以来持续走弱，近月跌幅近一成，需关注解禁及资金面压力。"
+   "ai_adjust": -3,
+   "ai_note": "次新股金价强势期仍大跌近13%，可能存在未公开的运营或解禁压力。"
   },
   {
    "ticker": "1229.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "市值不足八千万，壳股特征明显，历史治理记录差，流动性极弱。"
+   "ai_adjust": -7,
+   "ai_note": "市值不足八千万港元的微型股，历史上治理问题频发，流动性极差。"
   },
   {
    "ticker": "9696.HK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "天齐因收购SQM背负高额债务，锂价下行周期中财务杠杆风险突出。"
-  },
-  {
-   "ticker": "1208.HK",
-   "ai_view": "caution",
+   "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "Las Bambas铜矿频繁遭遇社区封路干扰，产量持续性存在不确定性。"
+   "ai_note": "天齐锂业债务负担仍重，锂价低迷期去杠杆进度需持续跟踪。"
   },
   {
    "ticker": "2600.HK",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "央企铝业龙头，基本面稳健但铝价承压，近月跌幅较大属行业周期波动。"
+   "ai_adjust": 0,
+   "ai_note": "央企铝业龙头，盈利受铝价周期影响大，估值合理无额外风险。"
   },
   {
-   "ticker": "1258.HK",
+   "ticker": "1208.HK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "在赞比亚铜矿运营受当地政策及汇率波动影响，近月跌幅超9%需关注。"
+   "ai_adjust": -3,
+   "ai_note": "秘鲁Las Bambas矿区社区封锁反复，生产中断风险量化模型难以捕捉。"
   },
   {
-   "ticker": "3636.HK",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "近月暴跌逾两成，次新铜矿商基本面存疑，需警惕潜在减持或业绩变脸。"
+   "ticker": "1378.HK",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "全球最大民营铝企，曾被做空但基本面扎实，高股息支撑估值。"
   },
   {
    "ticker": "0621.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -4,
-   "ai_note": "长期滞留勘探阶段无实质产出，南非金矿项目推进缓慢，典型概念股。"
+   "ai_adjust": -6,
+   "ai_note": "纯勘探阶段金矿公司无收入，量化评分77严重偏高，属壳股特征。"
   },
   {
-   "ticker": "1378.HK",
+   "ticker": "3636.HK",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "宏桥曾有财务造假前科，虽已整改但治理折价长期存在，需保持警惕。"
+   "ai_note": "次新铜矿股上市即持续下跌逾10%，需关注产能释放及股东减持风险。"
+  },
+  {
+   "ticker": "1258.HK",
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "五矿旗下赞比亚铜矿平台，运营稳定估值合理，无重大隐藏风险。"
   },
   {
    "ticker": "0975.HK",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "蒙古焦煤龙头，对中出口受益，近期走势相对抗跌，基本面尚可。"
+   "ai_adjust": -1,
+   "ai_note": "蒙古焦煤龙头曾经历债务重组，目前运营正常但行业周期性风险犹存。"
   },
   {
    "ticker": "8203.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "市值不足五千万的极小盘煤企，曾涉合规问题，壳股风险极高。"
-  },
-  {
-   "ticker": "2099.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "中金集团下属黄金平台，运营稳健但成长有限，近月回调属正常波动。"
+   "ai_adjust": -8,
+   "ai_note": "市值仅三千万港元的GEM壳股，单月暴跌25%，典型仙股特征须规避。"
   },
   {
    "ticker": "1091.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "近月暴跌两成，锰价低迷叠加小市值流动性差，下行风险尚未释放完毕。"
+   "ai_adjust": -4,
+   "ai_note": "南方锰业单月跌近19%，锰价疲软叠加高负债，下行风险未被量化反映。"
   },
   {
    "ticker": "1898.HK",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "央企煤炭龙头近月涨逾14%，高股息叠加煤价韧性，量化或低估其防御价值。"
+   "ai_view": "neutral",
+   "ai_adjust": 1,
+   "ai_note": "中煤能源单月涨近13%，央企煤炭龙头高股息防御性强，略有正面催化。"
   },
   {
    "ticker": "2302.HK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "铀矿概念小盘股，实际产能有限，近月跌逾11%反映市场对题材退潮。"
+   "ai_adjust": -3,
+   "ai_note": "中核国际市值不足十亿，铀业务体量小且历史上投机属性强，需谨慎。"
   },
   {
    "ticker": "1029.HK",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "铁矿资产位于俄罗斯，地缘制裁风险持续压制估值，流动性亦较差。"
+   "ai_view": "red_flag",
+   "ai_adjust": -5,
+   "ai_note": "铁货曾经历债务违约及重组，俄罗斯矿区运营受地缘风险影响严重。"
   },
   {
-   "ticker": "0639.HK",
+   "ticker": "2099.HK",
    "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "首钢旗下焦煤生产商，分红稳定近期走强，基本面与估值匹配度尚可。"
+   "ai_adjust": 0,
+   "ai_note": "中国黄金国际为中金旗下平台，甲玛铜金矿稳定产出，估值合理。"
   },
   {
    "ticker": "3858.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "次新钨矿商近月跌近15%，上市时间短历史数据不足，需关注解禁压力。"
+   "ai_adjust": -2,
+   "ai_note": "佳鑫国际次新上市即回调近9%，钨矿体量有限需观察产能爬坡进度。"
+  },
+  {
+   "ticker": "0276.HK",
+   "ai_view": "red_flag",
+   "ai_adjust": -6,
+   "ai_note": "市值不足八千万的蒙古能源壳股，长期无实质经营改善，典型投机标的。"
   }
  ]
 }
