@@ -718,6 +718,7 @@ def tradable_mask(df: pd.DataFrame, fx: float = _FX_TO_USD) -> pd.Series:
 MICRO_MCAP_USD = 50e6
 PHYSICAL_GRADE = "⚪ 实物持有"
 SECONDARY_GRADE = "⚪ 副上市"
+NO_PRICE_GRADE = "⏸️ Stale/Halted"          # = jobs.STALE_GRADE: not trading, as far as we can see
 try:
     from config import MARKET as _MARKET
     from data.universe_review import not_graded as _not_graded
@@ -727,12 +728,15 @@ except ImportError:                               # ASX station: none of either
 
 
 def apply_grade_rules(df: pd.DataFrame, tickers, fx: float = _FX_TO_USD) -> pd.DataFrame:
-    """After grading: micro caps (< US$50M) top out at Buy and are flagged; physical holders and
-    secondary listings get their own label instead of a grade. Ranking stays by score."""
+    """After grading: micro caps (< US$50M) top out at Buy and are flagged; a name without a price is not graded
+    (it used to read "Neutral"); physical holders and secondary listings get their own label. Ranking stays by score."""
     mc = df["market_cap"] if "market_cap" in df.columns else df.get("marketCap")
     tickers = pd.Series(list(tickers), index=df.index)
     df["micro_cap"] = (pd.to_numeric(mc, errors="coerce") * fx < MICRO_MCAP_USD) if mc is not None else False
     df.loc[df["micro_cap"] & (df["grade"] == "🟢 Strong Buy"), "grade"] = "🔵 Buy"
+    price = df["price"] if "price" in df.columns else df.get("regularMarketPrice")
+    if price is not None:
+        df.loc[~(pd.to_numeric(price, errors="coerce") > 0), "grade"] = NO_PRICE_GRADE
     for t, (label, _link) in NOT_GRADED.items():
         df.loc[tickers == t, "grade"] = PHYSICAL_GRADE if label == "实物持有" else SECONDARY_GRADE
     return df

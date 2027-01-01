@@ -11,6 +11,7 @@ business description. Only the decision and the reason are recorded here — no 
 
 Applied at load time by data/universe.py, so a rebuild of universes/*.json cannot undo it.
 """
+import re
 
 _FERT = "fertiliser / potash / salt — not a metal, coal or uranium miner"
 _SERV = "mining contractor or services, no mine of its own"
@@ -41,6 +42,9 @@ REMOVE: dict[str, dict[str, str]] = {
         "MVY.H.V": "Moovly Media — software, halted", "JJJ.CN": "37 Capital — shell",
         "VYC.H.V": "Vanity Capital — shell / investment company", "HCC-H.V": "Hanna Capital — shell",
         "KEON.H.V": "Keon Capital — shell, " + _GONE_T, "ATX.V": "ATEX Resources — " + _DUP + " (ATX.TO kept)",
+        "REVX.V": "Rev Exploration — helium and hydrogen (moved to the CSE in November 2026)",
+        "NG.TO": "NovaGold — left the TSX in December 2026, trades on the NYSE only (NG, on the US station)",
+        "TSK-WT.TO": "Talisker Resources — " + _WARRANT, "PME.TO": "Sentry Select Primary Metals — a fund, not a miner",
         "TECK-A.TO": "Teck class A — " + _DUP + " (class B kept)",
         **dict.fromkeys(["ADG.V", "AGA.V", "AU.V", "CYG.V", "ELY.V", "FOM.TO", "GTWO.TO", "LMR.V", "NGD.TO", "OLA.TO",
                          "PEGA.V", "QCX.V", "RBX.V", "RSH.CN", "RUP.TO", "RYE.V", "STRR.V", "VROY.V"], _GONE_A),
@@ -51,7 +55,7 @@ REMOVE: dict[str, dict[str, str]] = {
                          "TXG.TO", "VAX.V", "WM.TO", "WRI.V"], _GONE_T),
     },
     "us": {
-        "XCPT": "Xcana Petroleum — " + _OIL, "BSAI": "BluSky AI — not a miner (OTC)",
+        "XCPT": "Xcana Petroleum — " + _OIL, "REVFF": "REV Exploration — helium", "BSAI": "BluSky AI — not a miner (OTC)",
         "CSTM": "Constellium — aluminium rolling, " + _PROC, "KALU": "Kaiser Aluminum — " + _PROC,
         "MTRN": "Materion — advanced materials, " + _PROC, "SXC": "SunCoke — coke making",
         "LEU": "Centrus — uranium enrichment, not mining", "GSM": "Ferroglobe — silicon metal smelting, " + _PROC,
@@ -68,7 +72,7 @@ REMOVE: dict[str, dict[str, str]] = {
         "SAND": "Sandstorm Gold — " + _GONE_A, "NGD": "New Gold — " + _GONE_A, "ORLA": "Orla Mining — " + _GONE_A,
         "AGRTF": _GONE_T, "ODV": "Osisko Development — " + _GONE_T, "REE": "REE Automotive — not a miner",
         "UUUFF": "Uranium One OTC line — no trading",
-        **dict.fromkeys(["BGLWW", "CRMLW", "NAMMW", "NIOBW", "ODVWZ", "TMCWW"], _WARRANT),
+        **dict.fromkeys(["BGLWW", "CRMLW", "FMSTW", "NAMMW", "NIOBW", "ODVWZ", "TMCWW"], _WARRANT),
     },
     "uk": {
         "CEY.L": "Centamin — " + _GONE_A, "HZM.L": "Horizonte Minerals — " + _GONE_D,
@@ -107,6 +111,32 @@ REMOVE: dict[str, dict[str, str]] = {
         "600753.SS": "Haiqin Energy — fuel trading", "601061.SS": "CITIC Metal — " + _TRADE,
     },
 }
+
+# Same company, new listing: the old code froze on the day of the move and the station went on showing it as halted
+# (2026-12-25: six companies, C$3.2bn together, one of them for three months). Old code -> new code, each from the
+# company's own announcement. scripts/moved_listings.py looks for the next ones every week (reports/moved_listings.md).
+# History stays under the old code; prices and averages of the new one come from Yahoo.
+MOVED: dict[str, dict[str, str]] = {
+    "ca": {
+        "SCZ.V": "SCZ.TO",      # Santacruz Silver — TSX since 2026-09-21
+        "HSTR.V": "HSTR.TO",    # Heliostar Metals — TSX since 2026-10-07
+        "BRC.V": "BRC.TO",      # Blackrock Silver — TSX since 2026-10-15
+        "FWZ.V": "FWZ.TO",      # Fireweed Metals — TSX since 2026-11-05
+        "NAU.V": "NAU.TO",      # NevGold — TSX since 2026-12-01
+        "GAL.V": "GAL.TO",      # Galantas Gold — TSX since 2026-12-15
+        # These had lost their price altogether and stood at a neutral 50 (2026-12-25)
+        "EDCU.V": "EDCU.TO",    # Edge Copper — graduated to the TSX
+        "TALA.V": "TALA.TO",    # Talamore Mining (was Fuerte Metals) — TSX
+        "GEN.V": "GEN.CN",      # Generation Uranium — CSE since 2026-07-24
+        "CTG.V": "CTG.CN",      # Centenario Gold — CSE since 2026-07
+        "LORD.V": "LORD.CN",    # St. James Gold — CSE
+        "ZIGY.CN": "ZIGY.V",    # Stardust Metal — TSXV since 2026-09
+        "BRO.V": "AZSC.V",      # Barksdale Resources — Arizona Standard Copper since 2026-12-14, 10 shares into 1
+        "ISO.V": "ISO.TO", "MAI.V": "MAI.TO", "SLVR.V": "SLVR.TO", "SXGC.V": "SXGC.TO",     # new code already listed
+    },
+}
+
+RENAMED = {"AZSC.V": "Arizona Standard Copper (was Barksdale Resources)"}
 
 # (ticker, name, commodity, stage)
 ADD: dict[str, list[tuple]] = {
@@ -693,7 +723,6 @@ RELABEL_V2: dict[str, dict[str, str]] = {
         "ELE": "Gold",
         "ELVR": "Lithium",
         "FMST": "Uranium",
-        "FMSTW": "Uranium",
         "FNUC": "Uranium",
         "FURY": "Gold",
         "FYIRF": "Aluminum",
@@ -834,7 +863,7 @@ SECONDARY: dict[str, dict[str, tuple[str, str]]] = {
         "HBM": ("ca", "HBM.TO"),
         "HSLV": ("ca", "HSLV.TO"),
         "IAG": ("ca", "IMG.TO"),
-        "ISOU": ("ca", "ISO.V"),
+        "ISOU": ("ca", "ISO.TO"),
         "ITRG": ("ca", "ITR.V"),
         "KGC": ("ca", "K.TO"),
         "KLGDF": ("ca", "KALO.V"),
@@ -850,7 +879,6 @@ SECONDARY: dict[str, dict[str, tuple[str, str]]] = {
         "NAK": ("ca", "NDM.TO"),
         "NEWP": ("ca", "NUAG.TO"),
         "NEXM": ("ca", "NEXM.V"),
-        "NG": ("ca", "NG.TO"),
         "NHAWF": ("ca", "NAR.V"),
         "NICM": ("ca", "NIM.V"),
         "NKOSF": ("ca", "LAB.V"),
@@ -860,10 +888,9 @@ SECONDARY: dict[str, dict[str, tuple[str, str]]] = {
         "OR": ("ca", "OR.TO"),
         "PAAS": ("ca", "PAAS.TO"),
         "PLG": ("ca", "PTM.TO"),
-        "REVFF": ("ca", "REVX.V"),
         "RYOOF": ("ca", "RYO.V"),
         "SA": ("ca", "SEA.TO"),
-        "SCZM": ("ca", "SCZ.V"),
+        "SCZM": ("ca", "SCZ.TO"),
         "SGML": ("ca", "SGML.V"),
         "SKE": ("ca", "SKE.TO"),
         "SLI": ("ca", "SLI.V"),
@@ -916,9 +943,20 @@ RELABEL_FIX: dict[str, dict[str, str]] = {
 }
 
 
+def new_code(ticker: str, market: str | None) -> str:
+    """The code Yahoo knows today: a move from MOVED, else the class or NEX board written with a dash. The hand-made
+    list has "GFM.H.V" and "DC.A.TO"; Yahoo answers only to "GFM-H.V" and "DC-A.TO" (2026-12-25: 30 of them had never
+    had a price, 9 stood next to the working code)."""
+    if ticker in MOVED.get(market or "", {}):
+        return MOVED[market or ""][ticker]
+    return re.sub(r"^([A-Z0-9]+)\.([A-Z]{1,2})\.(V|TO|CN)$", r"\1-\2.\3", ticker) if market == "ca" else ticker
+
+
 def apply(rows: list[tuple], market: str | None) -> list[tuple]:
     """rows: (ticker, name, commodity, stage) -> the reviewed list for this market."""
     gone, tags = REMOVE.get(market or "", {}), TAG.get(market or "", {})
+    have = {r[0] for r in rows}
+    rows = [(new_code(t, market), RENAMED.get(new_code(t, market), n), c, s) for t, n, c, s in rows if t not in gone and (new_code(t, market) == t or new_code(t, market) not in have)]
     have = {r[0] for r in rows}
     out = [r for r in rows if r[0] not in gone] + [r for r in ADD.get(market or "", []) if r[0] not in have]
     relabel = RELABEL_V2.get(market or "", {})
