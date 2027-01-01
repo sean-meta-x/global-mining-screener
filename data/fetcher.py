@@ -6,6 +6,7 @@ import os
 import re
 import time
 import logging
+import math
 import warnings
 import requests
 import numpy as np
@@ -213,6 +214,8 @@ _FINANCIAL_FIELDS = (
     "operatingCashflow", "freeCashflow",
 )
 
+PB_UNCONVERTED = 1000    # no company trades at 1,000x book: IDR price over a USD book value
+
 _FX_CACHE: dict[str, float | None] = {}
 
 
@@ -232,17 +235,39 @@ def _fx_rate(from_cur: str, to_cur: str) -> float | None:
     return _FX_CACHE[pair]
 
 
+def _ev_in_quote_currency(info: dict, rate: float) -> float | None:
+    """The enterprise value with everything on top of the market cap converted, or None to leave it.
+
+    For most foreign-currency reporters Yahoo adds net debt (and minorities) in the financial currency
+    straight onto a market cap in the quote currency; for some it converts first (South32 in Johannesburg).
+    The payload shows which: what was added is about 1x the raw net debt, or about `rate` x. It is only
+    converted when clearly nearer to 1x — with a rate near 1 (USD/GBP) that is often undecidable, and the
+    error small. `info` holds the raw fields, `rate` is financial -> quote.
+    """
+    try:
+        cap, ev = float(info["marketCap"]), float(info["enterpriseValue"])
+        added = (ev - cap) / (float(info["totalDebt"]) - float(info["totalCash"]))
+    except (KeyError, TypeError, ValueError, ZeroDivisionError):
+        return None
+    if added <= 0 or abs(math.log(added)) >= 0.5 * abs(math.log(added / rate)):
+        return None
+    return cap + (ev - cap) * rate
+
+
 def _normalize_currency(info: dict) -> dict:
     """
     Return a copy of *info* with every monetary field in the quote's major currency.
 
     1. Subunit quotes (GBp / ZAc): price-level fields and Yahoo's priceToBook
        (subunit price ÷ major-unit book value) are divided by 100; the currency
-       label is upgraded to GBP / ZAR. marketCap and enterpriseValue are already
-       major-unit and stay untouched.
+       label is upgraded to GBP / ZAR. marketCap is already major-unit and stays
+       untouched.
     2. financialCurrency ≠ quote currency (e.g. USD reporters on LSE/JSE):
        statement absolutes are FX-converted so ratios vs marketCap/EV are
-       consistent. On FX failure the fields are left as-is (logged).
+       consistent. enterpriseValue gets what was added to the market cap converted
+       (_ev_in_quote_currency), and a priceToBook over PB_UNCONVERTED is an
+       unconverted one (22 Jakarta names). On FX failure the fields are left
+       as-is (logged).
     """
     out = dict(info)
 
@@ -263,6 +288,14 @@ def _normalize_currency(info: dict) -> dict:
     if cur and fin_cur and fin_cur != cur:
         rate = _fx_rate(fin_cur, cur)
         if rate:
+            ev = _ev_in_quote_currency(info, rate)
+            if ev is not None:
+                out["enterpriseValue"] = ev
+            try:
+                if float(out.get("priceToBook") or 0) > PB_UNCONVERTED:
+                    out["priceToBook"] = float(out["priceToBook"]) / rate
+            except (TypeError, ValueError):
+                pass
             for field in _FINANCIAL_FIELDS:
                 val = out.get(field)
                 if val is not None:

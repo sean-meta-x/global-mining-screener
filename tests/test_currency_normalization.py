@@ -147,3 +147,55 @@ def test_fx_rate_cached_per_pair(monkeypatch):
     _normalize_currency(dict(info))
     _normalize_currency(dict(info))
     assert calls == ["USDZAR=X"]
+
+
+# ── enterprise value: Yahoo adds USD net debt onto a GBP / ZAR / IDR market cap ───────────────────────────────
+def _usd_reporter(cap, debt, cash, ev, cur="GBp", **extra):
+    return {"currency": cur, "financialCurrency": "USD", "marketCap": cap, "totalDebt": debt, "totalCash": cash,
+            "enterpriseValue": ev, "ebitda": 100.0, **extra}
+
+
+def test_net_debt_inside_ev_is_converted(monkeypatch):
+    monkeypatch.setattr(fetcher, "get_info", _fake_fx({"USDGBP": 0.8, "USDZAR": 18.0}))
+    out = _normalize_currency(_usd_reporter(600.0, 400.0, 60.0, 940.0))
+    assert out["enterpriseValue"] == pytest.approx(600 + 340 * 0.8)
+    assert out["enterpriseValue"] == pytest.approx(out["marketCap"] + out["totalDebt"] - out["totalCash"])
+    zar = _normalize_currency(_usd_reporter(18000.0, 400.0, 60.0, 18340.0, cur="ZAc"))
+    assert zar["enterpriseValue"] == pytest.approx(18000 + 340 * 18)
+
+
+def test_net_cash_and_minorities_too(monkeypatch):
+    monkeypatch.setattr(fetcher, "get_info", _fake_fx({"USDZAR": 18.0, "ZARUSD": 1 / 18}))
+    net_cash = _usd_reporter(18000.0, 0.0, 100.0, 17900.0, cur="ZAc")
+    assert _normalize_currency(net_cash)["enterpriseValue"] == pytest.approx(18000 - 100 * 18)
+    minorities = _usd_reporter(18000.0, 400.0, 60.0, 18470.0, cur="ZAc")                       # 130 of minorities
+    assert _normalize_currency(minorities)["enterpriseValue"] == pytest.approx(18000 + 470 * 18)
+
+
+def test_a_us_line_of_a_rand_reporter_agrees_with_its_home_line(monkeypatch):
+    """IMPUY / IMP.JO, 2026-12-23: EV/EBITDA -3.18 in New York against 3.41 in Johannesburg."""
+    monkeypatch.setattr(fetcher, "get_info", _fake_fx({"ZARUSD": 1 / 18}))
+    home = dict(currency="ZAR", financialCurrency="ZAR", marketCap=180e9, totalDebt=2e9, totalCash=22e9,
+                enterpriseValue=164.6e9, ebitda=48e9)
+    us = {**home, "currency": "USD", "marketCap": 10e9, "enterpriseValue": 10e9 - 15.4e9}
+    a, b = _normalize_currency(home), _normalize_currency(us)
+    assert us["enterpriseValue"] < 0
+    assert b["enterpriseValue"] / b["ebitda"] == pytest.approx(a["enterpriseValue"] / a["ebitda"])
+
+
+@pytest.mark.parametrize("ev", [600 + 340 * 0.8, 600 + 340 * 1.45, 500.0, None])
+def test_an_ev_that_is_already_right_or_unexplained_is_left_alone(monkeypatch, ev):
+    monkeypatch.setattr(fetcher, "get_info", _fake_fx({"USDGBP": 0.8}))
+    assert _normalize_currency(_usd_reporter(600.0, 400.0, 60.0, ev))["enterpriseValue"] == ev
+
+
+def test_a_rupiah_price_over_a_dollar_book_value(monkeypatch):
+    monkeypatch.setattr(fetcher, "get_info", _fake_fx({"USDIDR": 18000.0}))
+    kkgi = _usd_reporter(1.8e12, 0.0, 1e7, 1.8e12 - 1e7, cur="IDR", priceToBook=11333.33)
+    assert _normalize_currency(kkgi)["priceToBook"] == pytest.approx(0.63, abs=0.01)
+    assert _normalize_currency({**kkgi, "priceToBook": 1.79})["priceToBook"] == 1.79         # already converted
+
+
+def test_without_a_rate_ev_stays_as_it_came(monkeypatch):
+    monkeypatch.setattr(fetcher, "get_info", _fake_fx({}))
+    assert _normalize_currency(_usd_reporter(600.0, 400.0, 60.0, 940.0))["enterpriseValue"] == 940.0
