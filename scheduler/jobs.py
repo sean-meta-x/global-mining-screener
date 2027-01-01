@@ -273,6 +273,14 @@ def run_daily_refresh():
             log.warning("No data fetched — skipping save.")
             return
 
+        # Yahoo leaves the market cap of a few names empty on some days: they dropped out of the ranking
+        try:
+            import runtime_state
+            from data.mcap_fallback import fill as fill_market_caps
+            fill_market_caps(raw_df, str(runtime_state.db_path()))
+        except Exception as _me:                                  # noqa: BLE001
+            log.warning(f"  Market cap fill failed: {_me}")
+
         # Enrich with local SNL metrics so mining_score() can use them
         log.info("  Applying SNL local enrichment for scoring ...")
         raw_df = apply_snl_for_scoring(raw_df)
