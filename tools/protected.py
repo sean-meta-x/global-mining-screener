@@ -21,4 +21,9 @@ PROTECTED = (
     "tests/test_reload_own_modules.py::test_every_repo_module_app_imports_is_reloaded",
     "tests/test_reload_own_modules.py::test_the_release_db_path_survives_a_config_reload",
     "tests/test_no_formula_dollars.py::test_model_text_with_many_dollars",
+    # split 2026-12-24: these items used to be pinned in the fund-hq heartbeat (fix29 D2/D3, fix34c B, fix34g 3-5)
+    "tests/test_station_monitor.py::test_live_check",
+    "tests/test_station_monitor.py::test_what_cannot_be_read_is_a_problem",
+    "tests/test_station_monitor.py::test_escalated_issues_count_but_drills_do_not",
+    "tests/test_station_monitor.py::test_an_alarm_that_cannot_be_delivered_fails_the_run",
 )
