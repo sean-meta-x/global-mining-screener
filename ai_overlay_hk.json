@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:26Z",
+ "generated_at": "2027-01-01T22:25Z",
  "model": "qwen3.7-plus",
  "market": "hk",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "1712.HK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "澳洲小型金矿商，运营稳定但流动性一般，量化评分合理。"
+   "ai_note": "黄金生产商基本面稳健，但缺乏近期催化剂且港股流动性一般。"
   },
   {
    "ticker": "0433.HK",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "市值极小且历史上有治理争议，量化评分偏高需下调。"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "历史存在治理与合股劣迹，基本面存疑需规避。"
   },
   {
    "ticker": "2489.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "次新股金价强势期仍大跌近13%，可能存在未公开的运营或解禁压力。"
+   "ai_adjust": -5,
+   "ai_note": "次新股上市后持续回调，需警惕解禁抛压与估值回归。"
   },
   {
    "ticker": "1229.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "市值不足八千万港元的微型股，历史上治理问题频发，流动性极差。"
+   "ai_adjust": -10,
+   "ai_note": "市值不足一亿美元，流动性极差且具壳股特征，风险极高。"
   },
   {
    "ticker": "9696.HK",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "天齐锂业债务负担仍重，锂价低迷期去杠杆进度需持续跟踪。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "锂价处于下行周期，公司历史债务负担仍压制盈利弹性。"
   },
   {
    "ticker": "2600.HK",
    "ai_view": "neutral",
-   "ai_adjust": 0,
-   "ai_note": "央企铝业龙头，盈利受铝价周期影响大，估值合理无额外风险。"
+   "ai_adjust": -2,
+   "ai_note": "氧化铝成本高企挤压电解铝利润，下游需求疲软制约反弹。"
   },
   {
    "ticker": "1208.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "秘鲁Las Bambas矿区社区封锁反复，生产中断风险量化模型难以捕捉。"
+   "ai_adjust": -5,
+   "ai_note": "核心资产频遭社区堵路停产，地缘与运营风险较高。"
   },
   {
    "ticker": "1378.HK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "全球最大民营铝企，曾被做空但基本面扎实，高股息支撑估值。"
+   "ai_note": "行业龙头盈利稳健且分红丰厚，但受宏观周期与煤价影响。"
   },
   {
    "ticker": "0621.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "纯勘探阶段金矿公司无收入，量化评分77严重偏高，属壳股特征。"
+   "ai_adjust": -8,
+   "ai_note": "纯勘探公司无现金流，南非矿业政策风险高且融资困难。"
   },
   {
    "ticker": "3636.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "次新铜矿股上市即持续下跌逾10%，需关注产能释放及股东减持风险。"
+   "ai_adjust": -4,
+   "ai_note": "次新股上市后持续破发，需关注解禁压力及海外项目进度。"
   },
   {
    "ticker": "1258.HK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "五矿旗下赞比亚铜矿平台，运营稳定估值合理，无重大隐藏风险。"
+   "ai_note": "央企背景铜矿资产优质，分红稳定，基本面扎实无显著瑕疵。"
   },
   {
    "ticker": "0975.HK",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "蒙古焦煤龙头曾经历债务重组，目前运营正常但行业周期性风险犹存。"
+   "ai_adjust": -2,
+   "ai_note": "蒙煤出口受口岸通关效率及物流瓶颈制约，业绩波动性大。"
   },
   {
    "ticker": "8203.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "市值仅三千万港元的GEM壳股，单月暴跌25%，典型仙股特征须规避。"
+   "ai_adjust": -10,
+   "ai_note": "市值仅三千万港元且暴跌，流动性枯竭，具典型老千股特征。"
   },
   {
    "ticker": "1091.HK",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "南方锰业单月跌近19%，锰价疲软叠加高负债，下行风险未被量化反映。"
+   "ai_adjust": -5,
+   "ai_note": "锰价低迷且公司债务负担重，盈利大幅下滑，基本面恶化。"
   },
   {
    "ticker": "1898.HK",
-   "ai_view": "neutral",
-   "ai_adjust": 1,
-   "ai_note": "中煤能源单月涨近13%，央企煤炭龙头高股息防御性强，略有正面催化。"
+   "ai_view": "bullish",
+   "ai_adjust": 2,
+   "ai_note": "央企煤炭龙头现金流充沛，高股息具备防御价值，量价企稳。"
   },
   {
    "ticker": "2302.HK",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "中核国际市值不足十亿，铀业务体量小且历史上投机属性强，需谨慎。"
+   "ai_adjust": -4,
+   "ai_note": "铀矿资产注入预期屡次落空，实际产能有限，估值存在泡沫。"
   },
   {
    "ticker": "1029.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "铁货曾经历债务违约及重组，俄罗斯矿区运营受地缘风险影响严重。"
+   "ai_adjust": -7,
+   "ai_note": "核心资产位于俄罗斯，受地缘制裁及物流限制影响，风险极高。"
   },
   {
    "ticker": "2099.HK",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "中国黄金国际为中金旗下平台，甲玛铜金矿稳定产出，估值合理。"
+   "ai_note": "黄金与铜产量稳步增长，但母公司资产注入进度缓慢制约弹性。"
   },
   {
    "ticker": "3858.HK",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "佳鑫国际次新上市即回调近9%，钨矿体量有限需观察产能爬坡进度。"
+   "ai_adjust": -3,
+   "ai_note": "次新股上市后表现疲软，需警惕估值回归及解禁带来的抛压。"
   },
   {
    "ticker": "0276.HK",
    "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "市值不足八千万的蒙古能源壳股，长期无实质经营改善，典型投机标的。"
+   "ai_adjust": -9,
+   "ai_note": "市值不足一亿港元，主业萎缩且缺乏实质性矿产，壳股风险大。"
   }
  ]
 }
