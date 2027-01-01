@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:20Z",
+ "generated_at": "2027-01-01T23:21Z",
  "model": "qwen3.7-plus",
  "market": "ca",
  "items": [
@@ -7,121 +7,121 @@
    "ticker": "MMY.V",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "基本面稳定但缺乏增长催化剂，量化高分已充分定价。"
+   "ai_note": "量化得分高但缺乏近期催化剂，维持中性观察。"
   },
   {
    "ticker": "MJS.V",
    "ai_view": "caution",
    "ai_adjust": -3,
-   "ai_note": "市值过小且流动性差，小盘金矿企常隐藏债务或运营风险。"
+   "ai_note": "微型市值流动性差，高涨幅需警惕拉高出货风险。"
   },
   {
    "ticker": "SBI.TO",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "股价逆势下跌且无新闻，需警惕Palito矿的潜在运营不及预期。"
+   "ai_adjust": -4,
+   "ai_note": "逆势下跌且无新闻，需警惕未披露的运营或稀释风险。"
   },
   {
    "ticker": "THX.V",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "Segilola金矿运营稳健，但金价上涨预期已反映在估值中。"
+   "ai_note": "市值适中且走势平稳，基本面扎实但缺乏爆发催化剂。"
   },
   {
    "ticker": "STGO.TO",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "蒙古国Tsagaan Tsagaan项目延期风险较高，地缘与基建存忧。"
+   "ai_view": "neutral",
+   "ai_adjust": -1,
+   "ai_note": "走势温和回调，需关注蒙古矿区地缘及运营稳定性。"
   },
   {
    "ticker": "SAM.TO",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "San Martin矿长期受水资源与社区纠纷困扰，成本失控风险大。"
+   "ai_note": "微型市值伴随大幅下跌，存在严重流动性与退市风险。"
   },
   {
    "ticker": "IBAT.V",
    "ai_view": "red_flag",
    "ai_adjust": -10,
-   "ai_note": "锂矿勘探企单月暴跌57%且无新闻，典型的钻探失败或资金链断裂。"
+   "ai_note": "暴跌超半数且市值极低，典型的高风险仙股或融资失败。"
   },
   {
    "ticker": "IPT.V",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "墨西哥老旧银矿面临品位下降与社区关系风险，估值缺乏支撑。"
+   "ai_adjust": -3,
+   "ai_note": "墨西哥银矿面临社区与政策风险，微市值易受资金冲击。"
   },
   {
    "ticker": "LIFT.V",
-   "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "锂矿勘探企大幅回撤，行业周期下行叠加高融资稀释风险。"
+   "ai_view": "red_flag",
+   "ai_adjust": -7,
+   "ai_note": "锂矿勘探股大幅回调，需警惕资金链断裂或钻探失败。"
   },
   {
    "ticker": "VIO.V",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型金矿勘探企无实质进展，日常烧钱且面临股权稀释风险。"
+   "ai_adjust": -4,
+   "ai_note": "极小市值勘探股流动性枯竭，需防范庄家拉高出货。"
   },
   {
    "ticker": "UTWO.V",
    "ai_view": "red_flag",
-   "ai_adjust": -7,
-   "ai_note": "铀矿微型勘探企逆势暴涨26%且无新闻，高度疑似庄家拉高出货。"
+   "ai_adjust": -6,
+   "ai_note": "铀矿仙股短期暴涨26%，典型庄家炒作，谨防接盘。"
   },
   {
    "ticker": "CEXY.CN",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "微型铜矿勘探企流动性极差，单月暴跌24%暗示融资失败或项目停滞。"
+   "ai_note": "铜矿勘探股暴跌且市值仅千万，存在严重的融资稀释风险。"
   },
   {
    "ticker": "IRV.CN",
    "ai_view": "red_flag",
    "ai_adjust": -8,
-   "ai_note": "微型金矿勘探企无新闻且大跌25%，存在严重的流动性与稀释风险。"
+   "ai_note": "黄金勘探股重挫，极可能遭遇钻探失败或私募稀释。"
   },
   {
    "ticker": "MANU.V",
    "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "微型铀矿勘探企单月跌超22%，缺乏核心资产与实质性钻探进展。"
+   "ai_adjust": -7,
+   "ai_note": "名称与板块不符且市值极低，公司治理存疑，建议规避。"
   },
   {
    "ticker": "APM.TO",
    "ai_view": "caution",
-   "ai_adjust": -5,
-   "ai_note": "玻利维亚矿山面临较高的管辖权与政策风险，历史治理记录不佳。"
+   "ai_adjust": -4,
+   "ai_note": "玻利维亚金矿面临较高政策风险，股价大跌需警惕基本面恶化。"
   },
   {
    "ticker": "AFM.V",
-   "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "Bisie锡矿现金流强劲，但需警惕锡价波动对估值的短期冲击。"
+   "ai_view": "neutral",
+   "ai_adjust": 0,
+   "ai_note": "锡矿中型生产商基本面稳健，但缺乏短期强劲催化剂。"
   },
   {
    "ticker": "FTUR.V",
    "ai_view": "red_flag",
    "ai_adjust": -9,
-   "ai_note": "微型勘探企单月暴跌37%且无消息，基本可确认为资金耗尽或项目失败。"
-  },
-  {
-   "ticker": "LAB.V",
-   "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "微型金矿勘探企缺乏独立造血能力，高度依赖外部融资维持运营。"
+   "ai_note": "名称与业务背离且股价暴跌，典型的高风险 promoter 仙股。"
   },
   {
    "ticker": "FVI.TO",
    "ai_view": "neutral",
    "ai_adjust": 0,
-   "ai_note": "大型银金矿企运营稳定，但缺乏高弹性催化剂，适合防御性配置。"
+   "ai_note": "大型银金矿企走势平稳，抗风险能力强但弹性不足。"
+  },
+  {
+   "ticker": "LAB.V",
+   "ai_view": "caution",
+   "ai_adjust": -3,
+   "ai_note": "极小市值勘探股交易停滞，流动性极差且存在融资稀释隐患。"
   },
   {
    "ticker": "TK.V",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "微型锌矿勘探企单月大跌23%，项目推进缓慢且面临股权稀释压力。"
+   "ai_adjust": -5,
+   "ai_note": "勘探股大幅回调，需核实是否因钻探结果不及预期所致。"
   }
  ]
 }
