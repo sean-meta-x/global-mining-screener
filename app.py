@@ -130,13 +130,11 @@ def _report_to_pdf(markdown_text: str, title: str = "Mining Report") -> bytes:
 from data.universe import ALL_COMMODITIES, ALL_STAGES, get_ticker_meta
 from data.gold_scenarios import MIN_DAYS, gold_beta, is_solid, load_consensus, scenario_table, spot_gold
 import data.snl_client as snl_client
-from data.scorer import (factor_coverage, effective_weights, MIN_FACTOR_COVERAGE,
-                         share_cutoffs, grade_label, GRADE_CUTOFFS,
-                         tradable_mask, LIQ_MCAP_USD, LIQ_ADV_USD,
-                         apply_grade_rules, NOT_GRADED, PHYSICAL_GRADE, SECONDARY_GRADE)
+from data.scorer import (factor_coverage, MIN_FACTOR_COVERAGE, GRADE_CUTOFFS,
+                         tradable_mask, LIQ_MCAP_USD, LIQ_ADV_USD, NOT_GRADED, PHYSICAL_GRADE, SECONDARY_GRADE)
 import data.release_db as release_db
 from data.database import (
-    init_db, reset_engine, load_latest, load_history, load_prev_scores,
+    init_db, reset_engine, load_latest, load_history, load_prev_scores, load_previous,
     load_sector_trends, load_commodity_price_history,
     load_return_matrix, load_backtest_data,
     last_refresh,
@@ -144,8 +142,10 @@ from data.database import (
     add_transaction, get_transactions, delete_transaction,
 )
 from scheduler.jobs import (
-    run_daily_refresh, start_scheduler, STALE_GRADE, STALE_SCORE_CAP,
+    run_daily_refresh, start_scheduler, STALE_GRADE,
 )
+import grading
+grading = importlib.reload(grading)      # like site_links below: a push reruns app.py in the old process
 import config
 import runtime_state                       # fix30 C: the DB path lives here; never reloaded
 import site_version
@@ -1478,37 +1478,17 @@ with st.sidebar:
     _factor_excluded: list[str] = []
     _grade_cuts: list[float] | None = None
     if total_w > 0:
-        # Remember DB-level stale/halted flags before grade gets recomputed
-        _stale_mask = (df["grade"].astype(str).str.contains("Stale", na=False)
-                       if "grade" in df.columns
-                       else pd.Series(False, index=df.index))
-        mining_s = df["score_mining"].fillna(50) if "score_mining" in df.columns else pd.Series(50, index=df.index)
-        _ew, _factor_excluded = effective_weights(
-            {"valuation": w_val, "health": w_hlt, "momentum": w_mom,
-             "mining": w_min, "commodity": w_com, "stage": w_stg}, _factor_cov)
-
-        def _comp(wts):
-            return (
-                df["score_valuation"] * wts["valuation"] / total_w +
-                df["score_health"]    * wts["health"]    / total_w +
-                df["score_momentum"]  * wts["momentum"]  / total_w +
-                mining_s              * wts["mining"]    / total_w +
-                df["score_commodity"] * wts["commodity"] / total_w +
-                df["score_stage"]     * wts["stage"]     / total_w
-            ).round(1)
-        df["score_composite"] = _comp(_ew)
-        # Grades by rank among tradable, graded names (data/scorer.py GRADE_SHARES; Sean 2026-11-17:
-        # micro caps do not set the bar; halted names not counted either)
-        _calib = ~_stale_mask & tradable_mask(df) & ~df["ticker"].isin(list(NOT_GRADED))
-        _grade_cuts = share_cutoffs(df.loc[_calib, "score_composite"]) if _calib.any() else None
-        df["grade"] = df["score_composite"].apply(lambda s: grade_label(s, _grade_cuts))
-        df = apply_grade_rules(df, df["ticker"])          # micro caps ≤ Buy; physical / secondary not graded
-        # Re-apply stale-price penalty — the DB-level cap must survive the
-        # weight-slider recompute above (frozen halted price ≠ real signal)
-        df.loc[_stale_mask, "score_composite"] = (
-            df.loc[_stale_mask, "score_composite"].clip(upper=STALE_SCORE_CAP)
-        )
-        df.loc[_stale_mask, "grade"] = STALE_GRADE
+        # One function for today and for the day it is compared with (grading.py)
+        _page_weights = {"valuation": w_val, "health": w_hlt, "momentum": w_mom,
+                         "mining": w_min, "commodity": w_com, "stage": w_stg}
+        df, _grade_cuts, _factor_excluded, _ew = grading.page_grade(df, _page_weights, _factor_cov)
+        _prev_day = load_previous()
+        _prev_day = _prev_day[_prev_day["ticker"].isin(set(df["ticker"]))] if not _prev_day.empty else _prev_day
+        if not _prev_day.empty:
+            _prev_day = grading.page_grade(_prev_day.reset_index(drop=True), _page_weights, _factor_cov)[0].set_index("ticker")
+            df["score_prev"] = df["ticker"].map(_prev_day["score_composite"])
+            df["grade_prev"] = df["ticker"].map(_prev_day["grade"])
+            df["score_delta"] = (df["score_composite"] - df["score_prev"]).round(1)
         if "ai_adjust" in df.columns:      # the AI score sits on top of the score just recomputed
             df["score_ai"] = (df["score_composite"] + df["ai_adjust"]).clip(0, 100)
 
@@ -1851,18 +1831,22 @@ with tab_today:
         _GRADE_ORDER = {"🟢 Strong Buy": 5, "🔵 Buy": 4, "🟡 Watch": 3, "🟠 Neutral": 2, "🔴 Avoid": 1}
 
         if "grade_prev" in df.columns and df["grade_prev"].notna().any():
-            _upgrades   = df[
+            # Only moves between the five grades count. A name that is halted, thaws or gets a not-graded label used to be
+            # mapped to 0 and shown as a downgrade or upgrade (2026-12-24, CA: 93 "downgrades", 24 real ones).
+            _graded_both = df["grade"].isin(_GRADE_ORDER) & df["grade_prev"].isin(_GRADE_ORDER)
+            _halted_now = int((df["grade"].eq(STALE_GRADE) & df["grade_prev"].isin(_GRADE_ORDER)).sum())
+            _trading_again = int((df["grade"].isin(_GRADE_ORDER) & df["grade_prev"].eq(STALE_GRADE)).sum())
+            _upgrades   = df[_graded_both &
                 (df["grade_prev"].notna()) &
                 (df["grade"].map(_GRADE_ORDER).fillna(0) > df["grade_prev"].map(_GRADE_ORDER).fillna(0))
             ].sort_values("score_delta", ascending=False)
-            _downgrades = df[
+            _downgrades = df[_graded_both &
                 (df["grade_prev"].notna()) &
                 (df["grade"].map(_GRADE_ORDER).fillna(0) < df["grade_prev"].map(_GRADE_ORDER).fillna(0))
             ].sort_values("score_delta")
 
-            _top_movers = df[df["score_delta"].notna()].reindex(
-                df["score_delta"].abs().sort_values(ascending=False).index
-            ).head(5)
+            _movers = df[_graded_both & df["score_delta"].notna()]       # a halt caps the score: not a move either
+            _top_movers = _movers.reindex(_movers["score_delta"].abs().sort_values(ascending=False).index).head(5)
 
             if not _upgrades.empty or not _downgrades.empty:
                 _al_label = (
@@ -1870,6 +1854,9 @@ with tab_today:
                     f"⬆️ {len(_upgrades)} upgrades · ⬇️ {len(_downgrades)} downgrades"
                 )
                 with st.expander(_al_label, expanded=False):
+                    if _halted_now or _trading_again:
+                        st.caption(f"⏸️ Not counted: {_halted_now} newly halted or without trades, "
+                                   f"{_trading_again} trading again.")
                     _al_cols = st.columns([2, 2, 3])
 
                     with _al_cols[0]:
