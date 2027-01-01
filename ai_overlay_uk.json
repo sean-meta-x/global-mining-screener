@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-31T22:09Z",
+ "generated_at": "2027-01-01T22:07Z",
  "model": "qwen3.7-plus",
  "market": "uk",
  "items": [
   {
    "ticker": "SRB.L",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "微型金矿股流动性差，巴西运营历史有瑕疵，需警惕。"
+   "ai_adjust": -5,
+   "ai_note": "微盘金矿股流动性差且历史运营成本高，估值存疑。"
   },
   {
    "ticker": "THX.L",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "塞内加尔近期修改矿业法，存在潜在税务与政策风险。"
+   "ai_note": "塞内加尔矿业法修改带来政策风险，需关注合规成本。"
   },
   {
    "ticker": "SLP.L",
    "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "铂族金属价格疲软叠加南非电力短缺，基本面承压。"
+   "ai_adjust": -3,
+   "ai_note": "南非电力危机及铂族金属价格疲软压制长期盈利预期。"
   },
   {
    "ticker": "POW.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -6,
-   "ai_note": "微型镍矿勘探股，极易发生股权稀释与过度炒作。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "微型镍矿勘探股，资金消耗快且无近期产量支撑。"
   },
   {
    "ticker": "ZIOC.L",
    "ai_view": "red_flag",
    "ai_adjust": -10,
-   "ai_note": "刚果铁矿项目停滞多年，缺乏资金与近期催化剂。"
+   "ai_note": "刚果(布)僵尸项目，历史融资失败且股权高度稀释。"
   },
   {
    "ticker": "CMCL.L",
-   "ai_view": "red_flag",
+   "ai_view": "caution",
    "ai_adjust": -5,
-   "ai_note": "津巴布韦司法管辖区风险极高，资产安全存疑。"
+   "ai_note": "津巴布韦地缘政治与汇兑风险极高，压制估值倍数。"
   },
   {
    "ticker": "ALTN.L",
-   "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "哈萨克斯坦小型金矿，历史治理与流动性问题犹存。"
+   "ai_view": "red_flag",
+   "ai_adjust": -8,
+   "ai_note": "俄罗斯资产面临严厉制裁风险，流动性与合规性极差。"
   },
   {
    "ticker": "CAML.L",
    "ai_view": "neutral",
-   "ai_adjust": -1,
-   "ai_note": "巴尔干地区铜锌矿，现金流尚可但市值偏小。"
+   "ai_adjust": -2,
+   "ai_note": "巴尔干地区环保与社区许可风险增加，需警惕停产隐患。"
   },
   {
    "ticker": "RSG.L",
    "ai_view": "caution",
-   "ai_adjust": -2,
-   "ai_note": "旗下资产成本偏高，盈利弹性受限于高运营成本。"
+   "ai_adjust": -4,
+   "ai_note": "马里地缘风险加剧且高成本矿山拖累整体盈利表现。"
   },
   {
    "ticker": "ATYM.L",
    "ai_view": "bullish",
-   "ai_adjust": 2,
-   "ai_note": "西班牙铜矿运营稳健，管理层优秀，司法风险低。"
+   "ai_adjust": 3,
+   "ai_note": "西班牙优质铜矿资产，执行力强且无重大地缘政治风险。"
   },
   {
    "ticker": "GGP.L",
-   "ai_view": "bullish",
-   "ai_adjust": 3,
-   "ai_note": "拥有Newmont支持的Havieron项目，基本面强劲。"
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "资产已被充分定价，收购溢价消化后缺乏进一步催化剂。"
   },
   {
    "ticker": "PAF.L",
    "ai_view": "neutral",
    "ai_adjust": -2,
-   "ai_note": "南非深部金矿运营风险高，且受当地政策制约。"
+   "ai_note": "南非深部开采面临成本上升与电力短缺的双重压力。"
   },
   {
    "ticker": "KAV.L",
    "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "微型镍矿勘探股，股价暴跌且面临严重稀释风险。"
+   "ai_adjust": -7,
+   "ai_note": "股价暴跌且市值极小，面临严重的股权稀释与资金链风险。"
   },
   {
    "ticker": "AAZ.L",
    "ai_view": "caution",
    "ai_adjust": -4,
-   "ai_note": "阿塞拜疆金矿治理结构存疑，地缘政治风险较高。"
+   "ai_note": "阿塞拜疆政策透明度低，公司治理与少数股东权益存疑。"
   },
   {
    "ticker": "WSBN.L",
    "ai_view": "caution",
-   "ai_adjust": -4,
-   "ai_note": "科特迪瓦微型金矿勘探股，融资稀释风险较大。"
+   "ai_adjust": -3,
+   "ai_note": "早期勘探阶段资金消耗大，塞尔维亚许可审批存在不确定性。"
   },
   {
    "ticker": "HOC.L",
    "ai_view": "caution",
-   "ai_adjust": -3,
-   "ai_note": "秘鲁矿山运营成本高，且面临社区阻工等社会风险。"
+   "ai_adjust": -4,
+   "ai_note": "秘鲁社区抗议频发导致运营中断，高成本侵蚀利润空间。"
   },
   {
    "ticker": "THS.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -5,
-   "ai_note": "津巴布韦铂族金属矿，面临与CMCL相同的极高管辖区风险。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "津巴布韦宏观经济恶化及外汇管制严重制约股东回报。"
   },
   {
    "ticker": "EDV.L",
    "ai_view": "bullish",
    "ai_adjust": 2,
-   "ai_note": "优质大型金矿企，估值被量化模型低估，具备防御性。"
+   "ai_note": "西非优质大型金矿商，成本控制极佳且产量增长确定性强。"
+  },
+  {
+   "ticker": "FRES.L",
+   "ai_view": "neutral",
+   "ai_adjust": -2,
+   "ai_note": "墨西哥治安恶化与水资源许可限制拖累长期产量增长。"
   },
   {
    "ticker": "VALT.L",
-   "ai_view": "neutral",
-   "ai_adjust": -2,
-   "ai_note": "铂族金属行业处于下行周期，且受南非宏观环境拖累。"
-  },
-  {
-   "ticker": "JLP.L",
-   "ai_view": "red_flag",
-   "ai_adjust": -8,
-   "ai_note": "公司历史上有过度宣传与复杂架构问题，股价暴跌。"
+   "ai_view": "caution",
+   "ai_adjust": -4,
+   "ai_note": "铂族金属价格低迷且南非电力危机严重影响生产连续性。"
   }
  ]
 }
